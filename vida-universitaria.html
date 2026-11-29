@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universidades & Vida Universitária · Alegrete | Um baita destino</title>
+  <meta name="description" content="Estudar em Alegrete: Unipampa, Instituto Federal Farroupilha, URCAMP, o parque tecnológico Pampatec e a Casa do Estudante, campi e espaços no mapa." />
+  <meta property="og:title" content="Estudar em Alegrete · Um baita destino" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_uni">Universidades</span></div>
+      <span class="eyebrow" data-i18n="uni_pre">Vida universitária</span>
+      <h1 data-i18n="uni_h">Estudar em Alegrete</h1>
+      <p class="lead" data-i18n="uni_lead">Universidades, instituto federal, parque tecnológico e moradia estudantil, a cidade que forma e acolhe quem vem estudar no Pampa.</p>
+    </div>
+  </section>
+
+  <!-- Unipampa — spotlight -->
+  <section class="section uni-spot on-dark">
+    <div class="wrap">
+      <div class="grid grid-2 uni-grid">
+        <div class="uni-copy reveal">
+          <span class="eyebrow" data-i18n="uni_spot_pre">Em destaque</span>
+          <h2 data-i18n="uni_spot_h">Unipampa · Campus Alegrete</h2>
+          <p class="lead" data-i18n="uni_spot_lead">A Universidade Federal do Pampa é pública, federal e 100% gratuita, e forma em Alegrete profissionais nas engenharias, na ciência da computação e, agora, na inteligência artificial, com ensino de alta qualidade e forte impacto na Fronteira Oeste.</p>
+          <div class="uni-points">
+            <div class="uni-point">
+              <span class="ico"><i data-lucide="landmark"></i></span>
+              <div><h4 data-i18n="uni_spot_p1_h">Pública e federal</h4><p data-i18n="uni_spot_p1_p">Universidade do Estado brasileiro, com diploma reconhecido em todo o país e corpo docente de doutores.</p></div>
+            </div>
+            <div class="uni-point">
+              <span class="ico"><i data-lucide="gift"></i></span>
+              <div><h4 data-i18n="uni_spot_p2_h">100% gratuita</h4><p data-i18n="uni_spot_p2_p">Graduação, pesquisa e extensão sem nenhuma mensalidade, com programas de permanência para quem vem de fora.</p></div>
+            </div>
+            <div class="uni-point">
+              <span class="ico"><i data-lucide="award"></i></span>
+              <div><h4 data-i18n="uni_spot_p3_h">Alta qualidade e impacto</h4><p data-i18n="uni_spot_p3_p">Engenharias, Ciência da Computação e o novo curso de IA que transformam a região e abrem portas no Brasil e no mundo.</p></div>
+            </div>
+          </div>
+          <div class="uni-actions">
+            <a class="btn btn-light" href="https://unipampa.edu.br/alegrete/" target="_blank" rel="noopener"><i data-lucide="external-link"></i><span data-i18n="uni_spot_cta">Site oficial do campus</span></a>
+            <a class="btn btn-ghost" href="#map"><i data-lucide="map-pin"></i><span data-i18n="uni_spot_map">Ver no mapa</span></a>
+          </div>
+        </div>
+        <div class="uni-brand reveal" data-delay="120">
+          <div class="uni-brand-card">
+            <img src="assets/logos/unipampa-bandeira.svg" alt="Bandeira oficial da Universidade Federal do Pampa (Unipampa)" loading="lazy">
+          </div>
+          <div class="uni-brand-tags">
+            <span class="pill"><i data-lucide="landmark"></i><span data-i18n="uni_spot_tag1">Federal</span></span>
+            <span class="pill"><i data-lucide="gift"></i><span data-i18n="uni_spot_tag2">Gratuita</span></span>
+            <span class="pill gold"><i data-lucide="star"></i><span data-i18n="uni_spot_tag3">Alta qualidade</span></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BIA — Bacharelado em Inteligência Artificial -->
+  <section class="section bia-band on-dark">
+    <div class="wrap">
+      <div class="grid grid-2 bia-grid">
+        <div class="bia-copy reveal">
+          <span class="bia-badge"><span class="dot"></span><span data-i18n="bia_badge">Novidade · primeira turma em março de 2027</span></span>
+          <h2 data-i18n-html="bia_h">Bacharelado em <span class="grad">Inteligência Artificial</span></h2>
+          <p class="tagline" data-i18n="bia_tag">O curso de IA mais inovador e disruptivo do Brasil, aqui em Alegrete.</p>
+          <p class="lead" data-i18n="bia_lead">A Unipampa traz para a Fronteira Oeste o Bacharelado em Inteligência Artificial (BIA): uma formação pública e gratuita, pensada para quem vai construir o futuro da IA, dos dados e da automação no Pampa, no Brasil e no mundo.</p>
+          <div class="bia-when">
+            <span class="cal"><i data-lucide="calendar-clock"></i></span>
+            <div>
+              <div class="lbl" data-i18n="bia_when_l">Primeira turma</div>
+              <div class="val" data-i18n="bia_when_v">Março de 2027</div>
+            </div>
+          </div>
+          <div class="bia-actions">
+            <a class="btn btn-cyan" href="https://www.instagram.com/bia.unipampa/" target="_blank" rel="noopener"><i data-lucide="instagram"></i><span data-i18n="bia_cta">Siga @bia.unipampa</span></a>
+            <a class="btn btn-ghost" href="https://bia-unipampa.github.io" target="_blank" rel="noopener"><i data-lucide="external-link"></i><span data-i18n="bia_site">Site do BIA</span></a>
+          </div>
+        </div>
+        <div class="bia-art reveal" data-delay="120" aria-hidden="true">
+          <div class="bia-tile bia-tile--accent"><i data-lucide="brain-circuit"></i></div>
+          <div class="bia-tile"><i data-lucide="cpu"></i></div>
+          <div class="bia-tile"><i data-lucide="bot"></i></div>
+          <div class="bia-tile bia-tile--accent"><i data-lucide="sparkles"></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split" style="align-items:start;">
+      <div class="reveal">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="uni_pre">Vida universitária</span>
+          <h2 data-i18n="uni_intro_h">Uma cidade universitária no coração do Pampa</h2>
+        </div>
+        <div class="prose">
+          <p data-i18n="uni_intro_p">Alegrete reúne ensino superior público e comunitário: a Unipampa, com suas engenharias e a computação, o Instituto Federal Farroupilha, a URCAMP e o parque científico e tecnológico Pampatec. Para quem vem de fora, há ainda a Casa do Estudante e uma cidade que acolhe estudantes, professores e servidores.</p>
+          <a class="btn btn-primary" href="pampatec.html" style="margin-top:6px;"><i data-lucide="rocket"></i><span data-i18n="uni_pampatec_cta">Conheça o PampaTec · Inovação e empreendedorismo</span></a>
+        </div>
+      </div>
+      <div class="reveal" data-delay="120">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="uni_map_h">Campi e espaços no mapa</span>
+          <h2 data-i18n="uni_map_h">Campi e espaços no mapa</h2>
+          <p data-i18n="uni_map_p">Toque num cartão ou pino para ver o endereço e o site oficial.</p>
+        </div>
+        <div class="map-shell"><div id="map" class="leaflet-map" style="height:420px"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESTAQUE · PAMPATEC ===== -->
+  <section class="section section--navy" style="background:radial-gradient(720px 520px at 86% -10%, rgba(237,155,26,0.30), transparent 60%), radial-gradient(620px 480px at 4% 112%, rgba(255,255,255,0.10), transparent 62%), var(--green);">
+    <div class="wrap split on-dark" style="align-items:center;">
+      <div class="reveal">
+        <div class="section-head" style="margin-bottom:1.6rem;">
+          <span class="eyebrow" data-i18n="home_inov_pre">Inovação &amp; Tecnologia</span>
+          <h2 data-i18n="home_inov_h">PampaTec, o hub de inovação do Pampa</h2>
+          <p data-i18n="home_inov_p">O parque científico e tecnológico da Unipampa faz de Alegrete um polo de empreendedorismo de base tecnológica — da incubação de startups à primeira design house de semicondutores do Rio Grande do Sul.</p>
+        </div>
+        <a class="btn btn-light" href="pampatec.html"><i data-lucide="rocket"></i><span data-i18n="home_inov_cta">Conhecer o PampaTec</span></a>
+      </div>
+      <div class="grid grid-2 reveal" data-delay="120">
+        <div class="stat"><div class="num">2010</div><div class="lbl" data-i18n="pamp_stat1_l">em atividade desde</div></div>
+        <div class="stat"><div class="num">+30</div><div class="lbl" data-i18n="pamp_stat2_l">startups apoiadas</div></div>
+        <div class="stat"><div class="num">+R$&thinsp;7&thinsp;mi</div><div class="lbl" data-i18n="pamp_stat3_l">em tributos gerados</div></div>
+        <div class="stat"><div class="num">6&thinsp;ha</div><div class="lbl" data-i18n="pamp_stat4_l">de área no campus Alegrete</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="uni_pre">Vida universitária</span>
+        <h2 data-i18n="uni_h">Estudar em Alegrete</h2>
+      </div>
+      <div class="filter-bar" id="uniFilter"></div>
+      <div class="grid grid-3" id="uniList"></div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    document.addEventListener('core-ready', function () {
+      AlegreteContent.render({
+        listId: 'uniList', mapId: 'map', filterId: 'uniFilter',
+        categories: ['universidade', 'pesquisa', 'estudante']
+      });
+    });
+  </script>
+</body>
+</html>

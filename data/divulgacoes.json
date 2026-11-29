@@ -1,0 +1,613 @@
+[
+  {
+    "slug": "talentos-do-baita-chao",
+    "destaque": true,
+    "tipo": { "pt": "Exposição", "es": "Exposición", "en": "Exhibition" },
+    "programa": {
+      "pt": "Turismo Receptivo e de Acolhimento · Secretaria de Desenvolvimento Econômico e Turismo",
+      "es": "Turismo Receptivo y de Acogida · Secretaría de Desarrollo Económico y Turismo",
+      "en": "Welcoming Tourism · Department of Economic Development & Tourism"
+    },
+    "titulo": "Talentos do Baita Chão",
+    "subtitulo": {
+      "pt": "Cultura que nasce da nossa terra e acolhe quem chega",
+      "es": "Cultura que nace de nuestra tierra y acoge a quien llega",
+      "en": "Culture born of our land that welcomes all who arrive"
+    },
+    "imagem": "assets/divulgacoes/talentos-do-baita-chao.jpg",
+    "imagemAlt": {
+      "pt": "Cartaz da exposição Talentos do Baita Chão, de 22 a 26 de junho de 2026 das 9h às 18h no CAT - Centro de Atendimento ao Turista, na Praça Getúlio Vargas, com quadros de paisagens do Pampa, um cão, um gato e livros do projeto",
+      "es": "Cartel de la exposición Talentos do Baita Chão, del 22 al 26 de junio de 2026 de 9h a 18h en el CAT - Centro de Atención al Turista, en la Praça Getúlio Vargas, con cuadros de paisajes del Pampa, un perro, un gato y libros del proyecto",
+      "en": "Poster for the Talentos do Baita Chão exhibition, from June 22 to 26, 2026, 9 AM to 6 PM at the CAT Tourist Information Center, on Praça Getúlio Vargas, with paintings of Pampa landscapes, a dog, a cat and project books"
+    },
+    "dataISO": "2026-06-26",
+    "quando": {
+      "pt": "22 a 26 de junho de 2026",
+      "es": "22 al 26 de junio de 2026",
+      "en": "June 22 to 26, 2026"
+    },
+    "horario": {
+      "pt": "Das 9h às 18h",
+      "es": "De 9h a 18h",
+      "en": "9 AM to 6 PM"
+    },
+    "local": {
+      "pt": "CAT - Centro de Atendimento ao Turista · Praça Getúlio Vargas",
+      "es": "CAT - Centro de Atención al Turista · Praça Getúlio Vargas",
+      "en": "CAT - Tourist Information Center · Praça Getúlio Vargas"
+    },
+    "corpo": {
+      "pt": [
+        "O Centro de Atendimento ao Turista abre as portas para mais uma edição do Projeto Talentos do Baita Chão, com uma encantadora exposição de livros e obras de arte que valorizam a criatividade, a cultura e a identidade alegretense.",
+        "A iniciativa destaca histórias, saberes e tradições da nossa comunidade, fortalecendo os talentos da terra e promovendo a cultura local como elemento de acolhimento, pertencimento e desenvolvimento turístico. A arte, a literatura e o artesanato expressam a essência do nosso povo e recebem moradores e visitantes com autenticidade e hospitalidade.",
+        "Expositores: Bárbara Mossellim da Costa (Artista Visual) e Paulino Dorneles Fernandes Neto (Escritor). Venha conhecer, prestigiar os talentos da nossa terra e levar consigo um pedacinho do nosso Baita Chão."
+      ],
+      "es": [
+        "El Centro de Atención al Turista abre sus puertas para una nueva edición del Proyecto Talentos do Baita Chão, con una encantadora exposición de libros y obras de arte que valorizan la creatividad, la cultura y la identidad alegretense.",
+        "La iniciativa destaca historias, saberes y tradiciones de nuestra comunidad, fortaleciendo los talentos de la tierra y promoviendo la cultura local como elemento de acogida, pertenencia y desarrollo turístico. El arte, la literatura y la artesanía expresan la esencia de nuestro pueblo y reciben a vecinos y visitantes con autenticidad y hospitalidad.",
+        "Expositores: Bárbara Mossellim da Costa (Artista Visual) y Paulino Dorneles Fernandes Neto (Escritor). Ven a conocer, prestigiar los talentos de nuestra tierra y llévate un pedacito de nuestro Baita Chão."
+      ],
+      "en": [
+        "The Tourist Information Center opens its doors for another edition of the Talentos do Baita Chão project, with a charming exhibition of books and works of art that celebrate Alegrete's creativity, culture and identity.",
+        "The initiative highlights the stories, knowledge and traditions of our community, strengthening local talents and promoting local culture as a source of welcome, belonging and tourism development. Art, literature and crafts express the essence of our people and welcome residents and visitors with authenticity and hospitality.",
+        "Exhibitors: Bárbara Mossellim da Costa (Visual Artist) and Paulino Dorneles Fernandes Neto (Writer). Come discover and celebrate the talents of our land and take a little piece of our Baita Chão home with you."
+      ]
+    },
+    "tags": {
+      "pt": ["Exposição", "Arte", "Literatura", "Cultura local", "Turismo de acolhimento"],
+      "es": ["Exposición", "Arte", "Literatura", "Cultura local", "Turismo de acogida"],
+      "en": ["Exhibition", "Art", "Literature", "Local culture", "Welcoming tourism"]
+    }
+  },
+  {
+    "slug": "fazenda-da-cascata",
+    "destaque": true,
+    "tipo": { "pt": "Turismo Rural", "es": "Turismo Rural", "en": "Rural Tourism" },
+    "programa": {
+      "pt": "Destino · Turismo rural mediante agendamento",
+      "es": "Destino · Turismo rural mediante agendamiento",
+      "en": "Destination · Rural tourism by appointment"
+    },
+    "titulo": "Fazenda da Cascata",
+    "subtitulo": {
+      "pt": "Turismo rural no coração do Pampa alegretense",
+      "es": "Turismo rural en el corazón del Pampa alegretense",
+      "en": "Rural tourism in the heart of the Alegrete Pampa"
+    },
+    "imagem": "assets/divulgacoes/fazenda-da-cascata.jpg",
+    "imagemAlt": {
+      "pt": "Família de capivaras à beira de um açude da Fazenda da Cascata, em Alegrete, sob a luz dourada do fim de tarde",
+      "es": "Familia de carpinchos a la orilla de un estanque de la Fazenda da Cascata, en Alegrete, bajo la luz dorada del atardecer",
+      "en": "A family of capybaras at the edge of a pond at Fazenda da Cascata, in Alegrete, under golden late-afternoon light"
+    },
+    "local": {
+      "pt": "Zona rural de Alegrete/RS · Sesmaria do Parové",
+      "es": "Zona rural de Alegrete/RS · Sesmaria do Parové",
+      "en": "Rural Alegrete/RS · Sesmaria do Parové"
+    },
+    "corpo": {
+      "pt": [
+        "A Fazenda da Cascata abre as porteiras para o turismo rural no coração do Pampa alegretense. A propriedade guarda a história da Sesmaria do Parové, com sede construída em 1903, e convida moradores e visitantes a viver o campo de perto.",
+        "Entre os destaques estão a queda d'água de cerca de 10 metros, a maior da região, as capivaras que pastam livremente à beira d'água, as emas e as aves nativas, o museu rural com arados de madeira e baús do século 19, e a colheita das nozes pecã. O turismo é feito mediante agendamento.",
+        "Veja as galerias de fotos das paisagens, da fauna e da sede histórica no site da fazenda e programe a sua visita."
+      ],
+      "es": [
+        "La Fazenda da Cascata abre sus tranqueras al turismo rural en el corazón del Pampa alegretense. La propiedad guarda la historia de la Sesmaria do Parové, con sede construida en 1903, e invita a vecinos y visitantes a vivir el campo de cerca.",
+        "Entre los destaques están la caída de agua de cerca de 10 metros, la mayor de la región, los carpinchos que pastan libremente a la orilla del agua, los ñandúes y las aves nativas, el museo rural con arados de madera y baúles del siglo 19, y la cosecha de las nueces pecán. El turismo es mediante agendamiento.",
+        "Mira las galerías de fotos de los paisajes, la fauna y la sede histórica en el sitio de la fazenda y programa tu visita."
+      ],
+      "en": [
+        "Fazenda da Cascata opens its gates to rural tourism in the heart of the Alegrete Pampa. The property keeps the history of the Sesmaria do Parové, with a main house built in 1903, and invites residents and visitors to experience the countryside up close.",
+        "Highlights include the roughly 10-meter waterfall, the largest in the region, the capybaras grazing freely at the water's edge, the rheas and native birds, the rural museum with wooden plows and 19th-century trunks, and the pecan harvest. Visits are by appointment.",
+        "Browse the photo galleries of landscapes, wildlife and the historic homestead on the farm's website and plan your visit."
+      ]
+    },
+    "link": {
+      "url": "https://fazenda-da-cascata.github.io",
+      "label": {
+        "pt": "Conheça a fazenda",
+        "es": "Conoce la fazenda",
+        "en": "Visit the farm"
+      }
+    },
+    "tags": {
+      "pt": ["Turismo rural", "Cascata", "Capivaras", "Bioma Pampa", "Agendamento"],
+      "es": ["Turismo rural", "Cascada", "Carpinchos", "Bioma Pampa", "Agendamiento"],
+      "en": ["Rural tourism", "Waterfall", "Capybaras", "Pampa Biome", "By appointment"]
+    }
+  },
+  {
+    "slug": "vinhas-do-alegrete",
+    "destaque": true,
+    "tipo": { "pt": "Vinícola", "es": "Bodega", "en": "Winery" },
+    "programa": {
+      "pt": "Iniciativa · Nova vinícola na fronteira do Pampa",
+      "es": "Iniciativa · Nueva bodega en la frontera del Pampa",
+      "en": "Initiative · A new winery on the Pampa frontier"
+    },
+    "titulo": "Vinhas do Alegrete",
+    "subtitulo": {
+      "pt": "Estamos começando um sonho: uma vinícola no Alegrete",
+      "es": "Estamos comenzando un sueño: una bodega en Alegrete",
+      "en": "We are beginning a dream: a winery in Alegrete"
+    },
+    "imagem": "assets/divulgacoes/vinhas-do-alegrete.jpg",
+    "imagemAlt": {
+      "pt": "Folder da Vinhas do Alegrete, com o logotipo de um cervo, fotos do vinhedo e do trator e o endereço BR-290 km 562, Sanga Grande, Corredor da Trama (Durasnal), em Alegrete/RS",
+      "es": "Folleto de Vinhas do Alegrete, con el logotipo de un ciervo, fotos del viñedo y del tractor y la dirección BR-290 km 562, Sanga Grande, Corredor da Trama (Durasnal), en Alegrete/RS",
+      "en": "Vinhas do Alegrete brochure, featuring a deer logo, photos of the vineyard and tractor, and the address BR-290 km 562, Sanga Grande, Corredor da Trama (Durasnal), in Alegrete/RS"
+    },
+    "local": {
+      "pt": "BR-290, km 562 · Sanga Grande, Corredor da Trama (Durasnal) · Zona rural de Alegrete/RS",
+      "es": "BR-290, km 562 · Sanga Grande, Corredor da Trama (Durasnal) · Zona rural de Alegrete/RS",
+      "en": "BR-290, km 562 · Sanga Grande, Corredor da Trama (Durasnal) · Rural Alegrete/RS"
+    },
+    "corpo": {
+      "pt": [
+        "A Vinhas do Alegrete está plantando um sonho na fronteira do Pampa: uma vinícola na zona rural de Alegrete. A região, entre os paralelos 30 e 40 sul, tem terra boa e ampla amplitude térmica, condições próprias para bons vinhedos e vinhos.",
+        "O projeto começou com 4,6 hectares de vinhedo e cerca de 20 mil mudas das variedades Chardonnay, Cabernet Sauvignon, Merlot e Tannat. Um moderno sistema de irrigação por gotejamento garante a hidratação e a fertilização na medida certa, e um sistema anti-geadas protege as videiras dos extremos do clima. O cuidado diário é feito por mão de obra especializada, promovendo trabalho, renda e desenvolvimento social no campo.",
+        "Depois da implantação do vinhedo vem a construção do complexo agrícola, com a cave e o espaço de fabricação e comercialização dos vinhos. Em breve teremos grandes vinhos e espumantes alegretenses para celebrar a vida e seus bons momentos. Acompanhe a evolução do vinhedo pelo Instagram."
+      ],
+      "es": [
+        "Vinhas do Alegrete está plantando un sueño en la frontera del Pampa: una bodega en la zona rural de Alegrete. La región, entre los paralelos 30 y 40 sur, tiene buena tierra y amplia amplitud térmica, condiciones propias para buenos viñedos y vinos.",
+        "El proyecto comenzó con 4,6 hectáreas de viñedo y cerca de 20 mil plantas de las variedades Chardonnay, Cabernet Sauvignon, Merlot y Tannat. Un moderno sistema de riego por goteo garantiza la hidratación y la fertilización en la medida justa, y un sistema antiheladas protege las vides de los extremos del clima. El cuidado diario lo realiza mano de obra especializada, promoviendo trabajo, ingresos y desarrollo social en el campo.",
+        "Tras la implantación del viñedo viene la construcción del complejo agrícola, con la cava y el espacio de elaboración y comercialización de los vinos. Pronto tendremos grandes vinos y espumantes alegretenses para celebrar la vida y sus buenos momentos. Sigue la evolución del viñedo por Instagram."
+      ],
+      "en": [
+        "Vinhas do Alegrete is planting a dream on the Pampa frontier: a winery in rural Alegrete. The region, between the 30th and 40th parallels south, has good soil and a wide temperature range, the right conditions for fine vineyards and wines.",
+        "The project began with 4.6 hectares of vineyard and around 20,000 vines of the Chardonnay, Cabernet Sauvignon, Merlot and Tannat varieties. A modern drip irrigation system delivers just the right amount of water and fertilizer, and an anti-frost system protects the vines from weather extremes. Daily care is carried out by skilled workers, fostering jobs, income and social development in the countryside.",
+        "Once the vineyard is established, the agricultural complex will follow, with the cellar and the space for producing and selling the wines. Soon there will be great Alegrete wines and sparkling wines to celebrate life and its good moments. Follow the vineyard's progress on Instagram."
+      ]
+    },
+    "link": {
+      "url": "https://www.instagram.com/vinhasdoalegrete/",
+      "label": {
+        "pt": "Siga no Instagram",
+        "es": "Síguenos en Instagram",
+        "en": "Follow on Instagram"
+      }
+    },
+    "tags": {
+      "pt": ["Vinícola", "Vinhedo", "Vinhos e espumantes", "Bioma Pampa", "Turismo rural"],
+      "es": ["Bodega", "Viñedo", "Vinos y espumantes", "Bioma Pampa", "Turismo rural"],
+      "en": ["Winery", "Vineyard", "Wines & sparkling", "Pampa Biome", "Rural tourism"]
+    }
+  },
+  {
+    "slug": "reuniao-ovinos-alegrete",
+    "destaque": true,
+    "tipo": { "pt": "Reunião", "es": "Reunión", "en": "Meeting" },
+    "programa": {
+      "pt": "Ovinos do Alegrete · Sindicato Rural de Alegrete",
+      "es": "Ovinos do Alegrete · Sindicato Rural de Alegrete",
+      "en": "Ovinos do Alegrete · Alegrete Rural Union"
+    },
+    "titulo": "Reunião do Ovinos do Alegrete",
+    "subtitulo": {
+      "pt": "Juntos pelo fortalecimento da ovinocultura em Alegrete",
+      "es": "Juntos por el fortalecimiento de la ovinocultura en Alegrete",
+      "en": "Together to strengthen sheep farming in Alegrete"
+    },
+    "imagem": "assets/divulgacoes/reuniao-ovinos-alegrete.jpg",
+    "imagemAlt": {
+      "pt": "Cartaz da Reunião do Ovinos do Alegrete, dia 23/06 às 18h, no stand do Sindicato Rural de Alegrete no Parque de Exposições Dr. Lauro Dornelles, com o logotipo Ovinos do Alegrete sobre um campo com ovelhas",
+      "es": "Cartel de la Reunión de Ovinos do Alegrete, el 23/06 a las 18h, en el stand del Sindicato Rural de Alegrete en el Parque de Exposiciones Dr. Lauro Dornelles, con el logotipo Ovinos do Alegrete sobre un campo con ovejas",
+      "en": "Poster for the Ovinos do Alegrete meeting, on June 23 at 6 PM, at the Alegrete Rural Union stand in the Dr. Lauro Dornelles Exhibition Park, featuring the Ovinos do Alegrete logo over a field with sheep"
+    },
+    "dataISO": "2026-06-23",
+    "quando": {
+      "pt": "23 de junho de 2026 · terça-feira",
+      "es": "23 de junio de 2026 · martes",
+      "en": "June 23, 2026 · Tuesday"
+    },
+    "horario": {
+      "pt": "18h",
+      "es": "18h",
+      "en": "6 PM"
+    },
+    "local": {
+      "pt": "Stand do Sindicato Rural de Alegrete · Parque de Exposições Dr. Lauro Dornelles",
+      "es": "Stand del Sindicato Rural de Alegrete · Parque de Exposiciones Dr. Lauro Dornelles",
+      "en": "Alegrete Rural Union stand · Dr. Lauro Dornelles Exhibition Park"
+    },
+    "corpo": {
+      "pt": [
+        "Estão todos convidados! A sua participação é muito importante para o fortalecimento da ovinocultura em Alegrete. Esperamos por você. Confira abaixo a pauta da reunião de terça-feira, 23/06:",
+        "a) Levantamento do número de cordeiros (magros e gordos) para comercialização na primavera (outubro a dezembro);",
+        "b) Relato sobre a venda coletiva e a possibilidade de comercializações futuras, com Juliana e Roberto;",
+        "c) Apresentação de preços (frigoríficos e invernadores);",
+        "d) Apresentação e depoimentos sobre a participação nos eventos de Santa Margarida e Uruguaiana;",
+        "e) Calendário de reuniões de 2026."
+      ],
+      "es": [
+        "¡Están todos invitados! Tu participación es muy importante para el fortalecimiento de la ovinocultura en Alegrete. Te esperamos. Mira a continuación el orden del día de la reunión del martes, 23/06:",
+        "a) Relevamiento del número de corderos (magros y gordos) para la comercialización en primavera (octubre a diciembre);",
+        "b) Informe sobre la venta colectiva y la posibilidad de comercializaciones futuras, con Juliana y Roberto;",
+        "c) Presentación de precios (frigoríficos e invernadores);",
+        "d) Presentación y testimonios sobre la participación en los eventos de Santa Margarida y Uruguaiana;",
+        "e) Calendario de reuniones de 2026."
+      ],
+      "en": [
+        "Everyone is invited! Your participation is very important to strengthen sheep farming in Alegrete. We hope to see you there. Check out the agenda for Tuesday's meeting, June 23:",
+        "a) Survey of the number of lambs (lean and fat) for sale in the spring (October to December);",
+        "b) Report on the collective sale and the possibility of future sales, with Juliana and Roberto;",
+        "c) Presentation of prices (slaughterhouses and finishers);",
+        "d) Presentation and testimonials about participation in the Santa Margarida and Uruguaiana events;",
+        "e) 2026 meeting calendar."
+      ]
+    },
+    "tags": {
+      "pt": ["Ovinocultura", "Cordeiros", "Comercialização", "Sindicato Rural", "Pecuária"],
+      "es": ["Ovinocultura", "Corderos", "Comercialización", "Sindicato Rural", "Ganadería"],
+      "en": ["Sheep farming", "Lambs", "Marketing", "Rural Union", "Livestock"]
+    }
+  },
+  {
+    "slug": "oficina-sabores-saberes-pampa",
+    "destaque": true,
+    "tipo": { "pt": "Oficina", "es": "Taller", "en": "Workshop" },
+    "programa": {
+      "pt": "Caminhos do Pampa · Programa Pró-Pampa",
+      "es": "Caminhos do Pampa · Programa Pró-Pampa",
+      "en": "Caminhos do Pampa · Pró-Pampa Program"
+    },
+    "titulo": "Sabores e Saberes do Pampa",
+    "subtitulo": {
+      "pt": "2ª edição · Caminhos para valorizar, produzir e comercializar produtos locais",
+      "es": "2ª edición · Caminos para valorizar, producir y comercializar productos locales",
+      "en": "2nd edition · Paths to value, produce and sell local products"
+    },
+    "imagem": "assets/divulgacoes/sabores-saberes-pampa.jpg",
+    "imagemAlt": {
+      "pt": "Cartaz da 2ª edição da Oficina Sabores e Saberes do Pampa, no Quilombo Rincão da Chirca em Rosário do Sul, dia 20/06 das 9h às 17h, com foto de pessoas em uma mesa com conservas e geleias",
+      "es": "Cartel de la 2ª edición del Taller Sabores e Saberes do Pampa, en el Quilombo Rincão da Chirca en Rosário do Sul, el 20/06 de 9h a 17h, con foto de personas en una mesa con conservas y mermeladas",
+      "en": "Poster for the 2nd edition of the Sabores e Saberes do Pampa workshop, at Quilombo Rincão da Chirca in Rosário do Sul, on June 20 from 9 AM to 5 PM, with a photo of people at a table with preserves and jams"
+    },
+    "dataISO": "2026-06-20",
+    "quando": {
+      "pt": "20 de junho de 2026 · sábado",
+      "es": "20 de junio de 2026 · sábado",
+      "en": "June 20, 2026 · Saturday"
+    },
+    "horario": {
+      "pt": "Das 9h às 17h",
+      "es": "De 9h a 17h",
+      "en": "9 AM to 5 PM"
+    },
+    "local": {
+      "pt": "Quilombo Rincão da Chirca · Rosário do Sul/RS",
+      "es": "Quilombo Rincão da Chirca · Rosário do Sul/RS",
+      "en": "Quilombo Rincão da Chirca · Rosário do Sul/RS"
+    },
+    "corpo": {
+      "pt": [
+        "Neste sábado, 20/06, acontece a segunda edição da Oficina Sabores e Saberes do Pampa, no Quilombo Rincão da Chirca, em Rosário do Sul. O encontro vai falar sobre formas de gerar renda a partir da alimentação, dos produtos locais e dos saberes do campo.",
+        "Serão abordadas boas práticas na preparação de alimentos, rotulagem de produtos, como valorizar os ingredientes e receitas da região, oportunidades para a venda de produtos locais e a alimentação para visitantes e caminhantes da Trilha Caminhos do Pampa.",
+        "A atividade é voltada para produtores rurais, empreendedores locais e todas as pessoas interessadas em transformar seus conhecimentos e produtos em novas oportunidades de renda. Participação gratuita — venha trocar experiências, aprender e conhecer novas possibilidades para sua propriedade e sua comunidade."
+      ],
+      "es": [
+        "Este sábado, 20/06, se realiza la segunda edición del Taller Sabores e Saberes do Pampa, en el Quilombo Rincão da Chirca, en Rosário do Sul. El encuentro hablará sobre formas de generar ingresos a partir de la alimentación, de los productos locales y de los saberes del campo.",
+        "Se abordarán buenas prácticas en la preparación de alimentos, el etiquetado de productos, cómo valorizar los ingredientes y recetas de la región, oportunidades para la venta de productos locales y la alimentación para visitantes y caminantes del Sendero Caminhos do Pampa.",
+        "La actividad está dirigida a productores rurales, emprendedores locales y todas las personas interesadas en transformar sus conocimientos y productos en nuevas oportunidades de ingresos. Participación gratuita — ven a intercambiar experiencias, aprender y conocer nuevas posibilidades para tu propiedad y tu comunidad."
+      ],
+      "en": [
+        "This Saturday, June 20, the second edition of the Sabores e Saberes do Pampa workshop takes place at Quilombo Rincão da Chirca, in Rosário do Sul. The gathering will explore ways to generate income from food, local products and rural knowledge.",
+        "It will cover good food-preparation practices, product labeling, how to add value to the region's ingredients and recipes, opportunities for selling local products, and catering for visitors and hikers of the Caminhos do Pampa Trail.",
+        "The activity is aimed at rural producers, local entrepreneurs and anyone interested in turning their knowledge and products into new income opportunities. Free participation — come to share experiences, learn and discover new possibilities for your property and your community."
+      ]
+    },
+    "link": {
+      "url": "https://forms.gle/QdsJ7JwgeegqpcrC7",
+      "label": {
+        "pt": "Inscreva-se",
+        "es": "Inscríbete",
+        "en": "Sign up"
+      }
+    },
+    "tags": {
+      "pt": ["Gastronomia", "Produtos locais", "Geração de renda", "Caminhos do Pampa", "Participação gratuita"],
+      "es": ["Gastronomía", "Productos locales", "Generación de ingresos", "Caminhos do Pampa", "Participación gratuita"],
+      "en": ["Gastronomy", "Local products", "Income generation", "Caminhos do Pampa", "Free participation"]
+    }
+  },
+  {
+    "slug": "palestra-reforma-tributaria",
+    "destaque": true,
+    "tipo": { "pt": "Palestra", "es": "Charla", "en": "Talk" },
+    "programa": {
+      "pt": "Sindicato Rural de Alegrete · SENAR Rio Grande do Sul",
+      "es": "Sindicato Rural de Alegrete · SENAR Rio Grande do Sul",
+      "en": "Alegrete Rural Union · SENAR Rio Grande do Sul"
+    },
+    "titulo": "Reforma Tributária no Agronegócio e seus Impactos",
+    "subtitulo": {
+      "pt": "Palestra imperdível para o agronegócio",
+      "es": "Charla imperdible para el agronegocio",
+      "en": "A must-see talk for agribusiness"
+    },
+    "imagem": "assets/divulgacoes/reforma-tributaria.jpg",
+    "imagemAlt": {
+      "pt": "Cartaz da palestra Reforma Tributária no Agronegócio e seus Impactos, com o palestrante Márcio Zimmermann, na Sede do Sindicato Rural de Alegrete",
+      "es": "Cartel de la charla Reforma Tributaria en el Agronegocio y sus Impactos, con el disertante Márcio Zimmermann, en la Sede del Sindicato Rural de Alegrete",
+      "en": "Poster for the talk Tax Reform in Agribusiness and its Impacts, featuring speaker Márcio Zimmermann, at the Alegrete Rural Union headquarters"
+    },
+    "dataISO": "2026-07-13",
+    "quando": {
+      "pt": "13 de julho de 2026 · segunda-feira",
+      "es": "13 de julio de 2026 · lunes",
+      "en": "July 13, 2026 · Monday"
+    },
+    "horario": {
+      "pt": "8h",
+      "es": "8h",
+      "en": "8 AM"
+    },
+    "local": {
+      "pt": "Sede do Sindicato Rural de Alegrete",
+      "es": "Sede del Sindicato Rural de Alegrete",
+      "en": "Alegrete Rural Union headquarters"
+    },
+    "palestrante": {
+      "pt": "Palestrante: Márcio Zimmermann",
+      "es": "Disertante: Márcio Zimmermann",
+      "en": "Speaker: Márcio Zimmermann"
+    },
+    "corpo": {
+      "pt": [
+        "A Reforma Tributária está chegando e trará mudanças importantes para produtores rurais, empresas e toda a cadeia do agro. Venha entender os impactos, esclarecer dúvidas e se preparar para esse novo cenário.",
+        "Garanta sua participação e fique por dentro das principais mudanças que afetam o setor agropecuário. Inscrições pelo WhatsApp (55) 9 9631-0916."
+      ],
+      "es": [
+        "La Reforma Tributaria está llegando y traerá cambios importantes para productores rurales, empresas y toda la cadena del agro. Ven a entender los impactos, aclarar dudas y prepararte para este nuevo escenario.",
+        "Garantiza tu participación y mantente al día con los principales cambios que afectan al sector agropecuario. Inscripciones por WhatsApp (55) 9 9631-0916."
+      ],
+      "en": [
+        "Tax Reform is on its way and will bring important changes for rural producers, companies and the entire agribusiness chain. Come understand the impacts, clear up your questions and get ready for this new scenario.",
+        "Secure your spot and stay on top of the main changes affecting the agricultural sector. Sign up via WhatsApp (55) 9 9631-0916."
+      ]
+    },
+    "tags": {
+      "pt": ["Reforma Tributária", "Agronegócio", "Sindicato Rural", "SENAR", "Produtores rurais"],
+      "es": ["Reforma Tributaria", "Agronegocio", "Sindicato Rural", "SENAR", "Productores rurales"],
+      "en": ["Tax Reform", "Agribusiness", "Rural Union", "SENAR", "Rural producers"]
+    }
+  },
+  {
+    "slug": "festival-mesa-gaucha",
+    "destaque": true,
+    "tipo": { "pt": "Festival", "es": "Festival", "en": "Festival" },
+    "programa": {
+      "pt": "Secretaria de Turismo do Estado do Rio Grande do Sul",
+      "es": "Secretaría de Turismo del Estado de Rio Grande do Sul",
+      "en": "Rio Grande do Sul State Department of Tourism"
+    },
+    "titulo": "Festival Mesa Gaúcha",
+    "subtitulo": {
+      "pt": "Missão Técnica Turismo em Movimento 2026",
+      "es": "Misión Técnica Turismo en Movimiento 2026",
+      "en": "Tourism in Motion 2026 Technical Mission"
+    },
+    "imagem": "assets/divulgacoes/festival-mesa-gaucha.jpg",
+    "imagemAlt": {
+      "pt": "Folder do Festival Mesa Gaúcha e da Missão Técnica Turismo em Movimento 2026, em Alegrete/RS",
+      "es": "Folleto del Festival Mesa Gaúcha y de la Misión Técnica Turismo en Movimiento 2026, en Alegrete/RS",
+      "en": "Flyer for the Festival Mesa Gaúcha and the Tourism in Motion 2026 Technical Mission, in Alegrete/RS"
+    },
+    "dataISO": "2026-06-23",
+    "quando": {
+      "pt": "23 de junho de 2026 · terça-feira",
+      "es": "23 de junio de 2026 · martes",
+      "en": "June 23, 2026 · Tuesday"
+    },
+    "horario": {
+      "pt": "13h30",
+      "es": "13h30",
+      "en": "1:30 PM"
+    },
+    "local": {
+      "pt": "Restaurante do Parque Dr. Lauro Dornelles · Av. Tiarajú, 1685 · Alegrete/RS",
+      "es": "Restaurante do Parque Dr. Lauro Dornelles · Av. Tiarajú, 1685 · Alegrete/RS",
+      "en": "Restaurante do Parque Dr. Lauro Dornelles · Av. Tiarajú, 1685 · Alegrete/RS"
+    },
+    "corpo": {
+      "pt": [
+        "A Secretaria de Turismo do Estado do Rio Grande do Sul convida para o Festival Mesa Gaúcha e a Missão Técnica Turismo em Movimento 2026, em Alegrete.",
+        "Uma oportunidade para valorizar a gastronomia, a cultura e o turismo do estado, reunindo gestores, empreendedores e a comunidade em torno da mesa gaúcha. Inscreva-se pelo formulário oficial e participe."
+      ],
+      "es": [
+        "La Secretaría de Turismo del Estado de Rio Grande do Sul invita al Festival Mesa Gaúcha y a la Misión Técnica Turismo en Movimiento 2026, en Alegrete.",
+        "Una oportunidad para valorizar la gastronomía, la cultura y el turismo del estado, reuniendo a gestores, emprendedores y la comunidad alrededor de la mesa gaúcha. Inscríbete mediante el formulario oficial y participa."
+      ],
+      "en": [
+        "The Rio Grande do Sul State Department of Tourism invites you to the Festival Mesa Gaúcha and the Tourism in Motion 2026 Technical Mission, in Alegrete.",
+        "A chance to celebrate the state's cuisine, culture and tourism, bringing together managers, entrepreneurs and the community around the gaúcho table. Sign up through the official form and take part."
+      ]
+    },
+    "link": {
+      "url": "https://forms.gle/7e9soJjXH8yfB6zBA",
+      "label": {
+        "pt": "Inscreva-se",
+        "es": "Inscríbete",
+        "en": "Sign up"
+      }
+    },
+    "tags": {
+      "pt": ["Gastronomia", "Mesa Gaúcha", "Turismo", "Secretaria de Turismo RS"],
+      "es": ["Gastronomía", "Mesa Gaúcha", "Turismo", "Secretaría de Turismo RS"],
+      "en": ["Gastronomy", "Gaúcho Table", "Tourism", "RS Tourism Department"]
+    }
+  },
+  {
+    "slug": "english-meetup-junho",
+    "destaque": true,
+    "tipo": { "pt": "Encontro", "es": "Encuentro", "en": "Meetup" },
+    "titulo": "English Meetup Alegrete · Junho",
+    "subtitulo": {
+      "pt": "Inglês na prática, novas amizades e boas conversas",
+      "es": "Inglés en la práctica, nuevas amistades y buenas charlas",
+      "en": "English in practice, new friendships and great conversations"
+    },
+    "imagem": "assets/divulgacoes/english-meetup-junho.jpg",
+    "imagemAlt": {
+      "pt": "Card do English Meetup Alegrete de junho, com a bandeira do Reino Unido e os dois próximos encontros: 17/06 na La Boqueria e 24/06 noite de karaokê no Cocktails and Dreams",
+      "es": "Tarjeta del English Meetup Alegrete de junio, con la bandera del Reino Unido y los dos próximos encuentros: 17/06 en La Boqueria y 24/06 noche de karaoke en Cocktails and Dreams",
+      "en": "June English Meetup Alegrete card, featuring the United Kingdom flag and the two upcoming meetups: 06/17 at La Boqueria and 06/24 karaoke night at Cocktails and Dreams"
+    },
+    "dataISO": "2026-06-17",
+    "quando": {
+      "pt": "17 e 24 de junho de 2026 · quartas-feiras",
+      "es": "17 y 24 de junio de 2026 · miércoles",
+      "en": "June 17 and 24, 2026 · Wednesdays"
+    },
+    "horario": {
+      "pt": "19h30 às 21h30",
+      "es": "19h30 a 21h30",
+      "en": "7:30 PM to 9:30 PM"
+    },
+    "local": {
+      "pt": "17/06 La Boqueria · 24/06 Cocktails and Dreams",
+      "es": "17/06 La Boqueria · 24/06 Cocktails and Dreams",
+      "en": "Jun 17 La Boqueria · Jun 24 Cocktails and Dreams"
+    },
+    "corpo": {
+      "pt": [
+        "Quer praticar inglês, conhecer pessoas novas e participar de conversas descontraídas? Então vem pro Meetup Alegrete! Ambiente leve, acolhedor e cheio de boas conversas.",
+        "Próximos encontros: 17/06 na La Boqueria, das 19h30 às 21h30; e 24/06 com noite de karaokê no Cocktails and Dreams, também das 19h30 às 21h30. Inglês na prática, novas amizades e muita diversão. Chame os amigos e venha fazer parte da nossa comunidade!"
+      ],
+      "es": [
+        "¿Quieres practicar inglés, conocer gente nueva y participar de charlas distendidas? ¡Entonces ven al Meetup Alegrete! Un ambiente ligero, acogedor y lleno de buenas conversaciones.",
+        "Próximos encuentros: 17/06 en La Boqueria, de 19h30 a 21h30; y 24/06 con noche de karaoke en Cocktails and Dreams, también de 19h30 a 21h30. Inglés en la práctica, nuevas amistades y mucha diversión. ¡Invita a tus amigos y ven a formar parte de nuestra comunidad!"
+      ],
+      "en": [
+        "Want to practice English, meet new people and join relaxed conversations? Then come to Meetup Alegrete! A light, welcoming atmosphere full of great conversations.",
+        "Upcoming meetups: June 17 at La Boqueria, from 7:30 to 9:30 PM; and June 24 with a karaoke night at Cocktails and Dreams, also from 7:30 to 9:30 PM. English in practice, new friendships and lots of fun. Bring your friends and become part of our community!"
+      ]
+    },
+    "tags": {
+      "pt": ["Inglês", "Conversação", "English Club", "Comunidade", "Karaokê"],
+      "es": ["Inglés", "Conversación", "English Club", "Comunidad", "Karaoke"],
+      "en": ["English", "Conversation", "English Club", "Community", "Karaoke"]
+    }
+  },
+  {
+    "slug": "palestra-fitopampa",
+    "destaque": true,
+    "tipo": { "pt": "Palestra", "es": "Charla", "en": "Talk" },
+    "programa": {
+      "pt": "Programa Municipal de Turismo Rural e Agroturismo de Alegrete-RS",
+      "es": "Programa Municipal de Turismo Rural y Agroturismo de Alegrete-RS",
+      "en": "Alegrete Municipal Rural Tourism & Agritourism Program"
+    },
+    "titulo": "FitoPampa: Da Planta ao Bioinsumo",
+    "subtitulo": {
+      "pt": "Inovação para Agricultores e Pecuaristas",
+      "es": "Innovación para Agricultores y Ganaderos",
+      "en": "Innovation for Farmers and Ranchers"
+    },
+    "tema": {
+      "pt": "Os óleos essenciais do Bioma Pampa",
+      "es": "Los aceites esenciales del Bioma Pampa",
+      "en": "Essential oils of the Pampa Biome"
+    },
+    "imagem": "assets/divulgacoes/fitopampa.jpg",
+    "imagemAlt": {
+      "pt": "Folder da palestra FitoPampa: Da Planta ao Bioinsumo, com a palestrante e plantas nativas do Pampa",
+      "es": "Folleto de la charla FitoPampa: De la Planta al Bioinsumo, con la disertante y plantas nativas del Pampa",
+      "en": "Flyer for the FitoPampa lecture: From Plant to Bioinput, featuring the speaker and native Pampa plants"
+    },
+    "dataISO": "2026-06-15",
+    "quando": {
+      "pt": "15 de junho de 2026 · segunda-feira",
+      "es": "15 de junio de 2026 · lunes",
+      "en": "June 15, 2026 · Monday"
+    },
+    "horario": {
+      "pt": "15h · integrada à pauta da reunião do COMTUR",
+      "es": "15h · integrada al orden del día de la reunión del COMTUR",
+      "en": "3 PM · part of the COMTUR meeting agenda"
+    },
+    "local": "CTG Farroupilha · Oficina de Pátria",
+    "palestrante": {
+      "pt": "Eng.ª Agr.ª Dr.ª Adriana Carla Dias Trevisan · Professora da Universidade Estadual do Rio Grande do Sul (UERGS), campus Santana do Livramento-RS",
+      "es": "Ing.ª Agr.ª Dra. Adriana Carla Dias Trevisan · Profesora de la Universidad Estatal de Rio Grande do Sul (UERGS), campus Santana do Livramento-RS",
+      "en": "Agr. Eng. Dr. Adriana Carla Dias Trevisan · Professor at the State University of Rio Grande do Sul (UERGS), Santana do Livramento-RS campus"
+    },
+    "corpo": {
+      "pt": [
+        "Uma oportunidade para conhecer o potencial das espécies nativas do Bioma Pampa e suas aplicações na produção de bioinsumos, agregando inovação, sustentabilidade e novas alternativas para agricultores e pecuaristas.",
+        "Artesãos, produtores e empreendedores que trabalham com plantas, óleos essenciais, essências, aromas e produtos naturais têm presença muito importante neste evento. Será abordado o potencial de extração de óleos essenciais de plantas do Bioma Pampa, bem como as possibilidades de transformação dessas matérias-primas em produtos agroindustrializados, agregando valor à produção local e abrindo novas oportunidades de negócios, inovação e desenvolvimento sustentável."
+      ],
+      "es": [
+        "Una oportunidad para conocer el potencial de las especies nativas del Bioma Pampa y sus aplicaciones en la producción de bioinsumos, sumando innovación, sostenibilidad y nuevas alternativas para agricultores y ganaderos.",
+        "Artesanos, productores y emprendedores que trabajan con plantas, aceites esenciales, esencias, aromas y productos naturales tienen una presencia muy importante en este evento. Se abordará el potencial de extracción de aceites esenciales de plantas del Bioma Pampa, así como las posibilidades de transformar esas materias primas en productos agroindustrializados, agregando valor a la producción local y abriendo nuevas oportunidades de negocio, innovación y desarrollo sostenible."
+      ],
+      "en": [
+        "A chance to discover the potential of the Pampa Biome's native species and their applications in producing bioinputs, bringing innovation, sustainability and new alternatives for farmers and ranchers.",
+        "Artisans, producers and entrepreneurs working with plants, essential oils, essences, aromas and natural products play an important role at this event. It will cover the potential for extracting essential oils from Pampa Biome plants, as well as the possibilities of transforming these raw materials into agro-industrial products, adding value to local production and opening new opportunities for business, innovation and sustainable development."
+      ]
+    },
+    "tags": {
+      "pt": ["Turismo Rural", "Bioinsumos", "Óleos essenciais", "Bioma Pampa", "Agroindústria"],
+      "es": ["Turismo Rural", "Bioinsumos", "Aceites esenciales", "Bioma Pampa", "Agroindustria"],
+      "en": ["Rural Tourism", "Bioinputs", "Essential oils", "Pampa Biome", "Agro-industry"]
+    }
+  },
+  {
+    "slug": "oficina-trabalho-em-equipe",
+    "destaque": false,
+    "tipo": { "pt": "Oficina", "es": "Taller", "en": "Workshop" },
+    "programa": {
+      "pt": "Programa Municipal de Turismo Rural e Agroturismo de Alegrete-RS",
+      "es": "Programa Municipal de Turismo Rural y Agroturismo de Alegrete-RS",
+      "en": "Alegrete Municipal Rural Tourism & Agritourism Program"
+    },
+    "titulo": "Trabalho em Equipe",
+    "subtitulo": {
+      "pt": "Entre relações, desafios e conexões",
+      "es": "Entre relaciones, desafíos y conexiones",
+      "en": "Among relationships, challenges and connections"
+    },
+    "imagem": "assets/divulgacoes/trabalho-em-equipe.jpg",
+    "imagemAlt": {
+      "pt": "Cartaz da oficina Trabalho em Equipe, com a instrutora psicóloga Bárbara Correia",
+      "es": "Cartel del taller Trabajo en Equipo, con la instructora psicóloga Bárbara Correia",
+      "en": "Poster for the Teamwork workshop, featuring instructor psychologist Bárbara Correia"
+    },
+    "dataISO": "2026-06-15",
+    "quando": {
+      "pt": "15 de junho de 2026 · segunda-feira",
+      "es": "15 de junio de 2026 · lunes",
+      "en": "June 15, 2026 · Monday"
+    },
+    "horario": {
+      "pt": "18h",
+      "es": "18h",
+      "en": "6 PM"
+    },
+    "local": "CTG Farroupilha · Oficina de Pátria",
+    "palestrante": {
+      "pt": "Instrutora: Psicóloga Bárbara Correia",
+      "es": "Instructora: Psicóloga Bárbara Correia",
+      "en": "Instructor: Psychologist Bárbara Correia"
+    },
+    "corpo": {
+      "pt": [
+        "Oficina voltada ao fortalecimento das relações interpessoais no ambiente de trabalho, abordando a importância da comunicação, da cooperação e da construção de conexões saudáveis para o desenvolvimento de equipes mais integradas, produtivas e eficientes. Público-alvo: participantes do Programa Municipal de Turismo Rural e Agroturismo.",
+        "Após a oficina, haverá jantar por adesão aos participantes, preparado pelo chefe de cozinha José Pedro Rosso Gomes, ao valor de R$ 15,00 por pessoa. Favor confirmar presença pelo WhatsApp (55) 99931-4771."
+      ],
+      "es": [
+        "Taller orientado al fortalecimiento de las relaciones interpersonales en el ambiente de trabajo, abordando la importancia de la comunicación, la cooperación y la construcción de conexiones saludables para el desarrollo de equipos más integrados, productivos y eficientes. Público destinatario: participantes del Programa Municipal de Turismo Rural y Agroturismo.",
+        "Tras el taller habrá una cena por adhesión para los participantes, preparada por el chef José Pedro Rosso Gomes, al valor de R$ 15,00 por persona. Por favor, confirme su asistencia por WhatsApp (55) 99931-4771."
+      ],
+      "en": [
+        "A workshop focused on strengthening interpersonal relationships in the workplace, addressing the importance of communication, cooperation and building healthy connections to develop more integrated, productive and efficient teams. Target audience: participants of the Municipal Rural Tourism & Agritourism Program.",
+        "After the workshop, participants can join an optional dinner prepared by chef José Pedro Rosso Gomes, priced at R$ 15.00 per person. Please confirm your attendance via WhatsApp (55) 99931-4771."
+      ]
+    },
+    "tags": {
+      "pt": ["Trabalho em equipe", "Comunicação", "Relações interpessoais", "Desenvolvimento de equipes"],
+      "es": ["Trabajo en equipo", "Comunicación", "Relaciones interpersonales", "Desarrollo de equipos"],
+      "en": ["Teamwork", "Communication", "Interpersonal skills", "Team development"]
+    }
+  }
+]

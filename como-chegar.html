@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Como Chegar & Transporte · Alegrete | Um baita destino</title>
+  <meta name="description" content="Como chegar a Alegrete: aeroportos, ônibus para Porto Alegre, Buenos Aires e Montevidéu, rodovias e distâncias." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_getting">Como Chegar</span></div>
+      <h1 data-i18n="getting_h">Como chegar a Alegrete</h1>
+      <p class="lead" data-i18n="getting_lead">Como chegar e como sair: rodovias, ônibus, aeroportos e as distâncias que conectam Alegrete ao mundo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="eyebrow" data-i18n="getting_pre">Logística</span><h2 data-i18n="getting_h">Como chegar a Alegrete</h2></div>
+      <div class="grid grid-3">
+        <div class="feature reveal"><span class="ico"><i data-lucide="plane"></i></span><div><h4 data-i18n="getting_air_h">De avião</h4><p data-i18n="getting_air_p"></p></div></div>
+        <div class="feature reveal" data-delay="80"><span class="ico"><i data-lucide="car"></i></span><div><h4 data-i18n="getting_road_h">De carro</h4><p data-i18n="getting_road_p"></p></div></div>
+        <div class="feature reveal" data-delay="160"><span class="ico"><i data-lucide="bus"></i></span><div><h4 data-i18n="getting_bus_h">De ônibus</h4><p data-i18n="getting_bus_p"></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal"><span class="eyebrow" data-i18n="getting_air_t">Aeroportos próximos</span><h2 data-i18n="getting_air_t">Aeroportos próximos</h2></div>
+      <div class="grid grid-3">
+        <div class="card reveal"><div class="card-body"><span class="chip">~12 km</span><h3>Gaudêncio Machado Ramos</h3><p>Alegrete · BR-290, km 592</p></div></div>
+        <div class="card reveal" data-delay="60"><div class="card-body"><span class="chip">~150 km</span><h3>Aeroporto de Uruguaiana</h3><p>Rubem Berta (URG)</p></div></div>
+        <div class="card reveal" data-delay="120"><div class="card-body"><span class="chip">~218 km</span><h3>Aeroporto de Santa Maria</h3><p>Santa Maria (RIA)</p></div></div>
+        <div class="card reveal"><div class="card-body"><span class="chip">~280 km</span><h3>Sepé Tiaraju</h3><p>Santo Ângelo (GEL)</p></div></div>
+        <div class="card reveal" data-delay="60"><div class="card-body"><span class="chip">~490 km</span><h3>Salgado Filho</h3><p>Porto Alegre (POA)</p><a class="row" href="https://portoalegre-airport.com.br/" target="_blank" rel="noopener" style="font-size:0.85rem;color:var(--terra)"><i data-lucide="globe" style="width:15px;height:15px"></i> <span data-i18n="getting_official_site">Site oficial</span></a></div></div>
+        <div class="card reveal" data-delay="120"><div class="card-body"><span class="chip terra">Hub</span><h3>Uruguaiana</h3><p>Conexões para Buenos Aires e Montevidéu</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="getting_bus_companies_pre">Rodoviária & ônibus</span>
+        <h2 data-i18n="getting_bus_companies_h">Empresas de ônibus e passagens</h2>
+        <p data-i18n="getting_bus_companies_p">A Estação Rodoviária de Alegrete (Praça Osvaldo Aranha, 20 · Bairro Canudos) reúne linhas intermunicipais, interestaduais e internacionais. Compre direto nos canais oficiais.</p>
+      </div>
+      <div class="grid grid-3">
+        <a class="card card-link reveal" href="https://www.rodoviariaalegrete.com.br/" target="_blank" rel="noopener"><div class="card-body"><span class="chip terra">Terminal</span><h3>Rodoviária de Alegrete</h3><p>Passagens, horários e encomendas · (55) 3422-2262.</p><span class="row" style="color:var(--terra)"><i data-lucide="globe"></i> <span data-i18n="getting_buy_ticket">Comprar passagem</span></span></div></a>
+        <a class="card card-link reveal" data-delay="60" href="https://planalto.com.br/" target="_blank" rel="noopener"><div class="card-body"><span class="chip">RS · interestadual</span><h3>Planalto Transportes</h3><p>Porto Alegre, Santa Maria, Uruguaiana e São Paulo.</p><span class="chip gold" style="margin:4px 0 10px"><i data-lucide="badge-percent" style="width:13px;height:13px;vertical-align:-2px"></i> <span data-i18n="getting_disc_chip">Desconto: professor, estudante e militar</span></span><span class="row" style="color:var(--terra)"><i data-lucide="globe"></i> <span data-i18n="getting_official_site">Site oficial</span></span></div></a>
+        <a class="card card-link reveal" data-delay="120" href="https://www.viacaoouroeprata.com.br/" target="_blank" rel="noopener"><div class="card-body"><span class="chip">RS · longa distância</span><h3>Viação Ouro e Prata</h3><p>Linhas pelo RS e conexões de longa distância.</p><span class="row" style="color:var(--terra)"><i data-lucide="globe"></i> <span data-i18n="getting_official_site">Site oficial</span></span></div></a>
+        <a class="card card-link reveal" href="https://www.saopedrobus.com.br/" target="_blank" rel="noopener"><div class="card-body"><span class="chip">RS · regional</span><h3>Expresso São Pedro</h3><p>Fronteira Oeste, Santa Maria e Missões.</p><span class="row" style="color:var(--terra)"><i data-lucide="globe"></i> <span data-i18n="getting_official_site">Site oficial</span></span></div></a>
+        <a class="card card-link reveal" data-delay="60" href="https://viacaosaojoao.com.br/" target="_blank" rel="noopener"><div class="card-body"><span class="chip">RS · regional</span><h3>Viação São João</h3><p>Ligações regionais na Fronteira Oeste.</p><span class="row" style="color:var(--terra)"><i data-lucide="globe"></i> <span data-i18n="getting_official_site">Site oficial</span></span></div></a>
+        <div class="card reveal" data-delay="120"><div class="card-body"><span class="chip gold">Internacional</span><h3>Pereira Tur & Chilebus</h3><p data-i18n="getting_intl_bus">Linhas internacionais para Argentina, Uruguai e Chile via Uruguaiana, consulte na rodoviária.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap split" style="align-items:start;">
+      <div class="reveal">
+        <div class="section-head"><span class="eyebrow" data-i18n="getting_dist_h">Distâncias a partir de Alegrete</span><h2 data-i18n="getting_dist_h">Distâncias a partir de Alegrete</h2></div>
+        <table class="dist-table">
+          <thead><tr><th data-i18n="getting_dist_dest">Destino</th><th data-i18n="getting_dist_km">Distância</th></tr></thead>
+          <tbody id="distBody"></tbody>
+        </table>
+      </div>
+      <div class="reveal" data-delay="120">
+        <div class="section-head"><span class="eyebrow" data-i18n="getting_map_h">Alegrete no mapa</span><h2 data-i18n="getting_map_h">Alegrete no mapa</h2></div>
+        <div class="map-shell"><div id="map" class="leaflet-map" style="height:420px"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="getting_mob_pre">Mobilidade na cidade</span>
+        <h2 data-i18n="getting_mob_h">Como se locomover em Alegrete</h2>
+        <p data-i18n="getting_mob_p">Em Alegrete, o deslocamento urbano é feito principalmente por táxi, rádio-táxi e transporte coletivo. Apps como Uber e 99 têm cobertura limitada ou indisponível, prefira os serviços locais abaixo.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="feature reveal"><span class="ico"><i data-lucide="car-taxi-front"></i></span><div><h4 data-i18n="getting_mob_taxi_h">Táxi & rádio-táxi</h4><p data-i18n="getting_mob_taxi_p">Pontos de táxi no centro, na rodoviária e nos principais bairros. O rádio-táxi atende por telefone e WhatsApp para corridas na cidade e ao aeroporto.</p></div></div>
+        <div class="feature reveal" data-delay="80"><span class="ico"><i data-lucide="smartphone"></i></span><div><h4 data-i18n="getting_mob_app_h">Aplicativos</h4><p data-i18n="getting_mob_app_p">Esqueça o Uber: em Alegrete o transporte por aplicativo é feito por opções locais como Rota77 e Garupa. Veja os destaques logo abaixo.</p></div></div>
+        <div class="feature reveal" data-delay="160"><span class="ico"><i data-lucide="bus-front"></i></span><div><h4 data-i18n="getting_mob_bus_h">Transporte coletivo</h4><p data-i18n="getting_mob_bus_p">Linhas urbanas conectam os bairros ao centro. Consulte itinerários e horários no terminal urbano.</p></div></div>
+      </div>
+      <div class="section-head reveal" style="margin-top:38px;">
+        <span class="eyebrow" data-i18n="getting_app_pre">Apps de transporte</span>
+        <h3 data-i18n="getting_app_h">Aplicativos de mobilidade urbana</h3>
+        <p data-i18n="getting_app_p">Em Alegrete, o Uber não é uma opção: o transporte por aplicativo é feito por apps locais e regionais. Baixe um deles antes de chegar para circular pela cidade com facilidade.</p>
+      </div>
+      <div class="grid grid-3">
+        <a class="card card-link reveal" href="https://vaiderota77.com/" target="_blank" rel="noopener"><div class="card-body"><span class="chip terra" data-i18n="getting_app_rota_chip">Nº 1 em Alegrete</span><h3>Rota77</h3><p data-i18n="getting_app_rota_p">O app de mobilidade urbana líder na cidade, com mais de mil corridas por dia. Escolha a categoria do veículo e acompanhe o trajeto em tempo real.</p><span class="row" style="color:var(--terra)"><i data-lucide="smartphone"></i> <span data-i18n="getting_app_download">Baixar o app</span></span></div></a>
+        <a class="card card-link reveal" data-delay="60" href="https://garupa.co/" target="_blank" rel="noopener"><div class="card-body"><span class="chip" data-i18n="getting_app_garupa_chip">Carro & moto</span><h3>Garupa</h3><p data-i18n="getting_app_garupa_p">App de mobilidade brasileiro com opção de mototáxi, mais rápido e econômico, e motoristas mulheres para passageiras.</p><span class="row" style="color:var(--terra)"><i data-lucide="smartphone"></i> <span data-i18n="getting_app_download">Baixar o app</span></span></div></a>
+        <div class="card reveal" data-delay="120"><div class="card-body"><span class="chip gold" data-i18n="getting_app_local_chip">Local</span><h3>Alegrete+</h3><p data-i18n="getting_app_mais_p">Aplicativo de transporte local. Procure por "Alegrete+" na loja de apps do seu celular e confirme a disponibilidade na chegada.</p></div></div>
+        <div class="card reveal" data-delay="160"><div class="card-body"><span class="chip" data-i18n="getting_app_mobja_chip">App de corridas</span><h3>Mobja</h3><p data-i18n="getting_app_mobja_p">Mais uma opção de mobilidade urbana por aplicativo em Alegrete. Procure por "Mobja" na loja de apps do seu celular para pedir corridas pela cidade.</p></div></div>
+      </div>
+      <div class="callout reveal" style="margin-top:26px;">
+        <h4><i data-lucide="badge-percent"></i> Planalto Transportes</h4>
+        <p data-i18n="getting_mob_disc">Dica: a Planalto Transportes oferece desconto para professores, estudantes e militares em linhas selecionadas, apresente a documentação ao comprar a passagem.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="getting_agencies_pre">Planeje com quem é daqui</span>
+        <h2 data-i18n="getting_agencies_h">Agências de turismo</h2>
+        <p data-i18n="getting_agencies_p">Agências locais ajudam a montar roteiros, reservar passagens e organizar passeios pela Fronteira Oeste e além.</p>
+      </div>
+      <div class="grid grid-3" id="agenciasList"></div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    document.addEventListener('core-ready', function () {
+      if (window.AlegreteContent) {
+        AlegreteContent.render({ listId: 'agenciasList', categories: ['agencia'] });
+      }
+    });
+    function flag(p) { return p === 'AR' ? '🇦🇷' : p === 'UY' ? '🇺🇾' : '🇧🇷'; }
+    function renderDistances() {
+      fetch('data/distancias.json').then(r => r.json()).then(list => {
+        const body = document.getElementById('distBody');
+        if (!body) return;
+        body.innerHTML = list.map(d => `<tr><td>${flag(d.pais)} ${d.destino}</td><td>${d.km} km</td></tr>`).join('');
+      });
+    }
+    document.addEventListener('core-ready', function () {
+      renderDistances();
+      if (window.L && document.getElementById('map')) {
+        const map = L.map('map', { scrollWheelZoom: false }).setView([-29.7831, -55.7919], 12);
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 19
+        }).addTo(map);
+        const icon = L.divIcon({ className: '', html: '<div class="pin" style="background:#b5482b"></div>', iconSize: [26,26], iconAnchor: [13,26], popupAnchor: [0,-24] });
+        L.marker([-29.7831, -55.7919], { icon }).addTo(map).bindPopup('<b>Alegrete</b><br>Fronteira Oeste · RS');
+        const rodIcon = L.divIcon({ className: '', html: '<div class="pin" style="background:#c98a2a"><span><i data-lucide="bus" style="width:13px;height:13px"></i></span></div>', iconSize: [26,26], iconAnchor: [13,26], popupAnchor: [0,-24] });
+        const rodName = window.t ? window.t('getting_pin_rodoviaria', 'Estação Rodoviária de Alegrete') : 'Estação Rodoviária de Alegrete';
+        const rodRoute = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Rodoviária de Alegrete RS');
+        L.marker([-29.779014, -55.789236], { icon: rodIcon }).addTo(map).bindPopup('<b>' + rodName + '</b><br>Praça Osvaldo Aranha, 20 · Canudos<br><a href="' + rodRoute + '" target="_blank" rel="noopener">' + (window.t ? window.t('see_route','Ver rota') : 'Ver rota') + '</a>');
+        setTimeout(() => { if (window.lucide) lucide.createIcons(); map.invalidateSize(); }, 120);
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabores & Gastronomia · Alegrete | Um baita destino</title>
+  <meta name="description" content="Onde comer em Alegrete: churrasco, linguiça campeira, restaurantes, bares e cafés com contato e localização no mapa." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_food">Sabores</span></div>
+      <h1 data-i18n="food_places_h">Restaurantes, bares e cafés</h1>
+      <p class="lead" data-i18n="food_lead">A capital da linguiça campeira: churrasco no fogo de chão, charque, queijos artesanais e o melhor da cozinha do Pampa.</p>
+    </div>
+  </section>
+
+  <!-- Typical food -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="food_typ_pre">Sabores da terra</span>
+        <h2 data-i18n="food_typ_h">O que provar em Alegrete</h2>
+        <p data-i18n="food_typ_p">A cozinha alegretense é puro Pampa: carne, fogo, fartura e o mate sempre por perto.</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="feature reveal"><span class="ico"><i data-lucide="flame"></i></span><div><h4 data-i18n="food_t1_h">Churrasco de chão</h4><p data-i18n="food_t1_p"></p></div></div>
+        <div class="feature reveal" data-delay="60"><span class="ico"><i data-lucide="link"></i></span><div><h4 data-i18n="food_t2_h">Linguiça campeira</h4><p data-i18n="food_t2_p"></p></div></div>
+        <div class="feature reveal" data-delay="120"><span class="ico"><i data-lucide="beef"></i></span><div><h4 data-i18n="food_t3_h">Charque & feijão</h4><p data-i18n="food_t3_p"></p></div></div>
+        <div class="feature reveal" data-delay="180"><span class="ico"><i data-lucide="cup-soda"></i></span><div><h4 data-i18n="food_t4_h">Doces & mate</h4><p data-i18n="food_t4_p"></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where to eat -->
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="food_places_pre">Onde comer</span>
+        <h2 data-i18n="food_places_h">Restaurantes, bares e cafés</h2>
+        <p data-i18n="food_places_p">Uma seleção de endereços com contato e localização.</p>
+      </div>
+      <div class="filter-bar" id="foodFilter"></div>
+      <div class="grid grid-3" id="foodList"></div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow" data-i18n="food_map_h">No mapa</span>
+        <h2 data-i18n="food_map_h">No mapa</h2>
+      </div>
+      <div class="map-shell reveal"><div id="map" class="leaflet-map"></div></div>
+    </div>
+  </section>
+
+  <!-- Feiras de produtos frescos -->
+  <section class="section" id="feiras">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" style="color:var(--green)" data-i18n="feiras_pre">Direto do produtor</span>
+        <h2 data-i18n="feiras_h">Feiras de produtos frescos</h2>
+        <p data-i18n="feiras_p">Hortaliças, queijos, cucas e mel direto de quem produz. As feiras de Alegrete aproximam o consumidor da agricultura familiar, com preço justo, alimento fresco e a economia girando na cidade.</p>
+      </div>
+      <div class="grid grid-3" id="feirasList"></div>
+      <p class="muted reveal" style="margin-top:22px;font-size:0.9rem;"><i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i> <span data-i18n="feiras_note">Dias e horários podem mudar a cada edição, confirme nos canais oficiais da Prefeitura e da Secretaria de Agricultura.</span></p>
+      <div class="callout reveal" style="margin-top:26px;">
+        <h4><i data-lucide="sprout"></i> <span data-i18n="feiras_take_h">Compre de quem produz</span></h4>
+        <p data-i18n="feiras_take_p">Levar um queijo colonial, uma cuca ou um pote de mel da feira é apoiar diretamente as famílias do campo de Alegrete, e levar para casa o sabor verdadeiro do Pampa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Padarias -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="food_pad_pre">Pão quente & bolacha torrada</span>
+        <h2 data-i18n="food_pad_h">Padarias de Alegrete</h2>
+        <p data-i18n="food_pad_p">Da lendária bolacha do Nero às cucas, pães e confeitarias de bairro: um roteiro pelas padarias que perfumam as manhãs alegretenses.</p>
+      </div>
+      <div class="grid grid-3" id="padariaList"></div>
+      <div class="callout reveal" style="margin-top:26px;">
+        <h4><i data-lucide="cookie"></i> <span data-i18n="food_pad_take_h">A famosa bolacha do Nero</span></h4>
+        <p data-i18n="food_pad_take_p">Símbolo de Alegrete desde 1972, a bolacha torrada do Nero atravessou gerações e virou lembrança afetiva da cidade. Provar uma é morder um pedaço da história alegretense.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Linguiça agroindustries -->
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="food_agro_pre">Capital Nacional da Linguiça</span>
+        <h2 data-i18n="food_agro_h">Agroindústrias de linguiça</h2>
+        <p data-i18n="food_agro_p">Alegrete é a Capital Nacional da Linguiça Tradicional Campeira, com produção anual de mais de 500 toneladas. Conheça as agroindústrias e casas de carne que levam esse sabor adiante.</p>
+      </div>
+      <div class="grid grid-3" id="agroList"></div>
+      <div class="callout reveal" style="margin-top:26px;">
+        <h4><i data-lucide="gift"></i> <span data-i18n="food_agro_take_h">Leve sua linguiça campeira</span></h4>
+        <p data-i18n="food_agro_take_p">Levar uma linguiça de Alegrete é levar um pedaço da cultura local. Produzida de forma artesanal, ela carrega o sabor do campo e a herança dos antigos tropeiros, a lembrança perfeita da sua viagem.</p>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    document.addEventListener('core-ready', function () {
+      AlegreteContent.render({
+        listId: 'foodList',
+        mapId: 'map',
+        filterId: 'foodFilter',
+        categories: ['restaurante', 'bar', 'cafe']
+      });
+      AlegreteContent.render({
+        listId: 'padariaList',
+        categories: ['padaria']
+      });
+      AlegreteContent.render({
+        listId: 'agroList',
+        categories: ['agroindustria']
+      });
+    });
+
+    /* Feiras de produtos frescos (schedule-driven, data/feiras.json) */
+    function renderFeiras() {
+      const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
+      const pick = (o) => (o && (o[lang] || o.pt)) || '';
+      const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g,
+        (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+      const TIPO = {
+        semanal:    { chip: 'green', icon: 'calendar-days' },
+        mensal:     { chip: 'teal',  icon: 'calendar-clock' },
+        sazonal:    { chip: 'gold',  icon: 'calendar-heart' },
+        permanente: { chip: 'navy',  icon: 'store' }
+      };
+      fetch('data/feiras.json').then((r) => r.json()).then((list) => {
+        const el = document.getElementById('feirasList');
+        if (!el) return;
+        el.innerHTML = list.map((f, i) => {
+          const t = TIPO[f.tipo] || TIPO.semanal;
+          const tipoLabel = window.t('feira_tipo_' + f.tipo, f.tipo);
+          const produtos = (f.produtos && (f.produtos[lang] || f.produtos.pt)) || [];
+          const prodChips = produtos.map((p) => `<span>${esc(p)}</span>`).join('');
+          const rota = f.rota ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(f.rota)}` : '';
+          const unconf = f.confirmado === false
+            ? `<span class="badge-unconfirmed"><i data-lucide="alert-circle" style="width:12px;height:12px"></i>${window.t('to_confirm', 'A confirmar')}</span>`
+            : '';
+          return `
+            <article class="card reveal" data-delay="${(i % 3) * 70}">
+              <div class="card-body">
+                <span class="chip ${t.chip}"><i data-lucide="${t.icon}" style="width:13px;height:13px"></i>${esc(tipoLabel)}</span>
+                <h3>${esc(f.nome)}</h3>
+                <p>${esc(pick(f.descricao))}</p>
+                ${prodChips ? `<div class="feira-tags">${prodChips}</div>` : ''}
+                ${unconf ? `<div>${unconf}</div>` : ''}
+                <div class="meta">
+                  <span class="row"><i data-lucide="calendar"></i>${esc(pick(f.quando))}</span>
+                  <span class="row"><i data-lucide="map-pin"></i>${esc(pick(f.local))}</span>
+                  ${rota ? `<a class="row" href="${rota}" target="_blank" rel="noopener"><i data-lucide="navigation"></i>${window.t('see_route', 'Ver rota')}</a>` : ''}
+                </div>
+              </div>
+            </article>`;
+        }).join('');
+        if (window.lucide) lucide.createIcons();
+        if (window.__reobserveReveal) window.__reobserveReveal(el);
+      }).catch((e) => console.error('Falha ao carregar feiras', e));
+    }
+    document.addEventListener('core-ready', renderFeiras);
+    document.addEventListener('langchange', renderFeiras);
+  </script>
+</body>
+</html>

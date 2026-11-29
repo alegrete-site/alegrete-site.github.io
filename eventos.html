@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventos & Festas · Alegrete | Um baita destino</title>
+  <meta name="description" content="Calendário de eventos de Alegrete: Festival da Linguiça, Campereada, Semana Farroupilha, desfile de 20 de setembro, EFIPAN e mais." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_events">Eventos</span></div>
+      <h1 data-i18n="events_h">Grandes eventos do ano</h1>
+      <p class="lead" data-i18n="events_lead">Tradição, sabor e esporte o ano inteiro, o calendário que faz Alegrete pulsar.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="max-width:880px;">
+      <a class="agenda-source reveal" href="https://eventos-alegrete.glide.page/dl/programacao" target="_blank" rel="noopener">
+        <span class="agenda-source-ic"><i data-lucide="calendar-days"></i></span>
+        <span class="agenda-source-txt">
+          <strong data-i18n="agenda_src_h">Agenda oficial da cidade</strong>
+          <span data-i18n="agenda_src_p">Veja a programação completa e atualizada de eventos em Alegrete, mantida pela SEDETUR.</span>
+        </span>
+        <span class="agenda-source-go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
+      </a>
+
+      <div class="section-head reveal" style="margin-top:36px;">
+        <span class="eyebrow" data-i18n="agenda_pre">Próximos eventos</span>
+        <h2 data-i18n="agenda_h">O que vem por aí</h2>
+        <p data-i18n="agenda_p">Os próximos eventos confirmados na agenda da cidade, conforme a programação oficial.</p>
+      </div>
+      <div class="agenda-list" id="agendaList"></div>
+      <p class="muted reveal" style="margin:16px 0 0;font-size:0.86rem;"><i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i> <span data-i18n="agenda_note">Lista parcial. A programação completa e sempre atualizada está na</span> <a href="https://eventos-alegrete.glide.page/dl/programacao" target="_blank" rel="noopener" data-i18n="agenda_note_link">agenda oficial</a>.</p>
+
+      <div class="section-head reveal" style="margin-top:64px;">
+        <span class="eyebrow" data-i18n="events_pre">Agenda</span>
+        <h2 data-i18n="events_h">Grandes eventos do ano</h2>
+        <p data-i18n="events_p">As datas que reúnem moradores e visitantes em torno da cultura gaúcha.</p>
+      </div>
+      <div class="timeline" id="timeline"></div>
+      <p class="muted reveal" style="margin-top:24px;font-size:0.9rem;"><i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i> <span data-i18n="events_note">Datas podem variar a cada edição, confirme nos canais oficiais.</span></p>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="events_venues_pre">Onde acontecem</span>
+        <h2 data-i18n="events_venues_h">Os palcos dos eventos</h2>
+        <p data-i18n="events_venues_p">Os principais espaços que recebem festivais, feiras e celebrações em Alegrete, muitos com múltiplos usos, como o Parque Lauro Dornelles, que também é natureza e lazer.</p>
+      </div>
+      <div class="grid grid-3" id="venuesList"></div>
+      <div class="map-shell reveal" style="margin-top:30px;"><div id="map" class="leaflet-map"></div></div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    function renderTimeline() {
+      const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
+      const pick = (o) => (o && (o[lang] || o.pt)) || '';
+      fetch('data/eventos.json').then(r => r.json()).then(list => {
+        list.sort((a, b) => a.mes - b.mes);
+        const el = document.getElementById('timeline');
+        if (!el) return;
+        el.innerHTML = list.map((e, i) => `
+          <div class="tl-item reveal" data-delay="${(i%4)*60}">
+            <div class="tl-when">${pick(e.quando)}<small>${e.local || ''}</small></div>
+            <div class="tl-body">
+              <h3>${e.nome}</h3>
+              <p style="margin:0">${pick(e.descricao)}</p>
+              ${e.instagram ? `<a class="chip terra" style="margin-top:10px" href="https://instagram.com/${e.instagram.replace('@','')}" target="_blank" rel="noopener">${e.instagram}</a>` : ''}
+              ${e.confirmado === false ? `<span class="badge-unconfirmed" style="margin-top:10px"><i data-lucide="alert-circle" style="width:12px;height:12px"></i>${window.t('to_confirm','A confirmar')}</span>` : ''}
+            </div>
+          </div>`).join('');
+        if (window.lucide) lucide.createIcons();
+        if (window.__reobserveReveal) window.__reobserveReveal(el);
+      });
+    }
+    function renderAgenda() {
+      const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
+      const pick = (o) => (o == null) ? '' : (typeof o === 'string' ? o : (o[lang] || o.pt || ''));
+      const months = {
+        pt: ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],
+        es: ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],
+        en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+      };
+      const mlist = months[lang] || months.pt;
+      const parse = (d) => { const [dd, mm] = d.split('/'); return { d: dd, m: mlist[parseInt(mm, 10) - 1] }; };
+      fetch('data/agenda.json').then(r => r.json()).then(list => {
+        const el = document.getElementById('agendaList');
+        if (!el) return;
+        el.innerHTML = list.map((e, i) => {
+          const s = parse(e.dia);
+          const range = e.fim ? `<span class="ag-range">${window.t('agenda_until','até')} ${parse(e.fim).d}/${parse(e.fim).m}</span>` : '';
+          const time = e.hora ? `<span class="ag-meta"><i data-lucide="clock"></i>${e.hora}</span>` : '';
+          const local = pick(e.local) ? `<span class="ag-meta"><i data-lucide="map-pin"></i>${pick(e.local)}</span>` : '';
+          return `
+          <div class="ag-item reveal" data-delay="${(i % 4) * 50}">
+            <div class="ag-date"><span class="ag-day">${s.d}</span><span class="ag-mon">${s.m}</span>${range}</div>
+            <div class="ag-body">
+              <h3>${e.titulo}</h3>
+              <div class="ag-metas">${time}${local}</div>
+            </div>
+          </div>`;
+        }).join('');
+        if (window.lucide) lucide.createIcons();
+        if (window.__reobserveReveal) window.__reobserveReveal(el);
+      });
+    }
+    document.addEventListener('core-ready', renderTimeline);
+    document.addEventListener('core-ready', renderAgenda);
+    document.addEventListener('langchange', renderTimeline);
+    document.addEventListener('langchange', renderAgenda);
+    document.addEventListener('core-ready', function () {
+      if (window.AlegreteContent) {
+        AlegreteContent.render({ listId: 'venuesList', mapId: 'map', categories: ['evento_local'] });
+      }
+    });
+  </script>
+</body>
+</html>

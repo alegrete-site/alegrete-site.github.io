@@ -1,0 +1,613 @@
+[
+  {
+    "id": "chapeu-preto",
+    "nome": "Chapéu Preto",
+    "cat": "cultura",
+    "img": "chapeu-preto",
+    "local": "Av. Espinilho, 83",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Um dos símbolos mais reconhecidos da identidade cultural de Alegrete. Inspirado na figura tradicional do gaúcho, representa orgulho, tradição e pertencimento, um marco visual que conecta moradores e visitantes às raízes do Pampa.",
+      "es": "Uno de los símbolos más reconocidos de la identidad cultural de Alegrete. Inspirado en la figura del gaucho, representa orgullo, tradición y pertenencia.",
+      "en": "One of the most recognised symbols of Alegrete's cultural identity. Inspired by the traditional gaúcho figure, it stands for pride, tradition and belonging."
+    },
+    "lat": -29.7965901,
+    "lng": -55.7562725
+  },
+  {
+    "id": "ponte-borges",
+    "nome": "Ponte Borges de Medeiros",
+    "cat": "natureza",
+    "img": "ponte-ibirapuita",
+    "local": "Próximo ao Parque Rui Ramos",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Sobre o Rio Ibirapuitã, é um dos cartões-postais de Alegrete. Com sua imponência e beleza, oferece uma vista privilegiada da paisagem natural e o encontro entre arquitetura e o pampa gaúcho, local ideal para contemplação e fotografia.",
+      "es": "Sobre el Río Ibirapuitã, es uno de los postales de Alegrete. Ofrece una vista privilegiada del paisaje natural y el encuentro entre arquitectura y pampa.",
+      "en": "Over the Ibirapuitã River, it is one of Alegrete's postcards, offering a privileged view of the natural landscape where architecture meets the pampa."
+    },
+    "lat": -29.7850313,
+    "lng": -55.7745078
+  },
+  {
+    "id": "igreja-matriz",
+    "nome": "Igreja Matriz",
+    "cat": "fe",
+    "img": "igreja-matriz",
+    "local": "Praça Getúlio Vargas",
+    "visita": {
+      "pt": "Missas: ter, qui, sex, sáb e dom",
+      "es": "Misas: mar, jue, vie, sáb y dom",
+      "en": "Mass: Tue, Thu, Fri, Sat, Sun"
+    },
+    "desc": {
+      "pt": "Inaugurada em 1919, é um dos principais símbolos religiosos e históricos da cidade. Com arquitetura imponente e rica em detalhes, convida à contemplação, à fé e à tranquilidade no coração de Alegrete.",
+      "es": "Inaugurada en 1919, es uno de los principales símbolos religiosos e históricos de la ciudad, con arquitectura imponente y rica en detalles.",
+      "en": "Opened in 1919, it is one of the city's main religious and historical symbols, with imposing, richly detailed architecture."
+    },
+    "lat": -29.7832,
+    "lng": -55.7912
+  },
+  {
+    "id": "museu-gaucho",
+    "nome": "Museu do Gaúcho, Ícaro Ferreira da Costa",
+    "cat": "historia",
+    "img": "museu-gaucho",
+    "local": "R. Santa Catarina, 130",
+    "visita": {
+      "pt": "Mediante agendamento · (55) 3426-2448",
+      "es": "Con cita previa · (55) 3426-2448",
+      "en": "By appointment · (55) 3426-2448"
+    },
+    "desc": {
+      "pt": "Espaço dedicado à preservação da cultura e das tradições do povo gaúcho. Reúne peças históricas, indumentárias, utensílios e registros que contam a trajetória e o modo de vida no pampa, uma verdadeira imersão na identidade regional.",
+      "es": "Espacio dedicado a preservar la cultura y las tradiciones gauchas, con piezas históricas, indumentaria y registros del modo de vida en la pampa.",
+      "en": "A space dedicated to preserving gaúcho culture and traditions, gathering historical items, garments and records of pampa life."
+    },
+    "lat": -29.7973917,
+    "lng": -55.7613229
+  },
+  {
+    "id": "museu-oswaldo-aranha",
+    "nome": "Museu Oswaldo Aranha",
+    "cat": "historia",
+    "img": "museu-oswaldo-aranha",
+    "local": "Praça Getúlio Vargas, 123",
+    "visita": {
+      "pt": "Agendar no CAT · visita 8h–12h",
+      "es": "Agendar en el CAT · 8–12h",
+      "en": "Book at CAT · 8am–12pm"
+    },
+    "desc": {
+      "pt": "Preserva a memória de Oswaldo Aranha, uma das figuras mais marcantes da política brasileira. O acervo reúne objetos pessoais, documentos e registros que conectam Alegrete a momentos significativos do Brasil e do mundo.",
+      "es": "Preserva la memoria de Oswaldo Aranha, una de las figuras más destacadas de la política brasileña, con objetos personales y documentos.",
+      "en": "Preserves the memory of Oswaldo Aranha, a key figure in Brazilian politics, with personal objects and documents."
+    },
+    "lat": -29.7829114,
+    "lng": -55.7908937
+  },
+  {
+    "id": "centro-cultural",
+    "nome": "Centro Cultural Adão Ortiz Houayek",
+    "cat": "cultura",
+    "img": "centro-cultural",
+    "local": "Praça Oswaldo Aranha, 100",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Importante espaço dedicado à promoção da arte, da cultura e da educação. Recebe exposições, eventos, oficinas e apresentações, valorizando os talentos locais e fortalecendo a identidade cultural da cidade.",
+      "es": "Importante espacio para la promoción del arte, la cultura y la educación, con exposiciones, eventos, talleres y presentaciones.",
+      "en": "An important space promoting art, culture and education, hosting exhibitions, events, workshops and performances."
+    },
+    "lat": -29.7793416,
+    "lng": -55.7895446
+  },
+  {
+    "id": "cepal",
+    "nome": "CEPAL, Centro de Pesquisa e Documentação",
+    "cat": "historia",
+    "img": "cepal",
+    "local": "R. Castro Alves, 1 · (55) 3422-4585",
+    "visita": {
+      "pt": "Referência em memória e história",
+      "es": "Referencia en memoria e historia",
+      "en": "Reference in memory and history"
+    },
+    "desc": {
+      "pt": "Espaço dedicado à preservação da memória e da história do município. Seu acervo reúne documentos, fotografias e registros que retratam períodos e aspectos da formação de Alegrete, referência para pesquisadores e estudantes.",
+      "es": "Dedicado a preservar la memoria y la historia del municipio, con documentos, fotografías y registros de la formación de Alegrete.",
+      "en": "Dedicated to preserving the town's memory and history, with documents, photographs and records of Alegrete's formation."
+    },
+    "lat": -29.7858,
+    "lng": -55.7935
+  },
+  {
+    "id": "praca-getulio",
+    "nome": "Praça Getúlio Vargas (Praça Central)",
+    "cat": "praca",
+    "img": "praca-getulio",
+    "local": "Centro",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Um dos principais pontos de encontro de Alegrete, reunindo história, lazer e convivência. Com áreas arborizadas e espaços para descanso, é ideal para passeios tranquilos no coração da cidade.",
+      "es": "Uno de los principales puntos de encuentro de Alegrete, con áreas arboladas y espacios de descanso en el corazón de la ciudad.",
+      "en": "One of Alegrete's main gathering spots, blending history and leisure, with leafy areas in the heart of the city."
+    },
+    "lat": -29.7838366,
+    "lng": -55.7905977
+  },
+  {
+    "id": "ukiosk",
+    "nome": "UKiosk · Quiosque da Praça",
+    "cat": "lazer",
+    "img": "ukiosk",
+    "local": "Praça Getúlio Vargas",
+    "visita": {
+      "pt": "Aberto ao público",
+      "es": "Abierto al público",
+      "en": "Open to the public"
+    },
+    "desc": {
+      "pt": "Quiosque histórico da Praça Getúlio Vargas e um dos cartões de visita da cidade. Ponto de encontro de gerações de alegretenses, hoje serve hambúrgueres, chopp e petiscos à sombra das árvores da praça central.",
+      "es": "Quiosco histórico de la Plaza Getúlio Vargas y una de las postales de la ciudad. Punto de encuentro de generaciones de alegretenses, hoy sirve hamburguesas, cerveza y picoteo a la sombra de la plaza central.",
+      "en": "Historic kiosk on Praça Getúlio Vargas and one of the city's postcards. A meeting point for generations of locals, it now serves burgers, draft beer and bites in the shade of the central square."
+    },
+    "lat": -29.7838,
+    "lng": -55.7906
+  },
+  {
+    "id": "mario-quintana",
+    "nome": "Estátua de Mário Quintana",
+    "cat": "cultura",
+    "img": "mario-quintana",
+    "local": "Praça Getúlio Vargas",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Homenagem ao poeta, inaugurada em 2022, mostra Quintana sentado em um banco, convidando à interação do público. O monumento se tornou símbolo cultural e turístico da cidade, valorizando sua memória e legado.",
+      "es": "Homenaje al poeta, inaugurada en 2022, muestra a Quintana sentado en un banco invitando a la interacción del público.",
+      "en": "A tribute to the poet, unveiled in 2022, showing Quintana seated on a bench inviting interaction, a cultural symbol of the city."
+    },
+    "lat": -29.7829,
+    "lng": -55.7914
+  },
+  {
+    "id": "praca-osorio",
+    "nome": "Praça General Osório",
+    "cat": "praca",
+    "img": "praca-osorio",
+    "local": "Centro",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Tradicional espaço público que reúne história, convivência e lazer no coração da cidade. Com ambiente arborizado e acolhedor, convida a momentos de descanso, encontros e contemplação.",
+      "es": "Tradicional espacio público que reúne historia, convivencia y ocio, con un ambiente arbolado y acogedor.",
+      "en": "A traditional public space blending history, community and leisure, with a leafy, welcoming atmosphere."
+    },
+    "lat": -29.7882289,
+    "lng": -55.7974896
+  },
+  {
+    "id": "negrinho",
+    "nome": "Praça dos Patinhos (Parque Rui Ramos)",
+    "cat": "praca",
+    "img": "praca-patinhos",
+    "local": "Av. Eurípedes Brasil Milano · Centro",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Um dos parques mais arborizados da cidade e o passeio preferido dos alegretenses nas tardes de domingo. O apelido nasceu do antigo lago com patos e pedalinhos. Hoje reúne lago, gramados, pergolado, parquinho infantil e banheiros públicos, além do monumento Negrinho do Pastoreio, escultura de Vasco Prado que celebra a religiosidade popular da região.",
+      "es": "Uno de los parques más arbolados de la ciudad y el paseo preferido de los alegretenses los domingos. El apodo nació del antiguo lago con patos y botes a pedal. Hoy reúne lago, césped, pérgola, parque infantil y baños, además del monumento Negrinho do Pastoreio, escultura de Vasco Prado.",
+      "en": "One of the city's leafiest parks and locals' favourite Sunday outing. The nickname (\"Little Ducks Square\") comes from the old lake with ducks and paddle boats. Today it offers a lake, lawns, a pergola, a playground and restrooms, plus the Negrinho do Pastoreio sculpture by Vasco Prado, honouring the region's popular faith."
+    },
+    "lat": -29.7852132,
+    "lng": -55.7782625
+  },
+  {
+    "id": "praca-nova",
+    "nome": "Praça Nova (Praça da Juventude)",
+    "cat": "praca",
+    "local": "Bairro Nova Brasília · Av. Caverá",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Coração do bairro Nova Brasília, a popular “Praça Nova” é ponto de encontro da comunidade da zona leste. Recebeu uma Praça da Juventude com equipamentos de esporte e lazer, iluminação em LED e novos brinquedos, e dá nome à escola de samba Imperatriz da Praça Nova.",
+      "es": "Corazón del barrio Nova Brasília, la popular “Praça Nova” es punto de encuentro de la zona este. Recibió una Praça da Juventude con equipos deportivos, juegos y luminación LED, y da nombre a la escuela de samba Imperatriz da Praça Nova.",
+      "en": "The heart of the Nova Brasília district, the popular “Praça Nova” is a gathering spot for the east side. It gained a Praça da Juventude with sports and play equipment and LED lighting, and lends its name to the Imperatriz da Praça Nova samba school."
+    },
+    "lat": -29.8009,
+    "lng": -55.7633
+  },
+  {
+    "id": "praca-novo-cavera",
+    "nome": "Praça do Novo Caverá",
+    "cat": "praca",
+    "local": "Bairro Caverá · Av. Caverá",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Praça de bairro na região da Avenida Caverá, espaço de convivência e lazer para a vizinhança. Faz parte do conjunto de praças que receberam investimentos municipais em esporte e lazer, com área para caminhada e encontros ao ar livre.",
+      "es": "Plaza de barrio en la zona de la Avenida Caverá, espacio de convivencia y ocio para los vecinos. Forma parte del conjunto de plazas que recibieron inversiones municipales en deporte y ocio.",
+      "en": "A neighbourhood square along Avenida Caverá, a community and leisure space for the area. It is one of the squares that received municipal investment in sport and recreation, with room for walking and open-air gatherings."
+    },
+    "lat": -29.7945,
+    "lng": -55.7679
+  },
+  {
+    "id": "praca-bebedouro",
+    "nome": "Praça do Bebedouro",
+    "cat": "praca",
+    "local": "Bairro Saudade · Av. Marechal Rondon",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Praça tradicional da zona sul de Alegrete, no bairro Saudade. Cercada de árvores e bancos, é referência de lazer para os moradores e ponto de passagem ao longo da Avenida Marechal Rondon.",
+      "es": "Plaza tradicional de la zona sur de Alegrete, en el barrio Saudade. Rodeada de árboles y bancos, es referencia de ocio para los vecinos a lo largo de la Avenida Marechal Rondon.",
+      "en": "A traditional square in southern Alegrete, in the Saudade district. Lined with trees and benches, it is a neighbourhood leisure landmark along Avenida Marechal Rondon."
+    },
+    "lat": -29.8006,
+    "lng": -55.8039
+  },
+  {
+    "id": "parque-nehyta",
+    "nome": "Parque Nehyta Ramos",
+    "cat": "lazer",
+    "local": "Av. Eurípedes Brasil Milano · à beira do Ibirapuitã",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Em frente ao Parque Rui Ramos, às margens do rio Ibirapuitã, é o parque do esporte ao ar livre: quadras de futebol de areia, vôlei e pista para corrida e caminhada. Ótimo para a prática esportiva e o lazer em família.",
+      "es": "Frente al Parque Rui Ramos, a orillas del río Ibirapuitã, es el parque del deporte al aire libre: canchas de fútbol playa, vóley y pista para correr y caminar.",
+      "en": "Facing Parque Rui Ramos by the Ibirapuitã river, this is the open-air sports park: beach football and volleyball courts plus a running and walking track, great for exercise and family leisure."
+    },
+    "lat": -29.7865,
+    "lng": -55.7761
+  },
+  {
+    "id": "obelisco",
+    "nome": "Obelisco Farroupilha",
+    "cat": "historia",
+    "img": "obelisco",
+    "local": "Av. Tiaraju, 659",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Conhecido como “Picolé do Adão”, celebra o sesquicentenário da Revolução Farroupilha. Construído na década de 1980 e inaugurado em 1985, possui 17 metros de altura e placas que destacam a história do movimento farroupilha.",
+      "es": "Conocido como “Picolé do Adão”, celebra el sesquicentenario de la Revolución Farroupilha. Tiene 17 metros de altura.",
+      "en": "Known as the “Picolé do Adão”, it marks the 150th anniversary of the Farroupilha Revolution and stands 17 metres tall."
+    },
+    "lat": -29.7879808,
+    "lng": -55.7689789
+  },
+  {
+    "id": "parque-lauro",
+    "nome": "Parque Dr. Lauro Dornelles",
+    "cat": "natureza",
+    "img": "parque-lauro",
+    "local": "Av. Tiaraju, 1685",
+    "visita": {
+      "pt": "Visitação das 8h às 19h",
+      "es": "Visitas de 8 a 19h",
+      "en": "Open 8am–7pm"
+    },
+    "desc": {
+      "pt": "Um dos principais espaços de lazer e contato com a natureza. Com amplas áreas verdes, sombra e tranquilidade, é ideal para caminhadas, piqueniques e momentos ao ar livre, palco de grandes eventos da cidade.",
+      "es": "Uno de los principales espacios de ocio y contacto con la naturaleza, ideal para caminatas y picnics, sede de grandes eventos.",
+      "en": "A key leisure and nature space with broad green areas, ideal for walks and picnics, and home to the city's biggest events."
+    },
+    "lat": -29.7910067,
+    "lng": -55.7623723
+  },
+  {
+    "id": "porto-aguateiros",
+    "nome": "Parque dos Aguateiros (Porto dos Aguateiros)",
+    "cat": "natureza",
+    "img": "porto-aguateiros",
+    "local": "Av. Eurípedes Brasil Milano · à beira do Ibirapuitã",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Parque municipal de extensa área verde e árvores nativas às margens do rio Ibirapuitã, com lago e ilhas. O nome resgata a tradição dos “aguateiros”, que no passado levavam água às residências. Hoje é espaço de lazer, caminhada e educação ambiental, abrigando a Sala Verde Porto dos Aguateiros.",
+      "es": "Parque municipal de extensa área verde y árboles nativos a orillas del río Ibirapuitã, con lago e islas. El nombre rescata la tradición de los “aguateiros”. Hoy es espacio de ocio, caminata y educación ambiental.",
+      "en": "A municipal park of broad green space and native trees by the Ibirapuitã river, with a lake and islands. Its name recalls the old water-carriers (\"aguateiros\"). Today it is a space for leisure, walking and environmental education, home to the Sala Verde Porto dos Aguateiros."
+    },
+    "lat": -29.7905,
+    "lng": -55.7924
+  },
+  {
+    "id": "maria-fumaca",
+    "nome": "Maria Fumaça",
+    "cat": "historia",
+    "img": "maria-fumaca",
+    "local": "R. Gen. Arruda, 364-436",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Símbolo que remete à história ferroviária do município. Representando as antigas locomotivas a vapor, resgata um tempo em que o trem era fundamental para a economia da região, patrimônio que conecta passado e presente.",
+      "es": "Símbolo de la historia ferroviaria del municipio, que rescata el tiempo en que el tren era fundamental para la economía.",
+      "en": "A symbol of the town's railway history, recalling the era when steam trains were vital to the regional economy."
+    },
+    "lat": -29.7884,
+    "lng": -55.7952
+  },
+  {
+    "id": "estacao-ferroviaria",
+    "nome": "Estação Ferroviária",
+    "cat": "historia",
+    "img": "estacao-ferroviaria",
+    "local": "Largo João Modesto de Souza, Centro",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Marco histórico do período em que o transporte ferroviário impulsionava o desenvolvimento da região. Com arquitetura característica e grande valor cultural, preserva memórias de um tempo em que trens movimentavam a cidade.",
+      "es": "Hito histórico del periodo en que el ferrocarril impulsaba el desarrollo regional, con arquitectura característica y valor cultural.",
+      "en": "A historic landmark from when railways drove regional development, with characterful architecture and great cultural value."
+    },
+    "lat": -29.7782394,
+    "lng": -55.7886788
+  },
+  {
+    "id": "calcadao",
+    "nome": "Calçadão",
+    "cat": "lazer",
+    "img": "calcadao",
+    "local": "Praça Getúlio Vargas",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Um dos espaços mais movimentados da cidade, reunindo comércio, serviços e convivência. Ponto de passagem obrigatório para quem deseja sentir o ritmo e a essência urbana de Alegrete.",
+      "es": "Uno de los espacios más concurridos, reuniendo comercio, servicios y convivencia, para sentir la esencia urbana de Alegrete.",
+      "en": "One of the busiest areas in town, blending shops, services and street life, the place to feel Alegrete's urban pulse."
+    },
+    "lat": -29.7835,
+    "lng": -55.7918
+  },
+  {
+    "id": "estadio",
+    "nome": "Estádio Farroupilha",
+    "cat": "lazer",
+    "img": "estadio",
+    "local": "Av. Eurípedes Brasil Milano, 1-357",
+    "visita": {
+      "pt": "Aberto em eventos",
+      "es": "Abierto en eventos",
+      "en": "Open during events"
+    },
+    "desc": {
+      "pt": "Importante espaço esportivo da cidade, palco de competições e encontros. Com forte tradição no esporte, representa a paixão alegretense pelo futebol e o espírito esportivo do pampa gaúcho.",
+      "es": "Importante espacio deportivo, escenario de competiciones que representa la pasión de Alegrete por el fútbol.",
+      "en": "An important sports venue and the stage for matches, embodying Alegrete's passion for football."
+    },
+    "lat": -29.7865245,
+    "lng": -55.778146
+  },
+  {
+    "id": "cult-cinemas",
+    "nome": "Cult Cinemas",
+    "cat": "lazer",
+    "img": "cult-cinemas",
+    "local": "Praça Oswaldo Aranha, 199",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Principal espaço dedicado ao cinema na cidade, com programação variada que inclui lançamentos e diferentes gêneros. Um ponto de encontro que valoriza o acesso ao cinema e complementa a vida cultural de Alegrete.",
+      "es": "Principal espacio de cine de la ciudad, con programación variada de estrenos y géneros, complementa la vida cultural.",
+      "en": "The city's main cinema, with a varied programme of releases and genres that enriches Alegrete's cultural life."
+    },
+    "lat": -29.7793905,
+    "lng": -55.7888297
+  },
+  {
+    "id": "portico",
+    "nome": "Pórtico de Entrada",
+    "cat": "historia",
+    "img": "portico",
+    "local": "BR-290, acesso pela Av. República Riograndense",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "O cartão de boas-vindas da cidade, destacando a identidade e o orgulho local. Inspirado na cultura do pampa gaúcho e homenageando os Fagundes, simboliza a hospitalidade alegretense e convida os visitantes a iniciar sua experiência.",
+      "es": "La tarjeta de bienvenida de la ciudad, que destaca la identidad y el orgullo local e invita a iniciar la experiencia.",
+      "en": "The city's welcome gateway, celebrating local identity and pride and inviting visitors to begin their experience."
+    },
+    "lat": -29.77,
+    "lng": -55.805
+  },
+  {
+    "id": "cat",
+    "nome": "CAT, Centro de Atendimento ao Turista",
+    "cat": "lazer",
+    "img": "cat",
+    "local": "Praça Getúlio Vargas, 190 · (55) 99162-0282",
+    "visita": {
+      "pt": "Seg a sex, das 9h às 20h",
+      "es": "Lun a vie, de 9 a 20h",
+      "en": "Mon–Fri, 9am–8pm"
+    },
+    "desc": {
+      "pt": "Ponto de apoio ideal para quem deseja explorar a cidade. Oferece informações sobre atrativos, eventos, roteiros e serviços turísticos, além de exposições de artesanato, um espaço acolhedor que conecta o turista às melhores vivências de Alegrete.",
+      "es": "Punto de apoyo ideal para explorar la ciudad, con información sobre atractivos, eventos, rutas y servicios turísticos.",
+      "en": "The ideal support point for exploring the city, with information on attractions, events, routes and tourist services."
+    },
+    "lat": -29.7833,
+    "lng": -55.791
+  },
+  {
+    "id": "fazenda-cascata",
+    "nome": "Fazenda da Cascata (Museu)",
+    "cat": "natureza",
+    "img": "",
+    "local": "2º Distrito · BR-290, zona rural de Alegrete",
+    "visita": {
+      "pt": "Propriedade particular · visita mediante agendamento",
+      "es": "Propiedad particular · visita con reserva previa",
+      "en": "Private property · visit by appointment"
+    },
+    "desc": {
+      "pt": "Tradicional fazenda gaúcha transformada em museu a céu aberto: arquitetura e acervo preservados segundo a tradição, trilha até uma cascata e almoço campeiro com comida regional. Já foi tema do programa Grandes Fazendas (Canal Rural) e tem trilha mapeada no Wikiloc.",
+      "es": "Tradicional estancia gaucha convertida en museo a cielo abierto: arquitectura y acervo preservados según la tradición, sendero hasta una cascada y almuerzo campero con comida regional. Fue tema del programa Grandes Fazendas (Canal Rural) y tiene sendero mapeado en Wikiloc.",
+      "en": "A traditional gaúcho farm turned open-air museum: architecture and collection preserved in keeping with tradition, a trail to a waterfall and a country lunch with regional food. Featured on the Grandes Fazendas show (Canal Rural), with a trail mapped on Wikiloc."
+    }
+  },
+  {
+    "id": "pia-de-estancia",
+    "nome": "Piá de Estância",
+    "cat": "historia",
+    "img": "",
+    "local": "Praça Nova (Praça da Juventude)",
+    "visita": {
+      "pt": "Visitação livre",
+      "es": "Visita libre",
+      "en": "Free visit"
+    },
+    "desc": {
+      "pt": "Monumento que homenageia o piá — a criança da estância — e a vida campeira que forjou Alegrete. Um dos cartões-postais da cidade, celebra a infância no Pampa e a herança gaúcha passada de geração em geração.",
+      "es": "Monumento que homenajea al piá — el niño de la estancia — y la vida campera que forjó Alegrete. Uno de los postales de la ciudad, celebra la infancia en la Pampa y la herencia gaucha.",
+      "en": "A monument honoring the piá — the ranch child — and the country life that shaped Alegrete. One of the city's postcards, it celebrates childhood in the Pampa and the gaúcho heritage passed down through generations."
+    },
+    "lat": -29.8009,
+    "lng": -55.7633
+  },
+  {
+    "id": "lagoa-parove",
+    "nome": "Lagoa do Parové",
+    "cat": "natureza",
+    "img": "",
+    "local": "Zona rural de Alegrete",
+    "visita": {
+      "pt": "Atrativo natural · acesso rural",
+      "es": "Atractivo natural · acceso rural",
+      "en": "Natural attraction · rural access"
+    },
+    "desc": {
+      "pt": "Lago natural de cerca de 1.100 m por 500 m, formado nas escavações naturais de um coxilhão. A lenda guarani conta que suas águas nasceram das lágrimas de Panaim, embalando histórias de amor e mistério do Pampa.",
+      "es": "Lago natural de unos 1.100 m por 500 m, formado en las excavaciones naturales de una colina. La leyenda guaraní cuenta que sus aguas nacieron de las lágrimas de Panaim, entre historias de amor y misterio de la Pampa.",
+      "en": "A natural lake roughly 1,100 m by 500 m, formed in the natural hollows of a rolling hill. Guarani legend says its waters were born from the tears of Panaim, carrying stories of love and mystery from the Pampa."
+    }
+  },
+  {
+    "id": "ilha-dos-milanos",
+    "nome": "Ilha dos Milanos",
+    "cat": "natureza",
+    "img": "",
+    "local": "Reserva ecológica · zona rural",
+    "visita": {
+      "pt": "Reserva ecológica · visitação restrita",
+      "es": "Reserva ecológica · visita restringida",
+      "en": "Ecological reserve · restricted access"
+    },
+    "desc": {
+      "pt": "Reserva ecológica de grande importância para o equilíbrio ambiental da região. Abriga diversas espécies de flora e fauna e é um dos últimos refúgios do bugio, do jacaré-de-papo-amarelo, da lontra, da ariranha, do veado e de muitas aves.",
+      "es": "Reserva ecológica de gran importancia para el equilibrio ambiental de la región. Alberga diversas especies de flora y fauna y es uno de los últimos refugios del mono aullador, el yacaré, la nutria, el lobo gargantilla, el venado y muchas aves.",
+      "en": "An ecological reserve of great importance to the region's environmental balance. It shelters diverse flora and fauna and is one of the last refuges of the howler monkey, broad-snouted caiman, otter, giant otter, deer and many birds."
+    }
+  },
+  {
+    "id": "balneario-cavera",
+    "nome": "Balneário Caverá",
+    "cat": "natureza",
+    "img": "",
+    "local": "Rio Caverá · ~7 km do centro",
+    "visita": {
+      "pt": "Banho · alta temporada de verão",
+      "es": "Baño · temporada de verano",
+      "en": "Swimming · summer season"
+    },
+    "desc": {
+      "pt": "Balneário às margens do Rio Caverá, a cerca de 7 km do centro, listado entre os pontos próprios para banho do Rio Grande do Sul. Ponto tradicional de lazer dos alegretenses no verão, em meio à paisagem natural do Pampa.",
+      "es": "Balneario a orillas del Río Caverá, a unos 7 km del centro, entre los puntos aptos para baño de Rio Grande do Sul. Punto tradicional de ocio de los alegretenses en verano, en medio del paisaje natural de la Pampa.",
+      "en": "A bathing spot on the banks of the Caverá River, about 7 km from downtown, listed among Rio Grande do Sul's waters suitable for swimming. A traditional summer leisure spot amid the natural Pampa landscape."
+    }
+  },
+  {
+    "id": "balneario-boiao",
+    "nome": "Balneário do Boião",
+    "cat": "natureza",
+    "img": "",
+    "local": "Zona rural de Alegrete",
+    "visita": {
+      "pt": "Banho e camping · estrutura simples",
+      "es": "Baño y camping · estructura simple",
+      "en": "Swimming and camping · basic facilities"
+    },
+    "desc": {
+      "pt": "Recanto natural de rara beleza, próprio para o verão e para acampar. Com infraestrutura simples, é procurado por quem busca banho, sossego e contato direto com a natureza do Pampa.",
+      "es": "Rincón natural de rara belleza, ideal para el verano y para acampar. Con infraestructura simple, es buscado por quienes desean baño, tranquilidad y contacto directo con la naturaleza de la Pampa.",
+      "en": "A natural spot of rare beauty, ideal for summer and camping. With basic facilities, it draws those seeking a swim, quiet and direct contact with the Pampa's nature."
+    }
+  },
+  {
+    "id": "ponte-de-pedra-tigre",
+    "nome": "Ponte de Pedra do Tigre",
+    "cat": "natureza",
+    "img": "",
+    "local": "Cerro do Tigre · 2º distrito",
+    "visita": {
+      "pt": "Marco histórico-natural · acesso difícil",
+      "es": "Hito histórico-natural · acceso difícil",
+      "en": "Historic natural landmark · hard access"
+    },
+    "desc": {
+      "pt": "Formação rochosa em forma de ponte natural, esculpida por milênios de erosão no Cerro do Tigre. Media cerca de 40 m de comprimento sobre uma cratera de 15 m de altura. Em maio de 2021 a ponte desabou por erosão natural; o local, porém, segue visitado pela beleza da paisagem e pela memória que carrega na cultura alegretense.",
+      "es": "Formación rocosa con forma de puente natural, esculpida por milenios de erosión en el Cerro do Tigre. Medía unos 40 m de longitud sobre un cráter de 15 m de altura. En mayo de 2021 el puente se derrumbó por erosión natural; el lugar, sin embargo, sigue siendo visitado por la belleza del paisaje y por la memoria que guarda en la cultura local.",
+      "en": "A rock formation shaped like a natural bridge, sculpted by millennia of erosion at Cerro do Tigre. It spanned about 40 m over a 15 m-high crater. In May 2021 the bridge collapsed through natural erosion; the site, however, is still visited for the beauty of its landscape and the place it holds in Alegrete's culture."
+    }
+  }
+]

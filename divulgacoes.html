@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divulgações · Alegrete | Um baita destino</title>
+  <meta name="description" content="Divulgações de Alegrete: palestras, eventos e campanhas. Confira o Festival Mesa Gaúcha e a Missão Técnica Turismo em Movimento 2026, dia 23 de junho em Alegrete/RS." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/divulgacoes.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_divulgacoes">Divulgações</span></div>
+      <h1 data-i18n="divulg_h">Divulgações</h1>
+      <p class="lead" data-i18n="divulg_lead">Palestras, eventos e campanhas de Alegrete e região. Fique por dentro do que está acontecendo e participe.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap" style="max-width:1000px;">
+      <div class="divulg-list" id="divulgList"></div>
+      <p class="muted reveal" id="divulgEmpty" style="display:none;text-align:center;margin-top:24px;">
+        <i data-lucide="megaphone" style="width:16px;height:16px;vertical-align:-3px"></i>
+        <span data-i18n="divulg_empty">Nenhuma divulgação no momento. Volte em breve!</span>
+      </p>
+      <div class="divulg-realizados-cta reveal" id="divulgRealizadosCta" style="display:none;text-align:center;margin-top:36px;">
+        <a class="btn btn-ghost" href="divulgacoes-realizados.html">
+          <i data-lucide="history"></i>
+          <span data-i18n="divulg_realizados_link">Ver divulgações já realizadas</span>
+          <span id="divulgRealizadosCount"></span>
+        </a>
+      </div>
+      <p class="muted reveal" style="margin-top:28px;font-size:0.9rem;">
+        <i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i>
+        <span data-i18n="divulg_note">Datas e horários podem mudar, confirme sempre nos canais oficiais dos organizadores.</span>
+      </p>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    function renderDivulgacoesPage() {
+      renderDivulgacoes({
+        filter: 'upcoming',
+        listId: 'divulgList',
+        emptyId: 'divulgEmpty',
+        onCounts: ({ past }) => {
+          const cta = document.getElementById('divulgRealizadosCta');
+          const count = document.getElementById('divulgRealizadosCount');
+          if (!cta) return;
+          if (past > 0) {
+            cta.style.display = '';
+            if (count) count.textContent = ` (${past})`;
+          } else {
+            cta.style.display = 'none';
+          }
+        }
+      });
+    }
+
+    document.addEventListener('core-ready', renderDivulgacoesPage);
+    document.addEventListener('langchange', renderDivulgacoesPage);
+  </script>
+</body>
+</html>

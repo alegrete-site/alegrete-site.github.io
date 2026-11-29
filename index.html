@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alegrete, um baita destino: a cidade mais gaúcha do Rio Grande do Sul</title>
+  <meta name="description" content="Guia oficial de turismo de Alegrete-RS: atrativos turísticos, história, gastronomia, hospedagem, eventos, natureza e como chegar. Aqui a vida é melhor." />
+  <meta property="og:title" content="Alegrete, um baita destino: aqui a vida é melhor" />
+  <meta property="og:description" content="Atrativos, sabores, eventos e a alma do Pampa gaúcho. 3ª Capital Farroupilha." />
+  <meta property="og:image" content="assets/img/portico.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500;1,9..144,600&family=Archivo:wght@400;500;600;700;800&family=Cinzel:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-bg">
+      <img src="assets/img/portico.jpg" alt="Pórtico de entrada de Alegrete sob o céu do Pampa" fetchpriority="high" />
+    </div>
+    <div class="wrap hero-inner on-dark">
+      <span class="eyebrow reveal" data-i18n="home_hero_pre">Fronteira Oeste · Pampa Gaúcho · RS</span>
+      <h1 class="reveal hero-logo" data-delay="90" style="margin-top:16px;"><img src="assets/logos/logo-branca.png" alt="Alegrete · Baita Chão · Um Baita Destino" fetchpriority="high" /></h1>
+      <p class="hero-quote reveal" data-delay="160" data-i18n="home_hero_quote">aqui a vida é melhor</p>
+      <p class="lead reveal" data-delay="240" data-i18n="home_hero_lead">
+        Terra de horizontes largos, história viva e cultura gaúcha pulsante, onde cada experiência vai além do que se vê à primeira vista.
+      </p>
+      <div class="hero-actions reveal" data-delay="320">
+        <a class="btn btn-primary" href="atrativos.html"><i data-lucide="compass"></i><span data-i18n="home_cta_explore">Descobrir os atrativos</span></a>
+        <a class="btn btn-ghost" href="#planeje"><i data-lucide="map"></i><span data-i18n="home_cta_plan">Planeje sua visita</span></a>
+      </div>
+    </div>
+    <a class="hero-scroll" href="#bemvindo" aria-label="Rolar para baixo">
+      <span data-i18n="home_scroll">Explorar</span>
+      <i data-lucide="chevron-down"></i>
+    </a>
+  </section>
+
+  <!-- ===== WELCOME ===== -->
+  <section class="section" id="bemvindo">
+    <div class="wrap split">
+      <div class="reveal">
+        <svg class="flightpath" viewBox="0 0 230 34" fill="none" aria-hidden="true">
+          <path d="M2 30 Q 80 2 150 16 T 228 8" />
+          <path class="plane" d="M150 16 l 16 -8 l -5 8 l 5 8 z" />
+        </svg>
+        <span class="eyebrow" data-i18n="home_about_pre">Seja bem-vindo ao Alegrete</span>
+        <h2 style="font-size:clamp(2rem,4.6vw,3.1rem);margin:14px 0 18px;" data-i18n="home_about_h">Onde o Pampa vira identidade</h2>
+        <div class="prose">
+          <p data-i18n="home_about_p1">Reconhecida como uma das cidades mais gaúchas do Rio Grande do Sul e também a 3ª Capital Farroupilha, Alegrete carrega as tradições e o orgulho do povo do Pampa.</p>
+          <p data-i18n="home_about_p2">A qualidade de vida se destaca no ritmo tranquilo do dia a dia, nos espaços ao ar livre e no contato com a natureza, enquanto a cidade surpreende com gastronomia diversa e uma vida noturna animada.</p>
+        </div>
+        <div class="grid grid-3" style="margin-top:30px;gap:16px;">
+          <div class="stat reveal"><div class="num">1º</div><div class="lbl" data-i18n="home_stat_terr">Maior município do RS em território</div></div>
+          <div class="stat reveal" data-delay="80"><div class="num">~73&thinsp;mil</div><div class="lbl" data-i18n="home_stat_pop">habitantes orgulhosos</div></div>
+          <div class="stat reveal" data-delay="160"><div class="num">3ª</div><div class="lbl" data-i18n="home_stat_capital">Capital Farroupilha do RS</div></div>
+        </div>
+      </div>
+      <div class="reveal" data-delay="160">
+        <div class="imgframe">
+          <img src="assets/img/ponte-ibirapuita.jpg" alt="Ponte Borges de Medeiros sobre o Rio Ibirapuitã ao entardecer" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO HIGHLIGHT ===== -->
+  <section class="section section--navy video-showcase">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="home_video_pre">Alegrete em movimento</span>
+        <h2 data-i18n="home_video_h">Sinta o Pampa em imagens</h2>
+        <p data-i18n="home_video_p">Um passeio pela alma de Alegrete: horizontes largos, tradição viva e a hospitalidade da Fronteira Oeste.</p>
+      </div>
+      <div class="video-frame reveal" data-delay="120">
+        <iframe
+          id="homeVideo"
+          src="https://www.youtube-nocookie.com/embed/nxxs41aQ4Ok?autoplay=1&mute=1&loop=1&playlist=nxxs41aQ4Ok&rel=0&modestbranding=1&playsinline=1"
+          title="Visit Alegrete"
+          data-i18n-attr="title:home_video_aria"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+          loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED ATTRACTIONS ===== -->
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="home_atr_pre">Cartões-postais</span>
+        <h2 data-i18n="home_atr_h">Atrativos que contam histórias</h2>
+        <p data-i18n="home_atr_p">Do folclore gaúcho às praças centenárias, os marcos que dão alma a Alegrete.</p>
+      </div>
+      <div class="atr-grid">
+        <a class="atr reveal" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-cultura" data-i18n="cat_cultura">Cultura</span><img src="assets/img/chapeu-preto.jpg" alt="Chapéu Preto" loading="lazy" /></div>
+          <div class="atr-body"><h3>Chapéu Preto</h3><p data-i18n="home_atr_chapeu">Um dos símbolos mais reconhecidos da identidade cultural alegretense, inspirado na figura do gaúcho.</p><span class="atr-loc"><i data-lucide="map-pin"></i> Av. Espinilho, 83</span></div>
+        </a>
+        <a class="atr reveal" data-delay="70" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-fe" data-i18n="cat_fe">Fé &amp; História</span><img src="assets/img/igreja-matriz.jpg" alt="Igreja Matriz de Alegrete" loading="lazy" /></div>
+          <div class="atr-body"><h3>Igreja Matriz</h3><p data-i18n="home_atr_igreja">Inaugurada em 1919, com arquitetura imponente e rica em detalhes, no coração da cidade.</p><span class="atr-loc"><i data-lucide="map-pin"></i> Praça Getúlio Vargas</span></div>
+        </a>
+        <a class="atr reveal" data-delay="140" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-natureza" data-i18n="cat_natureza">Natureza</span><img src="assets/img/ponte-ibirapuita.jpg" alt="Ponte Borges de Medeiros" loading="lazy" /></div>
+          <div class="atr-body"><h3>Ponte Borges de Medeiros</h3><p data-i18n="home_atr_ponte">Sobre o Rio Ibirapuitã, um dos cartões-postais, vista privilegiada do Pampa.</p><span class="atr-loc"><i data-lucide="map-pin"></i> Próximo ao Parque Rui Ramos</span></div>
+        </a>
+        <a class="atr reveal" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-historia" data-i18n="cat_historia">Memória</span><img src="assets/img/museu-gaucho.jpg" alt="Museu do Gaúcho" loading="lazy" /></div>
+          <div class="atr-body"><h3>Museu do Gaúcho</h3><p data-i18n="home_atr_museu">Ícaro Ferreira da Costa, imersão na cultura e nas tradições do povo gaúcho.</p><span class="atr-loc"><i data-lucide="map-pin"></i> R. Santa Catarina, 130</span></div>
+        </a>
+        <a class="atr reveal" data-delay="70" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-praca" data-i18n="cat_praca">Praça</span><img src="assets/img/praca-getulio.jpg" alt="Praça Getúlio Vargas" loading="lazy" /></div>
+          <div class="atr-body"><h3>Praça Getúlio Vargas</h3><p data-i18n="home_atr_praca">A Praça Central, coração arborizado da cidade, história, lazer e convivência.</p><span class="atr-loc"><i data-lucide="map-pin"></i> Centro</span></div>
+        </a>
+        <a class="atr reveal" data-delay="140" href="atrativos.html">
+          <div class="atr-media"><span class="cat c-historia" data-i18n="cat_historia">Memória</span><img src="assets/img/obelisco.jpg" alt="Obelisco Farroupilha" loading="lazy" /></div>
+          <div class="atr-body"><h3>Obelisco Farroupilha</h3><p data-i18n="home_atr_obelisco">O “Picolé do Adão”, com 17 metros, celebra o sesquicentenário da Revolução Farroupilha.</p><span class="atr-loc"><i data-lucide="map-pin"></i> Av. Tiaraju, 659</span></div>
+        </a>
+      </div>
+      <div class="center" style="margin-top:40px;">
+        <a class="btn btn-navy" href="atrativos.html"><i data-lucide="landmark"></i><span data-i18n="home_atr_cta">Ver todos os atrativos</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPLORE GRID ===== -->
+  <section class="section" id="planeje">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="home_explore_pre">Por onde começar</span>
+        <h2 data-i18n="home_explore_h">Explore Alegrete</h2>
+        <p data-i18n="home_explore_p">Escolha um caminho, cada parada é um convite para sentir Alegrete.</p>
+      </div>
+      <div class="grid grid-3">
+        <a class="explore-card v-red reveal" href="atrativos.html">
+          <img class="cover" src="assets/img/negrinho.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="landmark"></i></span>
+          <h3 data-i18n="nav_attractions">Atrativos</h3>
+          <p data-i18n="exp_attractions_d">Monumentos, museus, praças e os cartões-postais da cidade.</p>
+          <span class="arrow" data-i18n="home_explore_link">Explorar →</span>
+        </a>
+        <a class="explore-card v-gold reveal" data-delay="60" href="gastronomia.html">
+          <img class="cover" src="assets/img/festival-linguica.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="utensils-crossed"></i></span>
+          <h3 data-i18n="nav_food">Sabores</h3>
+          <p data-i18n="exp_food_d">Capital da Linguiça, churrasco de chão e os melhores endereços.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-green reveal" data-delay="120" href="gastronomia.html#feiras">
+          <img class="cover" src="assets/img/praca-getulio.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="sprout"></i></span>
+          <h3 data-i18n="nav_feiras">Feiras</h3>
+          <p data-i18n="exp_feiras_d">Hortaliças, queijos, cucas e mel direto do produtor nas feiras da cidade.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-green reveal" data-delay="120" href="tradicoes.html">
+          <img class="cover" src="assets/img/museu-gaucho.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="flag"></i></span>
+          <h3 data-i18n="nav_tradicoes">Tradições</h3>
+          <p data-i18n="exp_tradicoes_d">Centros de Tradições Gaúchas, piquetes e a alma farroupilha do Pampa.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-blue reveal" href="hospedagem.html">
+          <img class="cover" src="assets/img/parque-lauro.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="bed-double"></i></span>
+          <h3 data-i18n="nav_stay">Hospedagem</h3>
+          <p data-i18n="exp_stay_d">Hotéis, pousadas, cabanas e camping para todos os estilos.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-gold reveal" data-delay="60" href="moradia.html">
+          <img class="cover" src="assets/img/praca-getulio.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="key-round"></i></span>
+          <h3 data-i18n="nav_housing">Moradia</h3>
+          <p data-i18n="exp_housing_d">Imobiliárias, guia de bairros e dicas de aluguel para quem vai morar em Alegrete.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-green reveal" href="natureza.html">
+          <img class="cover" src="assets/img/caminho-pampa.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="trees"></i></span>
+          <h3 data-i18n="nav_nature">Natureza</h3>
+          <p data-i18n="exp_nature_d">Rios, trilhas do Pampa e o Caminho do Pampa de longo curso.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-teal reveal" data-delay="60" href="eventos.html">
+          <img class="cover" src="assets/img/campereada.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="calendar-days"></i></span>
+          <h3 data-i18n="nav_events">Eventos</h3>
+          <p data-i18n="exp_events_d">Campereada, Festival da Linguiça, Semana Farroupilha e EFIPAN.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-teal reveal" data-delay="120" href="divulgacoes.html">
+          <img class="cover" src="assets/divulgacoes/fitopampa.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="megaphone"></i></span>
+          <h3 data-i18n="nav_divulgacoes">Divulgações</h3>
+          <p data-i18n="exp_divulgacoes_d">Palestras, eventos e campanhas: o que está acontecendo em Alegrete.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-red reveal" data-delay="120" href="esportes.html">
+          <img class="cover" src="assets/img/estadio.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="medal"></i></span>
+          <h3 data-i18n="nav_sports">Esportes</h3>
+          <p data-i18n="exp_sports_d">Corridas, caiaque no Pampa, hipismo e o Estádio Farroupilha.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-blue reveal" href="regiao.html">
+          <img class="cover" src="assets/img/vinhas.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="grape"></i></span>
+          <h3 data-i18n="nav_region">Região</h3>
+          <p data-i18n="exp_region_d">Vinhas do Alegrete, fronteira com Uruguai e Argentina.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-gold reveal" data-delay="60" href="historia.html">
+          <img class="cover" src="assets/img/maria-fumaca.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="book-open"></i></span>
+          <h3 data-i18n="nav_history">História</h3>
+          <p data-i18n="exp_history_d">Farrapos, ferrovia e a trajetória de Alegrete.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-teal reveal" data-delay="120" href="como-chegar.html">
+          <img class="cover" src="assets/img/calcadao.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="route"></i></span>
+          <h3 data-i18n="nav_getting">Como Chegar</h3>
+          <p data-i18n="exp_getting_d">Rodoviária, aeroporto regional, rodovias e distâncias.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-red reveal" href="saude.html">
+          <img class="cover" src="assets/img/ponte-ibirapuita.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="heart-pulse"></i></span>
+          <h3 data-i18n="nav_health">Saúde</h3>
+          <p data-i18n="exp_health_d">Hospital de referência, pronto atendimento e postos de saúde no mapa.</p>
+          <span class="arrow">→</span>
+        </a>
+        <a class="explore-card v-green reveal" data-delay="60" href="vida-universitaria.html">
+          <img class="cover" src="assets/img/centro-cultural.jpg" alt="" loading="lazy" />
+          <span class="tagico"><i data-lucide="graduation-cap"></i></span>
+          <h3 data-i18n="nav_uni">Universidades</h3>
+          <p data-i18n="exp_uni_d">Unipampa, IFFar, URCAMP, Pampatec e a Casa do Estudante.</p>
+          <span class="arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INOVAÇÃO · PAMPATEC ===== -->
+  <section class="section section--navy" style="background:radial-gradient(720px 520px at 86% -10%, rgba(237,155,26,0.30), transparent 60%), radial-gradient(620px 480px at 4% 112%, rgba(255,255,255,0.10), transparent 62%), var(--green);">
+    <div class="wrap split on-dark" style="align-items:center;">
+      <div class="reveal">
+        <div class="section-head" style="margin-bottom:1.6rem;">
+          <span class="eyebrow" data-i18n="home_inov_pre">Inovação &amp; Tecnologia</span>
+          <h2 data-i18n="home_inov_h">PampaTec, o hub de inovação do Pampa</h2>
+          <p data-i18n="home_inov_p">O parque científico e tecnológico da Unipampa faz de Alegrete um polo de empreendedorismo de base tecnológica — da incubação de startups à primeira design house de semicondutores do Rio Grande do Sul.</p>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;">
+          <a class="btn btn-light" href="pampatec.html"><i data-lucide="rocket"></i><span data-i18n="home_inov_cta">Conhecer o PampaTec</span></a>
+          <a class="btn btn-ghost" href="vida-universitaria.html"><i data-lucide="graduation-cap"></i><span data-i18n="home_inov_cta2">Universidades &amp; ensino</span></a>
+        </div>
+      </div>
+      <div class="grid grid-2 reveal" data-delay="120">
+        <div class="stat"><div class="num">2010</div><div class="lbl" data-i18n="pamp_stat1_l">em atividade desde</div></div>
+        <div class="stat"><div class="num">+30</div><div class="lbl" data-i18n="pamp_stat2_l">startups apoiadas</div></div>
+        <div class="stat"><div class="num">+R$&thinsp;7&thinsp;mi</div><div class="lbl" data-i18n="pamp_stat3_l">em tributos gerados</div></div>
+        <div class="stat"><div class="num">6&thinsp;ha</div><div class="lbl" data-i18n="pamp_stat4_l">de área no campus Alegrete</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EAT / STAY TEASER ===== -->
+  <svg class="wave wave--up" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#14254a" d="M0,42 C240,86 520,6 760,34 C1000,62 1220,18 1440,44 L1440,0 L0,0 Z"></path></svg>
+  <section class="section section--navy" style="padding-top:clamp(30px,5vw,60px);">
+    <div class="wrap on-dark">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="home_taste_pre">Hospitalidade gaúcha</span>
+        <h2 data-i18n="home_taste_h">Onde comer e onde ficar</h2>
+        <p data-i18n="home_taste_p">Da linguiça tradicional campeira às parrillas e cafés, e um descanso à altura do Pampa.</p>
+      </div>
+      <div class="split" style="align-items:stretch;">
+        <a class="atr reveal" href="gastronomia.html" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.14)">
+          <div class="atr-media" style="aspect-ratio:16/10;"><span class="cat c-lazer" data-i18n="cat_sabor">Sabores</span><img src="assets/img/festival-linguica.jpg" alt="Festival da Linguiça Tradicional Campeira" loading="lazy" /></div>
+          <div class="atr-body"><h3 style="color:#fff;font-size:1.5rem" data-i18n="home_taste_eat_h">Capital da Linguiça</h3><p style="color:rgba(225,233,248,0.82)" data-i18n="home_taste_eat_p">Parrillas, xis, cafés e a autêntica linguiça tradicional campeira, mais de 500 toneladas por ano.</p><span class="arrow" style="color:var(--gold-2);font-weight:700;margin-top:auto;padding-top:12px" data-i18n="home_taste_eat_cta">Ver gastronomia →</span></div>
+        </a>
+        <a class="atr reveal" data-delay="120" href="hospedagem.html" style="background:rgba(255,255,255,0.05);border-color:rgba(255,255,255,0.14)">
+          <div class="atr-media" style="aspect-ratio:16/10;"><span class="cat c-fe" data-i18n="cat_dormir">Hospedagem</span><img src="assets/img/parque-lauro.jpg" alt="Hospedagem em Alegrete" loading="lazy" /></div>
+          <div class="atr-body"><h3 style="color:#fff;font-size:1.5rem" data-i18n="home_taste_stay_h">Para todos os estilos</h3><p style="color:rgba(225,233,248,0.82)" data-i18n="home_taste_stay_p">Hotéis no centro, pousadas, cabanas e sítios de camping em meio à natureza do Pampa.</p><span class="arrow" style="color:var(--gold-2);font-weight:700;margin-top:auto;padding-top:12px" data-i18n="home_taste_stay_cta">Ver hospedagem →</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+  <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#14254a" d="M0,42 C240,86 520,6 760,34 C1000,62 1220,18 1440,44 L1440,80 L0,80 Z"></path></svg>
+
+  <!-- ===== EVENTS ===== -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal">
+        <span class="eyebrow center" data-i18n="home_events_pre">O ano inteiro em festa</span>
+        <h2 data-i18n="home_events_h">Eventos que movem a cidade</h2>
+        <p data-i18n="home_events_p">Tradição, sabor, esporte e cultura marcam o calendário alegretense.</p>
+      </div>
+      <div class="atr-grid" id="eventsPreview"></div>
+      <div class="center" style="margin-top:40px;">
+        <a class="btn btn-primary" href="eventos.html"><i data-lucide="calendar-days"></i><span data-i18n="home_events_cta">Calendário completo</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT CTA ===== -->
+  <svg class="wave wave--up" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path fill="#14254a" d="M0,42 C240,86 520,6 760,34 C1000,62 1220,18 1440,44 L1440,0 L0,0 Z"></path></svg>
+  <section class="section section--navy" style="padding-top:clamp(30px,5vw,60px);">
+    <div class="wrap on-dark">
+      <div class="section-head center reveal" style="margin-bottom:2.4rem;">
+        <svg class="flightpath center" viewBox="0 0 230 34" fill="none" aria-hidden="true" style="color:var(--gold-2)">
+          <path d="M2 30 Q 80 2 150 16 T 228 8" />
+          <path class="plane" d="M150 16 l 16 -8 l -5 8 l 5 8 z" />
+        </svg>
+        <h2 data-i18n="home_cta_h">Alegrete te espera</h2>
+        <p data-i18n="home_cta_sub">Quer saber mais? Fale com o turismo oficial e viva essa experiência.</p>
+      </div>
+      <div class="contact-band reveal">
+        <a class="contact-card" href="https://wa.me/555531201059" target="_blank" rel="noopener">
+          <span class="ico" style="background:rgba(37,211,102,0.22)"><i data-lucide="message-circle"></i></span>
+          <span class="txt"><span class="lbl">WhatsApp</span><span class="val">(55) 3120-1059</span></span>
+        </a>
+        <a class="contact-card" href="https://www.instagram.com/visitalegrete" target="_blank" rel="noopener">
+          <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.66 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.66-.67 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63 19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm6.41-10.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg></span>
+          <span class="txt"><span class="lbl" data-i18n="home_cta_ig_official">Instagram oficial · SEDETUR</span><span class="val">@visitalegrete</span></span>
+        </a>
+        <a class="contact-card" href="https://www.instagram.com/turismo.alegreters/" target="_blank" rel="noopener">
+          <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41-.56-.22-.96-.48-1.38-.9-.42-.42-.68-.82-.9-1.38-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41 1.27-.06 1.65-.07 4.85-.07M12 0C8.74 0 8.33.01 7.05.07 5.78.13 4.9.33 4.14.63c-.79.31-1.46.72-2.13 1.38C1.35 2.68.94 3.35.63 4.14.33 4.9.13 5.78.07 7.05.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.06 1.27.26 2.15.56 2.91.31.79.72 1.46 1.38 2.13.67.66 1.34 1.07 2.13 1.38.76.3 1.64.5 2.91.56C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c1.27-.06 2.15-.26 2.91-.56.79-.31 1.46-.72 2.13-1.38.66-.67 1.07-1.34 1.38-2.13.3-.76.5-1.64.56-2.91.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.06-1.27-.26-2.15-.56-2.91-.31-.79-.72-1.46-1.38-2.13C21.32 1.35 20.65.94 19.86.63 19.1.33 18.22.13 16.95.07 15.67.01 15.26 0 12 0Zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84ZM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4Zm6.41-10.85a1.44 1.44 0 1 0 1.44 1.44 1.44 1.44 0 0 0-1.44-1.44Z"/></svg></span>
+          <span class="txt"><span class="lbl" data-i18n="home_cta_collab">Página colaborativa</span><span class="val">@turismo.alegreters</span></span>
+        </a>
+        <a class="contact-card" href="tel:+5555991620282">
+          <span class="ico"><i data-lucide="map-pinned"></i></span>
+          <span class="txt"><span class="lbl" data-i18n="home_cta_cat">Centro de Atendimento ao Turista</span><span class="val">(55) 99162-0282</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    function renderHomeDynamic() {
+      const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
+      const pick = (o) => (o && (o[lang] || o.pt)) || '';
+      const catClass = { cultura:'c-cultura', tradicao:'c-cultura', esporte:'c-lazer', musica:'c-fe', natureza:'c-natureza', cultura_arte:'c-fe' };
+
+      fetch('data/eventos.json').then(r => r.json()).then(list => {
+        const featured = ['festival-linguica', 'semana-farroupilha', 'campereada', 'efipan', 'eicapampa', 'feira-livro'];
+        const order = id => { const i = featured.indexOf(id); return i === -1 ? 99 : i; };
+        const items = list.filter(e => featured.includes(e.id)).sort((a,b)=>order(a.id)-order(b.id)).slice(0,6);
+        const img = { 'festival-linguica':'festival-linguica', 'semana-farroupilha':'desfile-farroupilha', 'campereada':'campereada-cavaleiros', 'efipan':'estadio', 'eicapampa':'eicapampa', 'feira-livro':'danca-alegre' };
+        const el = document.getElementById('eventsPreview');
+        if (!el) return;
+        el.innerHTML = items.map((e, i) => `
+          <a class="atr reveal" data-delay="${(i%3)*70}" href="eventos.html">
+            <div class="atr-media"><span class="cat c-lazer">${pick(e.quando)}</span><img src="assets/img/${img[e.id]||'campereada'}.jpg" alt="${e.nome}" loading="lazy"></div>
+            <div class="atr-body"><h3>${e.nome}</h3><p>${pick(e.descricao)}</p></div>
+          </a>`).join('');
+        if (window.lucide) lucide.createIcons();
+        if (window.__reobserveReveal) window.__reobserveReveal(el);
+      });
+    }
+    document.addEventListener('core-ready', renderHomeDynamic);
+    document.addEventListener('langchange', renderHomeDynamic);
+  </script>
+</body>
+</html>

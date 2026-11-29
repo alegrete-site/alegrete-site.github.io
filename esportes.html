@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Esportes & Lazer · Alegrete | Um baita destino</title>
+  <meta name="description" content="Esportes em Alegrete: corridas, padel, caiaque, quadras de futebol society e hipismo, com localização no mapa." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_sports">Esportes</span></div>
+      <h1 data-i18n="sports_h">Esportes & lazer</h1>
+      <p class="lead" data-i18n="sports_lead">Corridas pelo Pampa, padel, caiaque no Ibirapuitã, hipismo e quadras para a pelada de sempre.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="sports_pre">Mexa-se</span>
+        <h2 data-i18n="sports_h">Esportes & lazer</h2>
+        <p data-i18n="sports_p">Uma cidade ativa o ano inteiro: do asfalto às águas, do campo às quadras.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="feature reveal"><span class="ico"><i data-lucide="footprints"></i></span><div><h4 data-i18n="sports_run_h">Corridas de rua</h4><p data-i18n="sports_run_p"></p></div></div>
+        <div class="feature reveal" data-delay="60"><span class="ico"><i data-lucide="volleyball"></i></span><div><h4 data-i18n="sports_padel_h">Padel & quadras</h4><p data-i18n="sports_padel_p"></p></div></div>
+        <div class="feature reveal" data-delay="120"><span class="ico"><i data-lucide="waves"></i></span><div><h4 data-i18n="sports_water_h">Esportes náuticos</h4><p data-i18n="sports_water_p"></p></div></div>
+        <div class="feature reveal" data-delay="180"><span class="ico"><i data-lucide="medal"></i></span><div><h4 data-i18n="sports_horse_h">Hipismo & provas campeiras</h4><p data-i18n="sports_horse_p"></p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--navy on-dark tri-promo">
+    <div class="wrap">
+      <div class="grid grid-2 tri-grid">
+        <div class="tri-copy reveal">
+          <span class="tri-flags" aria-hidden="true">🇧🇷 🇺🇾 🇦🇷</span>
+          <span class="eyebrow" data-i18n="tri_pre">Travessia Trinacional</span>
+          <h2 data-i18n="tri_h">Caiacada da Tríplice Fronteira</h2>
+          <p data-i18n="tri_p">Onde Brasil, Uruguai e Argentina se encontram, caiaqueiros de toda a fronteira remam juntos pelas águas do Quaraí e do Uruguai até o Marco Zero e a histórica Ponte de Ferro.</p>
+          <p data-i18n="tri_p2">O grupo alegretense Tropeiros de Capincho já participou de diferentes edições, incluindo a 4ª Travessia Trinacional.</p>
+          <div class="tri-actions">
+            <a class="btn btn-light" href="https://www.instagram.com/p/C2GbTgsrlA4/?img_index=1" target="_blank" rel="noopener"><i data-lucide="instagram"></i><span data-i18n="tri_cta">Ver a 4ª Travessia no Instagram</span></a>
+          </div>
+        </div>
+        <div class="tri-gallery reveal" data-delay="120">
+          <div class="tri-shot tri-shot--main"><img src="assets/triplice_fronteira/grupo-tropeiros.jpg" alt="Caiaqueiros dos Tropeiros de Capincho reunidos à beira-rio com seus caiaques na Travessia Trinacional" loading="lazy"></div>
+          <div class="tri-shot"><img src="assets/triplice_fronteira/remada.jpg" alt="Caiaquista remando entre as árvores alagadas do rio na fronteira" loading="lazy"></div>
+          <div class="tri-shot"><img src="assets/triplice_fronteira/acampamento-trinacional.jpg" alt="Acampamento com as bandeiras de Brasil, Argentina e Uruguai estendidas entre as árvores" loading="lazy"></div>
+        </div>
+      </div>
+      <p class="tri-cap" data-i18n="tri_cap">Fotos: Tropeiros de Capincho · 4ª Travessia Trinacional</p>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="sports_press_pre">Na imprensa</span>
+        <h2 data-i18n="sports_press_h">Atividades em destaque nos últimos anos</h2>
+        <p data-i18n="sports_press_p">Corridas lotadas, caiacadas pelo Pampa e provas campeiras, reportagens do portal Alegrete Tudo.</p>
+      </div>
+      <div class="grid grid-3" id="pressList"></div>
+      <p class="reveal" style="margin-top:18px;text-align:center;font-size:0.85rem;color:var(--ink-soft)" data-i18n="sports_press_src">Reportagens publicadas pelo portal Alegrete Tudo · toque para ler a matéria completa.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="sports_places_h">Quadras e espaços esportivos</span>
+        <h2 data-i18n="sports_places_h">Quadras e espaços esportivos</h2>
+      </div>
+      <div class="filter-bar" id="sportFilter"></div>
+      <div class="grid grid-3" id="sportList"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center reveal"><span class="eyebrow" data-i18n="food_map_h">No mapa</span><h2 data-i18n="food_map_h">No mapa</h2></div>
+      <div class="map-shell reveal"><div id="map" class="leaflet-map"></div></div>
+    </div>
+  </section>
+
+  <div id="footer-slot"></div>
+
+  <script>
+    document.addEventListener('core-ready', function () {
+      AlegreteContent.renderMaterias({ listId: 'pressList' });
+      AlegreteContent.render({
+        listId: 'sportList', mapId: 'map', filterId: 'sportFilter',
+        categories: ['esporte', 'quadra']
+      });
+    });
+  </script>
+</body>
+</html>

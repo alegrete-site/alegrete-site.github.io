@@ -1,31 +1,73 @@
-# Built things
-_Debug/
-Compiled/
+# Prerequisites
+*.d
 
-# AudioCache can be rebuilt from sources
-AudioCache/
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
 
-# Lockfile
-_OpenInEditor.lock
+# Linker output
+*.ilk
+*.map
+*.exp
 
-# User settings
-Game.agf.user
-*.crm.user
+# Precompiled Headers
+*.gch
+*.pch
 
-# Backups
-Game.agf.bak
-backup_acsprset.spr
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
 
-# Memory dumps
-*.dmp
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
 
-# Temporary files
-# temporarily created during sprite or room background compression
-~aclzw.tmp
-# temporary, main game data, before getting packed into exe
-game28.dta
-# temporary build of the game before being moved to Compiled/ folder
+# Executables
 *.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
 
-# Log files
-warnings.log
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+
+# debug information files
+*.dwo
+
+# macOS
+.DS_Store
+
+# Working files / source material (not part of the published site)
+*.txt
+Visit_Alegrete.pdf
+erros*
+sugestoes*
+pampatec/
+
+# Videos are not committed (too large for the repo / GitHub upload limits)
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+assets/videos/

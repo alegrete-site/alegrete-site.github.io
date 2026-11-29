@@ -1,0 +1,2627 @@
+[
+  {
+    "id": "pampa-grill",
+    "categoria": "restaurante",
+    "nome": "Pampa Grill",
+    "descricao": {
+      "pt": "Churrascaria tradicional no centro, com cortes gaúchos e buffet farto.",
+      "es": "Parrillada tradicional en el centro, con cortes gauchos y buffet abundante.",
+      "en": "Traditional steakhouse downtown, with gaúcho cuts and a generous buffet."
+    },
+    "endereco": "Rua Gaspar Martins, 289 - Centro",
+    "telefone": "+55 55 3421-4718",
+    "lat": -29.7836,
+    "lng": -55.7905,
+    "tags": [
+      "churrasco",
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "churrascaria-tradicao",
+    "categoria": "restaurante",
+    "nome": "Restaurante e Churrascaria Tradição",
+    "descricao": {
+      "pt": "Casa de carnes campeira com forte presença local e cardápio gaúcho.",
+      "es": "Casa de carnes campera con fuerte presencia local y menú gaucho.",
+      "en": "Frontier grill house with a strong local following and gaúcho menu."
+    },
+    "endereco": "Rua Vasco Alves, 74",
+    "telefone": "+55 55 2026-0638",
+    "instagram": "@restaurantetradicaoalegrete",
+    "lat": -29.7849,
+    "lng": -55.7892,
+    "tags": [
+      "churrasco"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "churrascaria-prodocimo",
+    "categoria": "restaurante",
+    "nome": "Restaurante e Churrascaria Prodócimo",
+    "descricao": {
+      "pt": "Churrasco e pratos do dia ao lado do Clube Casino, no centro.",
+      "es": "Asado y platos del día junto al Club Casino, en el centro.",
+      "en": "Barbecue and daily dishes next to the Casino Club, downtown."
+    },
+    "endereco": "Rua General Vitorino, 117 - Centro",
+    "telefone": "+55 51 99691-8098",
+    "lat": -29.7828,
+    "lng": -55.7918,
+    "tags": [
+      "churrasco",
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "q-brasa",
+    "categoria": "restaurante",
+    "nome": "Q Brasa Culinária Gaúcha",
+    "descricao": {
+      "pt": "Culinária gaúcha na brasa, com ambiente para famílias.",
+      "es": "Cocina gaucha a la brasa, con ambiente para familias.",
+      "en": "Gaúcho cuisine over embers, in a family-friendly setting."
+    },
+    "endereco": "Rua Bento Manoel, 700",
+    "telefone": "+55 55 98454-8648",
+    "lat": -29.7861,
+    "lng": -55.7869,
+    "tags": [
+      "churrasco"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "brazao-pizzaria",
+    "categoria": "restaurante",
+    "nome": "Brazão Pizzaria",
+    "descricao": {
+      "pt": "Pizzas no forno e ambiente descontraído para a noite.",
+      "es": "Pizzas al horno y ambiente relajado para la noche.",
+      "en": "Oven-baked pizzas and a relaxed evening vibe."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7799,
+    "lng": -55.7912,
+    "tags": [
+      "pizza"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ukiosk",
+    "categoria": "bar",
+    "nome": "UKiosk · Quiosque da Praça",
+    "descricao": {
+      "pt": "Quiosque histórico no coração da Praça Getúlio Vargas: hambúrgueres, chopp e petiscos num ponto de encontro símbolo da cidade.",
+      "es": "Quiosco histórico en el corazón de la Plaza Getúlio Vargas: hamburguesas, cerveza y picoteo en un punto de encuentro símbolo de la ciudad.",
+      "en": "Historic kiosk in the heart of Praça Getúlio Vargas: burgers, draft beer and bites at a beloved city-landmark hangout."
+    },
+    "endereco": "Praça Getúlio Vargas - Centro, Alegrete - RS",
+    "website": "https://www.facebook.com/people/UKiosk/100077941215274/",
+    "lat": -29.7838,
+    "lng": -55.7906,
+    "tags": [
+      "praça",
+      "lanches"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "busanello",
+    "categoria": "bar",
+    "nome": "Busanello Choperia e Churrascaria",
+    "descricao": {
+      "pt": "Choperia e churrasco, ponto de encontro para o happy hour.",
+      "es": "Cervecería y asado, punto de encuentro para el after office.",
+      "en": "Brewpub and barbecue, a go-to spot for happy hour."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7818,
+    "lng": -55.7935,
+    "tags": [
+      "chopp",
+      "happy hour"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "dom-lagar",
+    "categoria": "bar",
+    "nome": "Dom Lagarto Choperia",
+    "descricao": {
+      "pt": "Choperia, pizzaria e churrascaria reunidas num só lugar.",
+      "es": "Cervecería, pizzería y parrilla reunidas en un solo lugar.",
+      "en": "Brewpub, pizzeria and grill all in one place."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7852,
+    "lng": -55.7945,
+    "tags": [
+      "chopp",
+      "pizza"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "bocao-lanches",
+    "categoria": "bar",
+    "nome": "Bocão Lanches",
+    "descricao": {
+      "pt": "Lancheria clássica para um lanche tarde da noite.",
+      "es": "Lanchería clásica para un bocado a altas horas.",
+      "en": "Classic snack bar for a late-night bite."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7791,
+    "lng": -55.7901,
+    "tags": [
+      "lanches"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "butiquim-cafe",
+    "categoria": "cafe",
+    "nome": "Butiquim Café",
+    "descricao": {
+      "pt": "Café aconchegante para um espresso, doces e conversa.",
+      "es": "Café acogedor para un espresso, dulces y charla.",
+      "en": "Cozy café for espresso, sweets and conversation."
+    },
+    "endereco": "Centro",
+    "lat": -29.7831,
+    "lng": -55.7924,
+    "tags": [
+      "café",
+      "doces"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "delicatti",
+    "categoria": "cafe",
+    "nome": "Delicatti Cafeteria e Doceria",
+    "descricao": {
+      "pt": "Cafeteria e doceria alegretense: cafés especiais, tortas, doces finos e brunch.",
+      "es": "Cafetería y dulcería de Alegrete: cafés especiales, tortas, dulces finos y brunch.",
+      "en": "Alegrete café and patisserie: specialty coffee, cakes, fine sweets and brunch."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@_delicatti",
+    "tags": [
+      "café",
+      "doces",
+      "brunch"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "brownie-da-carol",
+    "categoria": "cafe",
+    "nome": "Brownie da Carol",
+    "descricao": {
+      "pt": "Brownies, sobremesas e doces caseiros para acompanhar o café da tarde.",
+      "es": "Brownies, postres y dulces caseros para acompañar el café de la tarde.",
+      "en": "Brownies, desserts and homemade sweets to go with afternoon coffee."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@browniedacarolalegrete",
+    "tags": [
+      "doces",
+      "sobremesas"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "pampa-cafe",
+    "categoria": "cafe",
+    "nome": "Pampa Café",
+    "descricao": {
+      "pt": "Cafeteria para um espresso, lanches e um intervalo no centro.",
+      "es": "Cafetería para un espresso, snacks y una pausa en el centro.",
+      "en": "Café for an espresso, snacks and a downtown break."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "café"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "agua-na-boca",
+    "categoria": "cafe",
+    "nome": "Cafeteria e Sorveteria Água na Boca",
+    "descricao": {
+      "pt": "Cafés, sorvetes e doces, parada doce para os dias quentes do Pampa.",
+      "es": "Cafés, helados y dulces, parada dulce para los días calurosos del Pampa.",
+      "en": "Coffee, ice cream and sweets, a sweet stop for hot Pampa days."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "café",
+      "sorvete"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "rosa-chiclete",
+    "categoria": "cafe",
+    "nome": "Rosa Chiclete, Bomboniere & Café",
+    "descricao": {
+      "pt": "Bomboniere e café com bombons, doces e cafés especiais.",
+      "es": "Bombonería y café con bombones, dulces y cafés especiales.",
+      "en": "Confectionery and café with chocolates, sweets and specialty coffee."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "café",
+      "doces"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "hotel-cavera",
+    "categoria": "hotel",
+    "nome": "Hotel Caverá",
+    "descricao": {
+      "pt": "Hotel com mais de 60 apartamentos e suítes com hidromassagem.",
+      "es": "Hotel con más de 60 apartamentos y suites con hidromasaje.",
+      "en": "Hotel with 60+ rooms and suites featuring hydromassage."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://hotelcavera.com.br/",
+    "lat": -29.784,
+    "lng": -55.7882,
+    "tags": [
+      "conforto",
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "hotel-texacao-cavera",
+    "categoria": "hotel",
+    "nome": "Hotel Texacão do Caverá",
+    "descricao": {
+      "pt": "Hotel à beira da BR-290, na saída leste rumo ao Caverá. Quartos confortáveis, café da manhã, área de lazer e espaço para eventos.",
+      "es": "Hotel a la vera de la BR-290, en la salida este hacia el Caverá. Habitaciones cómodas, desayuno, área de ocio y espacio para eventos.",
+      "en": "Roadside hotel on the BR-290 by the eastern Caverá exit. Comfortable rooms, breakfast, leisure area and event space."
+    },
+    "endereco": "BR-290, km 575, Alegrete - RS",
+    "website": "https://hoteltexacao.com.br/",
+    "lat": -29.785,
+    "lng": -55.768,
+    "tags": [
+      "estrada",
+      "br-290"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "hotel-alvorada",
+    "categoria": "hotel",
+    "nome": "Hotel Alvorada",
+    "descricao": {
+      "pt": "Hospedagem no coração da cidade, próxima às principais atrações.",
+      "es": "Alojamiento en el corazón de la ciudad, cerca de las atracciones.",
+      "en": "Lodging in the heart of the city, close to the main attractions."
+    },
+    "endereco": "Centro",
+    "website": "https://hotelalvoradaalegrete.com/",
+    "lat": -29.7826,
+    "lng": -55.7909,
+    "tags": [
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "hotel-alegrete",
+    "categoria": "hotel",
+    "nome": "Hotel Alegrete",
+    "descricao": {
+      "pt": "Hotel tradicional da cidade, prático para quem vem a negócios.",
+      "es": "Hotel tradicional de la ciudad, práctico para viajes de negocios.",
+      "en": "A traditional city hotel, handy for business travelers."
+    },
+    "endereco": "Centro",
+    "lat": -29.782,
+    "lng": -55.7917,
+    "tags": [
+      "negócios"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "pousada-sao-jorge",
+    "categoria": "pousada",
+    "nome": "Hotel Pousada São Jorge",
+    "descricao": {
+      "pt": "Pousada simples e bem localizada no centro.",
+      "es": "Posada sencilla y bien ubicada en el centro.",
+      "en": "Simple, well-located inn downtown."
+    },
+    "endereco": "Centro",
+    "lat": -29.7845,
+    "lng": -55.7901,
+    "tags": [
+      "econômico"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "pousada-mercosul",
+    "categoria": "pousada",
+    "nome": "Pousada Mercosul",
+    "descricao": {
+      "pt": "Opção econômica para estadias curtas em Alegrete.",
+      "es": "Opción económica para estadías cortas en Alegrete.",
+      "en": "Budget option for short stays in Alegrete."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7812,
+    "lng": -55.7889,
+    "tags": [
+      "econômico"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "rambo-hotel",
+    "categoria": "hotel",
+    "nome": "Rambo Hotel",
+    "descricao": {
+      "pt": "Hotel popular entre visitantes, com boa relação custo-benefício.",
+      "es": "Hotel popular entre visitantes, con buena relación calidad-precio.",
+      "en": "Popular hotel among visitors, with good value for money."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7808,
+    "lng": -55.7923,
+    "tags": [
+      "custo-benefício"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "pousada-flores",
+    "categoria": "pousada",
+    "nome": "Pousada Flores",
+    "descricao": {
+      "pt": "Pousada acolhedora no centro, com diárias acessíveis.",
+      "es": "Posada acogedora en el centro, con tarifas accesibles.",
+      "en": "Welcoming inn downtown, with affordable rates."
+    },
+    "endereco": "Centro",
+    "lat": -29.7837,
+    "lng": -55.7935,
+    "tags": [
+      "econômico",
+      "centro"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "camping-ibirapuita",
+    "categoria": "camping",
+    "nome": "Camping & Motorhome, Orla do Ibirapuitã",
+    "descricao": {
+      "pt": "Área para camping e motorhome junto ao rio, em contato com a natureza.",
+      "es": "Área para camping y autocaravana junto al río, en plena naturaleza.",
+      "en": "Camping and motorhome area by the river, surrounded by nature."
+    },
+    "endereco": "Orla do Rio Ibirapuitã - Alegrete",
+    "lat": -29.7765,
+    "lng": -55.7836,
+    "tags": [
+      "natureza",
+      "rio"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "meia-maratona",
+    "categoria": "esporte",
+    "nome": "Meia Maratona da Independência",
+    "descricao": {
+      "pt": "Prova de rua tradicional da cidade, reunindo corredores da região.",
+      "es": "Carrera de calle tradicional de la ciudad, reúne corredores de la región.",
+      "en": "The city's traditional road race, gathering runners from the region."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@meiamaratonaalegrete",
+    "lat": -29.7833,
+    "lng": -55.79,
+    "tags": [
+      "corrida",
+      "evento"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "circuito-conesul",
+    "categoria": "esporte",
+    "nome": "Circuito de Corridas Conesul, Etapa Alegrete",
+    "descricao": {
+      "pt": "Etapa alegretense de um circuito regional de corridas de rua.",
+      "es": "Etapa de Alegrete de un circuito regional de carreras de calle.",
+      "en": "Alegrete stage of a regional road-running circuit."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7847,
+    "lng": -55.7915,
+    "tags": [
+      "corrida"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "padel-alegrete",
+    "categoria": "quadra",
+    "nome": "Arena de Padel",
+    "descricao": {
+      "pt": "Quadras de padel, esporte em franca expansão na cidade.",
+      "es": "Canchas de pádel, deporte en plena expansión en la ciudad.",
+      "en": "Padel courts, a fast-growing sport in town."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7878,
+    "lng": -55.7861,
+    "tags": [
+      "padel"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "society-alegrete",
+    "categoria": "quadra",
+    "nome": "Quadras de Futebol Society",
+    "descricao": {
+      "pt": "Campos society para a pelada entre amigos, com aluguel por hora.",
+      "es": "Canchas de fútbol society para el partido entre amigos, alquiler por hora.",
+      "en": "Football (society) pitches for a game with friends, rented by the hour."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7889,
+    "lng": -55.7904,
+    "tags": [
+      "futebol",
+      "society"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "hipica-alegrete",
+    "categoria": "esporte",
+    "nome": "Temporada Hípica de Alegrete",
+    "descricao": {
+      "pt": "Provas e corridas de cavalos que celebram a tradição equestre local.",
+      "es": "Pruebas y carreras de caballos que celebran la tradición ecuestre local.",
+      "en": "Horse races and contests celebrating the local equestrian tradition."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7905,
+    "lng": -55.782,
+    "tags": [
+      "hipismo",
+      "cavalo"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "rio-ibirapuita",
+    "categoria": "rio",
+    "nome": "Rio Ibirapuitã",
+    "descricao": {
+      "pt": "O rio que abraça Alegrete: pesca, caiaque, stand up paddle e barco.",
+      "es": "El río que abraza Alegrete: pesca, kayak, stand up paddle y barco.",
+      "en": "The river embracing Alegrete: fishing, kayaking, SUP and boating."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.772,
+    "lng": -55.781,
+    "tags": [
+      "pesca",
+      "caiaque",
+      "sup"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "rio-ibicui",
+    "categoria": "rio",
+    "nome": "Rio Ibicuí",
+    "descricao": {
+      "pt": "Importante rio da região, procurado por pescadores e ribeirinhos.",
+      "es": "Importante río de la región, buscado por pescadores y ribereños.",
+      "en": "A major regional river, sought out by anglers and riverside folk."
+    },
+    "endereco": "Região de Alegrete - RS",
+    "lat": -29.41,
+    "lng": -56.0,
+    "tags": [
+      "pesca"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "apa-ibirapuita",
+    "categoria": "reserva",
+    "nome": "APA do Ibirapuitã",
+    "descricao": {
+      "pt": "Cerca de 317 mil ha, a única Área de Proteção Ambiental federal do bioma Pampa.",
+      "es": "Cerca de 317 mil ha, la única Área de Protección Ambiental federal del bioma Pampa.",
+      "en": "About 317,000 ha, the only federal Environmental Protection Area in the Pampa biome."
+    },
+    "endereco": "Alegrete / Sant'Ana do Livramento / Quaraí / Rosário do Sul",
+    "lat": -30.1,
+    "lng": -55.65,
+    "tags": [
+      "pampa",
+      "conservação"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "rebio-ibirapuita",
+    "categoria": "reserva",
+    "nome": "Reserva Biológica do Ibirapuitã",
+    "descricao": {
+      "pt": "Unidade de conservação às margens do rio, no sudoeste do estado.",
+      "es": "Unidad de conservación a orillas del río, en el suroeste del estado.",
+      "en": "A conservation unit on the river's banks, in the state's southwest."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.9,
+    "lng": -55.7,
+    "tags": [
+      "conservação"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "caminho-do-pampa",
+    "categoria": "trilha",
+    "nome": "Caminho do Pampa",
+    "descricao": {
+      "pt": "Trilha de longo curso de cerca de 170 km pela APA do Ibirapuitã, integrante da Rede de Trilhas de Longo Curso do Brasil, com trechos para caminhantes e ciclistas e turismo rural sustentável.",
+      "es": "Sendero de largo recorrido de unos 170 km por la APA del Ibirapuitã, parte de la Red de Senderos de Largo Recorrido de Brasil, con tramos para caminantes y ciclistas y turismo rural sostenible.",
+      "en": "A roughly 170 km long-distance trail through the Ibirapuitã EPA, part of Brazil's Long-Distance Trails Network, with sections for hikers and cyclists and sustainable rural tourism."
+    },
+    "endereco": "APA do Ibirapuitã",
+    "lat": -30.05,
+    "lng": -55.6,
+    "tags": [
+      "trilha",
+      "trekking"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "cascata-no-pampa",
+    "categoria": "trilha",
+    "nome": "Cascata no Pampa",
+    "descricao": {
+      "pt": "Trilha rural até uma cascata, ideal para um dia de ecoturismo.",
+      "es": "Sendero rural hasta una cascada, ideal para un día de ecoturismo.",
+      "en": "Rural trail to a waterfall, perfect for a day of ecotourism."
+    },
+    "endereco": "Zona rural de Alegrete",
+    "lat": -29.95,
+    "lng": -55.65,
+    "tags": [
+      "cascata",
+      "ecoturismo"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "trilha-fortaleza",
+    "categoria": "trilha",
+    "nome": "Trilha da Fortaleza",
+    "descricao": {
+      "pt": "Rota de turismo rural de cerca de 4 km por campos nativos e arroios cristalinos, até um antigo forte que reviveu os confrontos da Revolução Federalista.",
+      "es": "Ruta de turismo rural de unos 4 km por campos nativos y arroyos cristalinos, hasta un antiguo fuerte que revivió los enfrentamientos de la Revolución Federalista.",
+      "en": "A roughly 4 km rural-tourism route through native fields and crystal-clear streams, up to an old fort that staged Federalist Revolution clashes."
+    },
+    "endereco": "Zona rural de Alegrete",
+    "lat": -29.85,
+    "lng": -55.6,
+    "tags": [
+      "trilha",
+      "turismo rural",
+      "história"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "trilha-rincao-paraiso",
+    "categoria": "trilha",
+    "nome": "Trilha do Pampa, Rincão do Paraíso",
+    "descricao": {
+      "pt": "Caminhada pelo Rincão do Paraíso, na zona rural alegretense: paisagens abertas do Pampa, fauna nativa e o silêncio do campo.",
+      "es": "Caminata por el Rincão do Paraíso, en la zona rural de Alegrete: paisajes abiertos del Pampa, fauna nativa y el silencio del campo.",
+      "en": "A hike through Rincão do Paraíso in rural Alegrete: open Pampa landscapes, native wildlife and the quiet of the countryside."
+    },
+    "endereco": "Zona rural de Alegrete",
+    "lat": -29.9,
+    "lng": -55.58,
+    "tags": [
+      "trilha",
+      "ecoturismo"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "freeshop-rivera",
+    "categoria": "freeshop",
+    "nome": "Free Shops de Rivera (Uruguai)",
+    "descricao": {
+      "pt": "Dezenas de free shops na fronteira com Sant'Ana do Livramento: vinhos, perfumes e eletrônicos.",
+      "es": "Decenas de free shops en la frontera con Sant'Ana do Livramento: vinos, perfumes y electrónicos.",
+      "en": "Dozens of free shops on the Sant'Ana do Livramento border: wines, perfumes and electronics."
+    },
+    "endereco": "Rivera, Uruguai (fronteira com Sant'Ana do Livramento)",
+    "lat": -30.9024,
+    "lng": -55.5503,
+    "tags": [
+      "compras",
+      "uruguai"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "freeshop-uruguaiana",
+    "categoria": "freeshop",
+    "nome": "Free Shops Uruguaiana / Paso de los Libres",
+    "descricao": {
+      "pt": "Fronteira com a Argentina (Paso de los Libres), com free shops e comércio movimentado.",
+      "es": "Frontera con Argentina (Paso de los Libres), con free shops y comercio activo.",
+      "en": "Border with Argentina (Paso de los Libres), with free shops and lively trade."
+    },
+    "endereco": "Uruguaiana - RS / Paso de los Libres - AR",
+    "lat": -29.7547,
+    "lng": -57.0883,
+    "tags": [
+      "compras",
+      "argentina"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "freeshop-artigas",
+    "categoria": "freeshop",
+    "nome": "Free Shops de Artigas (Uruguai)",
+    "descricao": {
+      "pt": "Cidade-gêmea de Quaraí, alternativa mais tranquila para compras na fronteira.",
+      "es": "Ciudad gemela de Quaraí, alternativa más tranquila para compras en la frontera.",
+      "en": "Twin city of Quaraí, a calmer alternative for border shopping."
+    },
+    "endereco": "Artigas, Uruguai (fronteira com Quaraí)",
+    "lat": -30.4007,
+    "lng": -56.464,
+    "tags": [
+      "compras",
+      "uruguai"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "freeshop-salto",
+    "categoria": "freeshop",
+    "nome": "Free Shops de Salto (Uruguai)",
+    "descricao": {
+      "pt": "Combine compras com as famosas termas de Salto, no rio Uruguai.",
+      "es": "Combine las compras con las famosas termas de Salto, sobre el río Uruguay.",
+      "en": "Pair shopping with the famous Salto hot springs on the Uruguay River."
+    },
+    "endereco": "Salto, Uruguai",
+    "lat": -31.3833,
+    "lng": -57.9667,
+    "tags": [
+      "compras",
+      "termas"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "vinicola-almaden",
+    "categoria": "vinicola",
+    "nome": "Vinícola Almadén (Grupo Miolo)",
+    "descricao": {
+      "pt": "O maior vinhedo do Brasil (450 ha) com museu, deck panorâmico, degustações e o Trem do Pampa.",
+      "es": "El mayor viñedo de Brasil (450 ha) con museo, deck panorámico, degustaciones y el Tren de la Pampa.",
+      "en": "Brazil's largest vineyard (450 ha) with a museum, panoramic deck, tastings and the Pampa Train."
+    },
+    "endereco": "Sant'Ana do Livramento - RS",
+    "lat": -30.95,
+    "lng": -55.53,
+    "tags": [
+      "vinho",
+      "enoturismo"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "vinicola-guatambu",
+    "categoria": "vinicola",
+    "nome": "Vinícola Guatambu",
+    "descricao": {
+      "pt": "Uma das mais elegantes da rota, em Dom Pedrito, com tours, degustação e piquenique.",
+      "es": "Una de las más elegantes de la ruta, en Dom Pedrito, con tours, degustación y picnic.",
+      "en": "One of the route's most elegant wineries, in Dom Pedrito, with tours, tastings and picnics."
+    },
+    "endereco": "Dom Pedrito - RS",
+    "lat": -30.9828,
+    "lng": -54.6731,
+    "tags": [
+      "vinho",
+      "enoturismo"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "termas-salto",
+    "categoria": "atracao",
+    "nome": "Termas de Salto (Uruguai)",
+    "descricao": {
+      "pt": "Complexos termais às margens do rio Uruguai, ótimos para relaxar em família.",
+      "es": "Complejos termales a orillas del río Uruguay, ideales para relajarse en familia.",
+      "en": "Hot-spring complexes by the Uruguay River, great for family relaxation."
+    },
+    "endereco": "Salto, Uruguai",
+    "lat": -31.3833,
+    "lng": -57.9667,
+    "tags": [
+      "termas",
+      "uruguai"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "montevideu",
+    "categoria": "atracao",
+    "nome": "Montevidéu (Uruguai)",
+    "descricao": {
+      "pt": "A capital uruguaia, de rambla, praias e história rio-platense.",
+      "es": "La capital uruguaya, de rambla, playas e historia rioplatense.",
+      "en": "Uruguay's capital, of rambla promenades, beaches and River Plate history."
+    },
+    "endereco": "Montevidéu, Uruguai",
+    "lat": -34.9011,
+    "lng": -56.1645,
+    "tags": [
+      "capital",
+      "uruguai"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "buenos-aires",
+    "categoria": "atracao",
+    "nome": "Buenos Aires (Argentina)",
+    "descricao": {
+      "pt": "A vibrante capital argentina, conectada pela fronteira de Uruguaiana.",
+      "es": "La vibrante capital argentina, conectada por la frontera de Uruguaiana.",
+      "en": "Argentina's vibrant capital, connected via the Uruguaiana border."
+    },
+    "endereco": "Buenos Aires, Argentina",
+    "lat": -34.6037,
+    "lng": -58.3816,
+    "tags": [
+      "capital",
+      "argentina"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "corrientes",
+    "categoria": "atracao",
+    "nome": "Corrientes (Argentina)",
+    "descricao": {
+      "pt": "Cidade argentina vizinha, de cultura litorânea e carnaval famoso.",
+      "es": "Ciudad argentina vecina, de cultura litoraleña y carnaval famoso.",
+      "en": "Neighboring Argentine city, known for its riverside culture and famous carnival."
+    },
+    "endereco": "Corrientes, Argentina",
+    "lat": -27.4692,
+    "lng": -58.8306,
+    "tags": [
+      "argentina"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "termas-federacion",
+    "categoria": "atracao",
+    "nome": "Termas de Federación (Argentina)",
+    "descricao": {
+      "pt": "Um dos maiores parques termais da Argentina, em Entre Ríos: piscinas de águas quentes, spa e estrutura para famílias.",
+      "es": "Uno de los mayores parques termales de Argentina, en Entre Ríos: piscinas de aguas calientes, spa y estructura para familias.",
+      "en": "One of Argentina's largest thermal parks, in Entre Ríos: hot-water pools, spa and family facilities."
+    },
+    "endereco": "Federación, Entre Ríos - Argentina",
+    "lat": -30.9846,
+    "lng": -57.912,
+    "tags": [
+      "termas",
+      "argentina"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "termas-dayman",
+    "categoria": "atracao",
+    "nome": "Termas del Daymán (Uruguai)",
+    "descricao": {
+      "pt": "As termas mais famosas do Uruguai, ao sul de Salto: dezenas de piscinas termais, hotéis e parque aquático.",
+      "es": "Las termas más famosas de Uruguay, al sur de Salto: decenas de piscinas termales, hoteles y parque acuático.",
+      "en": "Uruguay's most famous hot springs, south of Salto: dozens of thermal pools, hotels and a water park."
+    },
+    "endereco": "Termas del Daymán, Salto - Uruguai",
+    "lat": -31.4583,
+    "lng": -57.8917,
+    "tags": [
+      "termas",
+      "uruguai"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "termas-romanas",
+    "categoria": "atracao",
+    "nome": "Resort Termas Romanas (Santa Maria/RS)",
+    "descricao": {
+      "pt": "Em Recanto Maestro, Restinga Sêca (a ~30 km de Santa Maria): único parque termal de água salgada medicinal da América Latina, com 7 piscinas, ofurôs, spa e hospedagem.",
+      "es": "En Recanto Maestro, Restinga Sêca (a ~30 km de Santa Maria): único parque termal de agua salada medicinal de América Latina, con 7 piscinas, ofurós, spa y alojamiento.",
+      "en": "In Recanto Maestro, Restinga Sêca (~30 km from Santa Maria): Latin America's only medicinal saltwater thermal park, with 7 pools, hot tubs, spa and lodging."
+    },
+    "endereco": "ERS-149, Recanto Maestro - Restinga Sêca - RS",
+    "telefone": "+55 55 3302-4474",
+    "website": "https://resorttermasromanas.com",
+    "lat": -29.706,
+    "lng": -53.43,
+    "tags": [
+      "termas",
+      "spa",
+      "rs"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "pesca-dourado-uruguai",
+    "categoria": "atracao",
+    "nome": "Pesca esportiva de dourado, Rio Uruguai",
+    "descricao": {
+      "pt": "Trecho do Rio Uruguai abaixo da represa de Salto Grande (Bella Unión, Salto e Argentina) é referência mundial na pesca esportiva de dourado, surubim e boga, pesque e solte.",
+      "es": "El tramo del Río Uruguay debajo de la represa de Salto Grande (Bella Unión, Salto y Argentina) es referencia mundial en pesca deportiva de dorado, surubí y boga, captura y suelta.",
+      "en": "The Uruguay River below the Salto Grande dam (Bella Unión, Salto and Argentina) is a world reference for sport fishing of golden dorado, surubí and boga, catch and release."
+    },
+    "endereco": "Rio Uruguai, Bella Unión (UY) / Monte Caseros (AR)",
+    "lat": -30.2622,
+    "lng": -57.6228,
+    "tags": [
+      "pesca",
+      "dourado",
+      "argentina"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "caiacada-triplice-fronteira",
+    "categoria": "atracao",
+    "nome": "Caiacada da Tríplice Fronteira",
+    "descricao": {
+      "pt": "Travessia de caiaque na Tríplice Fronteira Brasil–Uruguai–Argentina: a partir de Quaraí/Barra do Quaraí, os caiaqueiros descem até o Marco Zero e a histórica Ponte de Ferro, no encontro dos rios Quaraí e Uruguai.",
+      "es": "Travesía de kayak en la Triple Frontera Brasil–Uruguay–Argentina: desde Quaraí/Barra do Quaraí, los kayakistas bajan hasta el Marco Cero y el histórico Puente de Hierro, en el encuentro de los ríos Cuareim y Uruguay.",
+      "en": "Kayak crossing at the Brazil–Uruguay–Argentina triple border: starting from Quaraí/Barra do Quaraí, paddlers descend to the Zero Mark and the historic Iron Bridge, where the Quaraí and Uruguay rivers meet."
+    },
+    "endereco": "Quaraí / Barra do Quaraí - RS (Tríplice Fronteira)",
+    "lat": -30.205,
+    "lng": -57.555,
+    "tags": [
+      "caiaque",
+      "fronteira",
+      "aventura"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "caiaqueiros-alegrete",
+    "categoria": "esporte",
+    "nome": "Caiaqueiros do Alegrete",
+    "descricao": {
+      "pt": "Grupo local de caiaque que percorre o Rio Ibirapuitã, reúne aventureiros e promove o turismo e a preservação das águas de Alegrete.",
+      "es": "Grupo local de kayak que recorre el Río Ibirapuitã, reúne aventureros y promueve el turismo y la preservación de las aguas de Alegrete.",
+      "en": "Local kayaking group that paddles the Ibirapuitã River, bringing together adventurers and promoting tourism and the preservation of Alegrete's waters."
+    },
+    "endereco": "Rio Ibirapuitã, Alegrete - RS",
+    "website": "https://www.facebook.com/CaiaqueirosDoAlegreteRs/",
+    "lat": -29.7805,
+    "lng": -55.779,
+    "tags": [
+      "caiaque",
+      "aventura",
+      "rio"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "tropeiros-de-capincho",
+    "categoria": "esporte",
+    "nome": "Tropeiros de Capincho",
+    "descricao": {
+      "pt": "Grupo de caiaqueiros que explora os rios e arroios da região, unindo aventura, natureza e camaradagem nas águas do Pampa.",
+      "es": "Grupo de kayakistas que explora los ríos y arroyos de la región, uniendo aventura, naturaleza y camaradería en las aguas del Pampa.",
+      "en": "Kayaking group exploring the region's rivers and streams, blending adventure, nature and camaraderie across the Pampa's waters."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@tropeirosdecapincho",
+    "lat": -29.781,
+    "lng": -55.7805,
+    "tags": [
+      "caiaque",
+      "aventura",
+      "rio"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "caiacada-ecologica-fronteira",
+    "categoria": "atracao",
+    "nome": "Caiacada Ecológica da Fronteira",
+    "descricao": {
+      "pt": "Caiacada ecológica no Rio Santa Maria, em Rosário do Sul, que reúne mais de 100 participantes do RS e do Uruguai. Cerca de 28 km de remada que valorizam os recursos hídricos, o turismo e a integração da fronteira.",
+      "es": "Kayakada ecológica en el Río Santa Maria, en Rosário do Sul, que reúne a más de 100 participantes de RS y Uruguay. Cerca de 28 km de remo que valorizan los recursos hídricos, el turismo y la integración fronteriza.",
+      "en": "Ecological kayak event on the Santa Maria River in Rosário do Sul, gathering over 100 paddlers from Rio Grande do Sul and Uruguay. Around 28 km of paddling celebrating water resources, tourism and cross-border integration."
+    },
+    "endereco": "Rio Santa Maria, Rosário do Sul - RS (Fronteira)",
+    "website": "https://www.rosariodosul.rs.gov.br/noticia/view/617/2-caiacada-ecologica-da-fronteira-reune-mais-de-100-participantes-em-rosario-do-sul",
+    "lat": -30.2549,
+    "lng": -54.9216,
+    "tags": [
+      "caiaque",
+      "fronteira",
+      "ecologia"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ponte-borges",
+    "categoria": "cultura",
+    "nome": "Ponte Borges de Medeiros",
+    "descricao": {
+      "pt": "Cartão-postal de Alegrete e palco da batalha de 1923, sobre o Ibirapuitã.",
+      "es": "Postal de Alegrete y escenario de la batalla de 1923, sobre el Ibirapuitã.",
+      "en": "Alegrete's postcard and scene of the 1923 battle, over the Ibirapuitã."
+    },
+    "endereco": "Rio Ibirapuitã, Bairro Ibirapuitã, Alegrete - RS",
+    "foto": "assets/img/ponte-ibirapuita.jpg",
+    "lat": -29.7850313,
+    "lng": -55.7745078,
+    "tags": [
+      "monumento",
+      "história"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "igreja-matriz",
+    "categoria": "cultura",
+    "nome": "Igreja Matriz Nossa Senhora da Conceição",
+    "descricao": {
+      "pt": "Templo em estilo gótico de 1919, marco arquitetônico do centro.",
+      "es": "Templo de estilo gótico de 1919, hito arquitectónico del centro.",
+      "en": "A 1919 Gothic-style church, an architectural landmark downtown."
+    },
+    "endereco": "Praça Getúlio Vargas - Centro",
+    "foto": "assets/img/igreja-matriz.jpg",
+    "lat": -29.78345,
+    "lng": -55.79035,
+    "tags": [
+      "igreja",
+      "arquitetura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "estacao-ferroviaria",
+    "categoria": "cultura",
+    "nome": "Estação Ferroviária",
+    "descricao": {
+      "pt": "Estação centenária que abriga a Maria Fumaça, memória dos trilhos do Pampa.",
+      "es": "Estación centenaria que alberga la locomotora a vapor, memoria de los rieles del Pampa.",
+      "en": "Century-old station home to the steam engine, a memory of the Pampa rails."
+    },
+    "endereco": "Largo João Modesto de Souza, Centro, Alegrete - RS",
+    "foto": "assets/img/estacao-ferroviaria.jpg",
+    "lat": -29.7782394,
+    "lng": -55.7886788,
+    "tags": [
+      "ferrovia",
+      "história"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "museu-oswaldo-aranha",
+    "categoria": "cultura",
+    "nome": "Museu Oswaldo Aranha",
+    "descricao": {
+      "pt": "Acervo do diplomata alegretense que presidiu a Assembleia Geral da ONU.",
+      "es": "Acervo del diplomático de Alegrete que presidió la Asamblea General de la ONU.",
+      "en": "Collection of the Alegrete-born diplomat who chaired the UN General Assembly."
+    },
+    "endereco": "Praça Getúlio Vargas, 585, Centro, Alegrete - RS",
+    "lat": -29.7829114,
+    "lng": -55.7908937,
+    "tags": [
+      "museu",
+      "história"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "santa-casa-alegrete",
+    "categoria": "hospital",
+    "nome": "Santa Casa de Caridade de Alegrete",
+    "descricao": {
+      "pt": "Hospital geral e referência em saúde para toda a região. Conta com UTI neonatal de excelência e ambulatório voltado a gestantes de alto risco, além de pronto-socorro e diversas especialidades.",
+      "es": "Hospital general y referencia en salud para toda la región. Cuenta con UTI neonatal de excelencia y ambulatorio para gestantes de alto riesgo, además de urgencias y diversas especialidades.",
+      "en": "General hospital and regional health reference. Features an excellent neonatal ICU and a high-risk pregnancy clinic, plus an emergency room and several specialties."
+    },
+    "endereco": "Rua General Sampaio, 88, Vila Nova, Alegrete - RS",
+    "lat": -29.7746964,
+    "lng": -55.7914178,
+    "tags": [
+      "hospital",
+      "emergência",
+      "referência",
+      "uti neonatal"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "pronto-atendimento-alegrete",
+    "categoria": "upa",
+    "nome": "Pronto Atendimento Municipal (PAM)",
+    "descricao": {
+      "pt": "Atendimento de urgência e emergência da rede pública municipal, porta de entrada para casos agudos que não exigem internação hospitalar.",
+      "es": "Atención de urgencia y emergencia de la red pública municipal, puerta de entrada para casos agudos que no requieren internación hospitalaria.",
+      "en": "Municipal urgent and emergency care, the entry point for acute cases that do not require hospital admission."
+    },
+    "endereco": "Rua Frederico Ortiz, 66, Bairro Lara, Alegrete - RS",
+    "lat": -29.8027701,
+    "lng": -55.8045159,
+    "tags": [
+      "urgência",
+      "emergência",
+      "24h"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ambulatorio-materno",
+    "categoria": "ambulatorio",
+    "nome": "Ambulatório de Gestação de Alto Risco",
+    "descricao": {
+      "pt": "Ambulatório voltado ao acompanhamento de gestantes de alto risco, reforçando a rede materno-infantil do município.",
+      "es": "Ambulatorio dedicado al seguimiento de gestantes de alto riesgo, reforzando la red materno-infantil del municipio.",
+      "en": "Clinic dedicated to monitoring high-risk pregnancies, strengthening the town's maternal and child health network."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "materno-infantil",
+      "gestantes"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "caps-alegrete",
+    "categoria": "ambulatorio",
+    "nome": "CAPS, Centro de Atenção Psicossocial",
+    "descricao": {
+      "pt": "Atenção em saúde mental pela rede pública, com acompanhamento multiprofissional e atividades terapêuticas.",
+      "es": "Atención en salud mental por la red pública, con seguimiento multiprofesional y actividades terapéuticas.",
+      "en": "Public mental health care, with multidisciplinary support and therapeutic activities."
+    },
+    "endereco": "Praça Dr. Alexandre Lisboa, Cidade Alta, Alegrete - RS",
+    "tags": [
+      "saúde mental"
+    ],
+    "confirmado": true,
+    "lat": -29.7892338,
+    "lng": -55.7952586
+  },
+  {
+    "id": "esf-promorar",
+    "categoria": "posto",
+    "nome": "ESF / UBS Promorar",
+    "descricao": {
+      "pt": "Unidade de Atenção Primária (Estratégia Saúde da Família) que atende o bairro e adjacências: consultas, vacinas e acompanhamento.",
+      "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) que atiende el barrio y alrededores: consultas, vacunas y seguimiento.",
+      "en": "Primary Care unit (Family Health Strategy) serving the neighborhood: appointments, vaccines and follow-up."
+    },
+    "endereco": "Bairro Promorar - Alegrete",
+    "tags": [
+      "atenção primária",
+      "esf"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "esf-vera-cruz",
+    "categoria": "posto",
+    "nome": "ESF / UBS Vera Cruz",
+    "descricao": {
+      "pt": "Unidade de Atenção Primária (Estratégia Saúde da Família) com consultas, vacinas e acompanhamento de saúde da família.",
+      "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) con consultas, vacunas y seguimiento de salud familiar.",
+      "en": "Primary Care unit (Family Health Strategy) offering appointments, vaccines and family health follow-up."
+    },
+    "endereco": "Bairro Vera Cruz - Alegrete",
+    "tags": [
+      "atenção primária",
+      "esf"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "esf-cidade-alta",
+    "categoria": "posto",
+    "nome": "ESF / UBS Cidade Alta",
+    "descricao": {
+      "pt": "Unidade de Atenção Primária (Estratégia Saúde da Família) de referência para os moradores da região.",
+      "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) de referencia para los vecinos de la región.",
+      "en": "Primary Care unit (Family Health Strategy) serving residents of the area."
+    },
+    "endereco": "Bairro Cidade Alta - Alegrete",
+    "tags": [
+      "atenção primária",
+      "esf"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "esf-honorio-lemes",
+    "categoria": "posto",
+    "nome": "ESF / UBS Honório Lemes",
+    "descricao": {
+      "pt": "Unidade de Atenção Primária (Estratégia Saúde da Família) com equipe de saúde da família e serviços básicos.",
+      "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) con equipo de salud familiar y servicios básicos.",
+      "en": "Primary Care unit (Family Health Strategy) with a family health team and basic services."
+    },
+    "endereco": "Bairro Honório Lemes - Alegrete",
+    "tags": [
+      "atenção primária",
+      "esf"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "unipampa-alegrete",
+    "categoria": "universidade",
+    "nome": "Unipampa, Campus Alegrete",
+    "descricao": {
+      "pt": "Campus da Universidade Federal do Pampa com cursos de Engenharia (Civil, Elétrica, Mecânica, de Software, de Telecomunicações e Agrícola) e Ciência da Computação, polo de ensino, pesquisa e extensão.",
+      "es": "Campus de la Universidad Federal del Pampa con carreras de Ingeniería (Civil, Eléctrica, Mecánica, de Software, de Telecomunicaciones y Agrícola) y Ciencia de la Computación, polo de enseñanza, investigación y extensión.",
+      "en": "Federal University of Pampa campus offering Engineering degrees (Civil, Electrical, Mechanical, Software, Telecommunications and Agricultural) and Computer Science, a hub of teaching, research and outreach."
+    },
+    "endereco": "Av. Tiarajú, 810, Bairro Ibirapuitã, Alegrete - RS",
+    "website": "https://unipampa.edu.br/alegrete/",
+    "lat": -29.795142,
+    "lng": -55.765155,
+    "tags": [
+      "federal",
+      "engenharias",
+      "computação"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "iffar-alegrete",
+    "categoria": "universidade",
+    "nome": "IFFar, Instituto Federal Farroupilha (Campus Alegrete)",
+    "descricao": {
+      "pt": "Campus do Instituto Federal Farroupilha com cursos técnicos, de graduação e pós, voltados às áreas agropecuária, ambiental e de informática.",
+      "es": "Campus del Instituto Federal Farroupilha con cursos técnicos, de grado y posgrado, en las áreas agropecuaria, ambiental e informática.",
+      "en": "Farroupilha Federal Institute campus offering technical, undergraduate and graduate courses in agriculture, environment and computing."
+    },
+    "endereco": "RS-377, Km 27, Passo Novo, Alegrete - RS",
+    "website": "https://www.iffarroupilha.edu.br/",
+    "tags": [
+      "federal",
+      "técnico",
+      "agropecuária"
+    ],
+    "confirmado": true,
+    "lat": -29.709563,
+    "lng": -55.5284969
+  },
+  {
+    "id": "urcamp-alegrete",
+    "categoria": "universidade",
+    "nome": "URCAMP, Universidade da Região da Campanha",
+    "descricao": {
+      "pt": "Instituição comunitária com graduações e pós-graduações, tradicional na formação de profissionais da Fronteira Oeste.",
+      "es": "Institución comunitaria con grados y posgrados, tradicional en la formación de profesionales de la Frontera Oeste.",
+      "en": "Community university with undergraduate and graduate programs, long established in training professionals of the Western Frontier."
+    },
+    "endereco": "Praça Getúlio Vargas, 47, Centro, Alegrete - RS",
+    "website": "https://urcamp.edu.br/",
+    "tags": [
+      "comunitária",
+      "graduação"
+    ],
+    "confirmado": true,
+    "lat": -29.7837654,
+    "lng": -55.7916665
+  },
+  {
+    "id": "pampatec",
+    "categoria": "pesquisa",
+    "nome": "Pampatec, Parque Científico e Tecnológico",
+    "descricao": {
+      "pt": "Ambiente de inovação que conecta universidade, empresas e poder público, apoiando startups e o desenvolvimento tecnológico da região.",
+      "es": "Entorno de innovación que conecta universidad, empresas y poder público, apoyando startups y el desarrollo tecnológico de la región.",
+      "en": "Innovation hub connecting university, companies and government, supporting startups and the region's technological development."
+    },
+    "endereco": "Av. Tiarajú, Bairro Ibirapuitã, Alegrete - RS",
+    "tags": [
+      "inovação",
+      "startups",
+      "tecnologia"
+    ],
+    "confirmado": true,
+    "lat": -29.7937506,
+    "lng": -55.7633815
+  },
+  {
+    "id": "casa-do-estudante-alegrete",
+    "categoria": "estudante",
+    "nome": "Casa do Estudante Universitário",
+    "descricao": {
+      "pt": "Moradia estudantil que apoia universitários de fora da cidade, fortalecendo a permanência e a vida acadêmica em Alegrete.",
+      "es": "Residencia estudantil que apoya a universitarios de fuera de la ciudad, fortaleciendo la permanencia y la vida académica en Alegrete.",
+      "en": "Student housing that supports out-of-town university students, strengthening retention and academic life in Alegrete."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "moradia",
+      "universitários"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "parque-lauro-dornelles",
+    "categoria": "evento_local",
+    "categorias": [
+      "natureza"
+    ],
+    "nome": "Parque Dr. Lauro Dornelles",
+    "descricao": {
+      "pt": "Principal parque urbano e palco dos grandes eventos da cidade (Festival da Linguiça, Exposição Agropecuária e feiras), reunindo natureza, lazer e cultura num só lugar.",
+      "es": "Principal parque urbano y escenario de los grandes eventos de la ciudad (Festival del Chorizo, Exposición Agropecuaria y ferias), reuniendo naturaleza, ocio y cultura en un solo lugar.",
+      "en": "The main urban park and stage for the city's biggest events (the Sausage Festival, the Agricultural Fair and expos), blending nature, leisure and culture in one place."
+    },
+    "endereco": "Av. Tiarajú, 1685, Bairro Centenário, Alegrete - RS",
+    "lat": -29.7910067,
+    "lng": -55.7623723,
+    "tags": [
+      "feiras",
+      "exposições",
+      "lazer",
+      "natureza"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "clube-caixeiral",
+    "categoria": "evento_local",
+    "nome": "Clube Caixeiral Alegretense",
+    "descricao": {
+      "pt": "Tradicional clube social da cidade, palco de bailes, formaturas, jantares e eventos culturais ao longo do ano.",
+      "es": "Tradicional club social de la ciudad, escenario de bailes, graduaciones, cenas y eventos culturales durante el año.",
+      "en": "A traditional social club, hosting balls, graduations, dinners and cultural events throughout the year."
+    },
+    "endereco": "Centro - Alegrete",
+    "tags": [
+      "clube",
+      "bailes",
+      "formaturas"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "sicredi-eventos",
+    "categoria": "evento_local",
+    "nome": "Espaço de Eventos Sicredi",
+    "descricao": {
+      "pt": "Espaço utilizado para feiras, encontros e eventos corporativos e comunitários na cidade.",
+      "es": "Espacio utilizado para ferias, encuentros y eventos corporativos y comunitarios en la ciudad.",
+      "en": "A venue used for fairs, gatherings and corporate or community events in town."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "corporativo",
+      "feiras",
+      "encontros"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "cabanas-camping-cia",
+    "categoria": "camping",
+    "nome": "Cabanas Pousada, Camping & Cia",
+    "descricao": {
+      "pt": "Cabanas para hospedagem e área de camping em meio à natureza, com quadra de vôlei, espaço para churrasco e chimarrão, recém-reformada e ideal para descansar e reunir a família e os amigos.",
+      "es": "Cabañas para hospedaje y área de camping en plena naturaleza, con cancha de vóley, espacio para asado y mate, recién reformada e ideal para descansar y reunir a la familia y amigos.",
+      "en": "Cabins and a camping area surrounded by nature, with a volleyball court, barbecue space and chimarrão, recently renovated and perfect for resting and gathering family and friends."
+    },
+    "endereco": "Alegrete - RS",
+    "telefone": "+55 55 99211-3302",
+    "instagram": "@cabanasalegrete",
+    "tags": [
+      "cabanas",
+      "camping",
+      "vôlei",
+      "churrasco"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "escola-equitacao-reencontro",
+    "categoria": "esporte",
+    "nome": "Escola de Equitação Reencontro",
+    "descricao": {
+      "pt": "Nova modalidade em Alegrete: escola de equitação com aulas, vivências guiadas a cavalo e conexão com a natureza do Pampa, experiências sob agendamento para todos os níveis.",
+      "es": "Nueva modalidad en Alegrete: escuela de equitación con clases, vivencias guiadas a caballo y conexión con la naturaleza del Pampa, experiencias con reserva para todos los niveles.",
+      "en": "A new activity in Alegrete: an equestrian school with lessons, guided horseback experiences and connection with the Pampa's nature, bookable experiences for all levels."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "hipismo",
+      "equitação",
+      "natureza",
+      "vivência"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-alegrete",
+    "categoria": "imobiliaria",
+    "nome": "Imobiliária Alegrete",
+    "descricao": {
+      "pt": "Tradicional imobiliária do centro, com carteira de imóveis para locação e venda, apartamentos, casas e salas comerciais em diversos bairros.",
+      "es": "Tradicional inmobiliaria del centro, con cartera de inmuebles para alquiler y venta, apartamentos, casas y locales comerciales en varios barrios.",
+      "en": "A long-established downtown agency with rentals and sales, apartments, houses and commercial spaces across several districts."
+    },
+    "endereco": "Av. Freitas Vale, 14 - Centro",
+    "website": "https://www.imobiliariaalegrete.com.br",
+    "lat": -29.7805,
+    "lng": -55.7907,
+    "tags": [
+      "aluguel",
+      "venda",
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "imob-schuck",
+    "categoria": "imobiliaria",
+    "nome": "Imobiliária Schuck",
+    "descricao": {
+      "pt": "Imobiliária no coração da cidade, na Praça Getúlio Vargas, especializada em corretagem de locação e venda de imóveis residenciais e comerciais.",
+      "es": "Inmobiliaria en el corazón de la ciudad, en la Praça Getúlio Vargas, especializada en alquiler y venta de inmuebles residenciales y comerciales.",
+      "en": "An agency right on the central Praça Getúlio Vargas, handling rentals and sales of homes and commercial properties."
+    },
+    "endereco": "Praça Getúlio Vargas, 497, Sala C - Centro",
+    "lat": -29.7844,
+    "lng": -55.7912,
+    "tags": [
+      "aluguel",
+      "venda",
+      "centro"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "imob-souza",
+    "categoria": "imobiliaria",
+    "nome": "Souza Imóveis",
+    "descricao": {
+      "pt": "Imobiliária com imóveis urbanos para locação e venda em Alegrete, atendendo casas, apartamentos e pontos comerciais.",
+      "es": "Inmobiliaria con inmuebles urbanos para alquiler y venta en Alegrete: casas, apartamentos y locales comerciales.",
+      "en": "Urban rentals and sales across Alegrete, houses, apartments and commercial units."
+    },
+    "endereco": "Rua General Sampaio, 1429 - Centro",
+    "website": "https://www.souzaimoveis.com",
+    "lat": -29.7732,
+    "lng": -55.7902,
+    "tags": [
+      "aluguel",
+      "venda"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "imob-minuano",
+    "categoria": "imobiliaria",
+    "nome": "Imobiliária Minuano",
+    "descricao": {
+      "pt": "Imobiliária com CRECI registrado, oferecendo locação e venda de imóveis residenciais e comerciais na cidade.",
+      "es": "Inmobiliaria con CRECI registrado, ofreciendo alquiler y venta de inmuebles residenciales y comerciales.",
+      "en": "A CRECI-registered agency offering rentals and sales of residential and commercial properties."
+    },
+    "endereco": "Rua David Canabarro, 186 - Centro",
+    "website": "https://imobiliariaminuano.com.br",
+    "lat": -29.7832,
+    "lng": -55.7822,
+    "tags": [
+      "aluguel",
+      "venda",
+      "creci"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "imob-rima",
+    "categoria": "imobiliaria",
+    "nome": "Imobiliária Rima",
+    "descricao": {
+      "pt": "Imobiliária com imóveis para venda e locação em Alegrete e região, com busca on-line por bairro e tipo de imóvel.",
+      "es": "Inmobiliaria con inmuebles para venta y alquiler en Alegrete y región, con búsqueda on-line por barrio y tipo.",
+      "en": "Sales and rentals in Alegrete and the region, with an online search by district and property type."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.imobiliariarima.com.br",
+    "tags": [
+      "aluguel",
+      "venda",
+      "online"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-icone",
+    "categoria": "imobiliaria",
+    "nome": "Ícone Assessoria Imobiliária",
+    "descricao": {
+      "pt": "Assessoria imobiliária em Alegrete com foco em locação, venda e administração de imóveis.",
+      "es": "Asesoría inmobiliaria en Alegrete con foco en alquiler, venta y administración de inmuebles.",
+      "en": "A real-estate advisory in Alegrete focused on rentals, sales and property management."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.iconealegrete.com.br",
+    "tags": [
+      "aluguel",
+      "venda",
+      "administração"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-evaristo",
+    "categoria": "imobiliaria",
+    "nome": "Evaristo Imóveis",
+    "descricao": {
+      "pt": "Imobiliária no centro de Alegrete, com imóveis residenciais e comerciais para locação e venda.",
+      "es": "Inmobiliaria en el centro de Alegrete, con inmuebles residenciales y comerciales para alquiler y venta.",
+      "en": "A downtown agency with residential and commercial properties to rent and buy."
+    },
+    "endereco": "Centro - Alegrete - RS",
+    "website": "https://www.evaristoimoveisrs.com.br",
+    "tags": [
+      "aluguel",
+      "venda",
+      "centro"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-contalii",
+    "categoria": "imobiliaria",
+    "nome": "Contalii Imóveis",
+    "descricao": {
+      "pt": "Imobiliária com CRECI, oferecendo imóveis em bairros como Centro e Cidade Alta, locação e venda.",
+      "es": "Inmobiliaria con CRECI, con inmuebles en barrios como Centro y Cidade Alta, alquiler y venta.",
+      "en": "A CRECI agency with listings in districts such as Centro and Cidade Alta, rentals and sales."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.contaliimoveis.com.br",
+    "tags": [
+      "aluguel",
+      "venda",
+      "creci"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-realiza",
+    "categoria": "imobiliaria",
+    "nome": "Imobiliária Realiza",
+    "descricao": {
+      "pt": "Imóveis urbanos e rurais para locação e venda em Alegrete e região.",
+      "es": "Inmuebles urbanos y rurales para alquiler y venta en Alegrete y región.",
+      "en": "Urban and rural properties for rent and sale in Alegrete and the region."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.imobiliariarealizaalegrete.com.br",
+    "tags": [
+      "aluguel",
+      "venda",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "imob-samsul",
+    "categoria": "imobiliaria",
+    "nome": "Samsul Imóveis",
+    "descricao": {
+      "pt": "Imobiliária pioneira no aluguel sem fiador em Alegrete, alternativa prática para quem chega à cidade sem garantidor local.",
+      "es": "Inmobiliaria pionera en el alquiler sin fiador en Alegrete, alternativa práctica para quien llega sin garante local.",
+      "en": "A pioneer of no-guarantor rentals in Alegrete, a practical option for newcomers without a local guarantor."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.urbano.samsulimoveis.com.br",
+    "tags": [
+      "aluguel",
+      "sem fiador"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "agencia-estacao-alegrete",
+    "categoria": "agencia",
+    "nome": "Estação Alegrete",
+    "descricao": {
+      "pt": "Agência de viagens e turismo no centro de Alegrete, com pacotes, passagens aéreas e roteiros sob medida.",
+      "es": "Agencia de viajes y turismo en el centro de Alegrete, con paquetes, pasajes aéreos e itinerarios a medida.",
+      "en": "Travel agency in downtown Alegrete offering tour packages, flights and tailor-made itineraries."
+    },
+    "endereco": "Rua Barão do Amazonas, 338",
+    "telefone": "+55 55 99919-7722",
+    "instagram": "@estacaoalegrete",
+    "tags": [
+      "turismo",
+      "viagens"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agencia-givitur",
+    "categoria": "agencia",
+    "nome": "GiviTur",
+    "descricao": {
+      "pt": "Agência de turismo alegretense para viagens nacionais e internacionais, pacotes e excursões.",
+      "es": "Agencia de turismo de Alegrete para viajes nacionales e internacionales, paquetes y excursiones.",
+      "en": "Alegrete travel agency for domestic and international trips, packages and excursions."
+    },
+    "endereco": "Rua Luís de Freitas, 32",
+    "telefone": "+55 55 99964-1007",
+    "instagram": "@givitur",
+    "tags": [
+      "turismo",
+      "viagens"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agencia-vip-turismo",
+    "categoria": "agencia",
+    "nome": "Vip Turismo",
+    "descricao": {
+      "pt": "Agência de viagens com passagens, pacotes de lazer e atendimento personalizado em Alegrete.",
+      "es": "Agencia de viajes con pasajes, paquetes de ocio y atención personalizada en Alegrete.",
+      "en": "Travel agency with tickets, leisure packages and personalized service in Alegrete."
+    },
+    "endereco": "Rua Gaspar Martins, 404",
+    "telefone": "+55 55 99963-3471",
+    "instagram": "@vipturismoalegrete",
+    "tags": [
+      "turismo",
+      "viagens"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agencia-binatur",
+    "categoria": "agencia",
+    "nome": "BinaTur",
+    "descricao": {
+      "pt": "Agência de turismo de Alegrete: roteiros, pacotes e organização de viagens em grupo.",
+      "es": "Agencia de turismo de Alegrete: itinerarios, paquetes y organización de viajes en grupo.",
+      "en": "Alegrete travel agency: itineraries, packages and group-trip planning."
+    },
+    "telefone": "+55 55 98163-2030",
+    "instagram": "@binatur.alegrete",
+    "tags": [
+      "turismo",
+      "viagens"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agencia-mercosul-viagens",
+    "categoria": "agencia",
+    "nome": "MercoSul Viagens",
+    "descricao": {
+      "pt": "Agência de viagens com pacotes pelo Mercosul, passagens e excursões a partir de Alegrete.",
+      "es": "Agencia de viajes con paquetes por el Mercosur, pasajes y excursiones desde Alegrete.",
+      "en": "Travel agency with Mercosur packages, tickets and excursions departing from Alegrete."
+    },
+    "endereco": "Rua General Sampaio, 152",
+    "telefone": "+55 55 3422-6015",
+    "instagram": "@mercosulviagens2021",
+    "tags": [
+      "turismo",
+      "viagens"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agencia-rafael-pedroso-excursoes",
+    "categoria": "agencia",
+    "nome": "Rafael Pedroso Excursões",
+    "descricao": {
+      "pt": "Agência de turismo com guia credenciado no Cadastur (nº 21.406009.49-3), especializada em excursões para shows, viagens turísticas e concursos públicos, com segurança, conforto e organização em cada roteiro.",
+      "es": "Agencia de turismo con guía acreditado en Cadastur (nº 21.406009.49-3), especializada en excursiones para conciertos, viajes turísticos y concursos públicos, con seguridad, comodidad y organización en cada itinerario.",
+      "en": "Travel agency with a Cadastur-accredited guide (no. 21.406009.49-3), specializing in excursions to concerts, sightseeing trips and public-exam travel, with safety, comfort and organization on every route."
+    },
+    "endereco": "Rua João Pedro Nunes da Silveira, 317",
+    "telefone": "+55 55 99649-6647",
+    "instagram": "@rafaelpedrosoexcursoes",
+    "tags": [
+      "turismo",
+      "viagens",
+      "excursoes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-boi-bom",
+    "categoria": "agroindustria",
+    "nome": "Boi Bom",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Rua Francisco Pesce Padula, 407",
+    "telefone": "+55 55 3421-3461",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-campeira-alegretense",
+    "categoria": "agroindustria",
+    "nome": "Campeira Alegretense",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Rua Coronel Antônio de Freitas Vale, 392",
+    "telefone": "+55 55 99626-1903",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-madalozzo",
+    "categoria": "agroindustria",
+    "nome": "Casa de Carne Madalozzo",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Rua Simplício Jaques, 816",
+    "telefone": "+55 55 3422-6058",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-santo-antonio",
+    "categoria": "agroindustria",
+    "nome": "Casa de Carne Santo Antônio",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Ibicuí, 178 · e Av. Assis Brasil, 869",
+    "telefone": "+55 55 99621-4904",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-casa-do-frango",
+    "categoria": "agroindustria",
+    "nome": "Casa do Frango",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Rua Bento Manoel, 189",
+    "telefone": "+55 55 3422-2929",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-emporio-dutra",
+    "categoria": "agroindustria",
+    "nome": "Empório Dutra e Dutra",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 3393",
+    "telefone": "+55 55 3422-4629",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-fazenda-casa-carnes",
+    "categoria": "agroindustria",
+    "nome": "Fazenda Casa de Carnes",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Assis Brasil, 469",
+    "telefone": "+55 55 99948-2434",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-carnes-do-vale",
+    "categoria": "agroindustria",
+    "nome": "Mercado de Carnes do Vale",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Tiaraju, 2310",
+    "telefone": "+55 55 3426-3084",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-mercado-dutra",
+    "categoria": "agroindustria",
+    "nome": "Mercado Dutra",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 3393",
+    "telefone": "+55 55 3422-4629",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-qualidade-gaucha",
+    "categoria": "agroindustria",
+    "nome": "Qualidade Gaúcha",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Joaquim Pahim, 3465",
+    "telefone": "+55 55 99920-3765",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-tambara",
+    "categoria": "agroindustria",
+    "nome": "Tambara",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Avenida Ibicuí, 331 · e R. Álvaro Ignácio de Medeiros, 483",
+    "telefone": "+55 55 3422-8767",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "agro-uniao",
+    "categoria": "agroindustria",
+    "nome": "União",
+    "descricao": {
+      "pt": "Agroindústria e casa de carnes de Alegrete, produtora da tradicional linguiça campeira, patrimônio do sabor gaúcho.",
+      "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
+      "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
+    },
+    "endereco": "Rua Coronel Antônio de Freitas Valle, 392",
+    "telefone": "+55 55 99626-1903",
+    "tags": [
+      "linguica",
+      "carnes"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-aconchego-dos-caranchos",
+    "categoria": "ctg",
+    "nome": "CTG Aconchego dos Caranchos",
+    "descricao": {
+      "pt": "CTG Aconchego dos Caranchos mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Aconchego dos Caranchos mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Aconchego dos Caranchos keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Avenida Major João Cezimbra Jaques, 371",
+    "telefone": "+55 55 3422-5533",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-capela-queimada",
+    "categoria": "ctg",
+    "nome": "CTG Capela Queimada",
+    "descricao": {
+      "pt": "CTG Capela Queimada mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Capela Queimada mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Capela Queimada keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Irmãos Timbaúva, s/n",
+    "telefone": "+55 55 3422-5533",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-farroupilha",
+    "categoria": "ctg",
+    "nome": "CTG Farroupilha",
+    "descricao": {
+      "pt": "CTG Farroupilha mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Farroupilha mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Farroupilha keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Avenida Eurípedes Brasil Milano, 509",
+    "telefone": "+55 55 3422-3388",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-honorio-lemes",
+    "categoria": "ctg",
+    "nome": "CTG Honório Lemes",
+    "descricao": {
+      "pt": "CTG Honório Lemes mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Honório Lemes mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Honório Lemes keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Avenida Caverá, 136",
+    "telefone": "+55 55 99932-9192",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-oswaldo-aranha",
+    "categoria": "ctg",
+    "nome": "CTG Oswaldo Aranha",
+    "descricao": {
+      "pt": "CTG Oswaldo Aranha mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Oswaldo Aranha mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Oswaldo Aranha keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rodovia Osvaldo Aranha",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-vaqueanos-da-fronteira",
+    "categoria": "ctg",
+    "nome": "CTG Vaqueanos da Fronteira",
+    "descricao": {
+      "pt": "CTG Vaqueanos da Fronteira mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "CTG Vaqueanos da Fronteira mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "CTG Vaqueanos da Fronteira keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Bento Manoel, 1405",
+    "telefone": "+55 55 99908-1909",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "dtg-juventude",
+    "categoria": "ctg",
+    "nome": "DTG Juventude",
+    "descricao": {
+      "pt": "DTG Juventude mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "DTG Juventude mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "DTG Juventude keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Irmãos Timbaúva, s/n",
+    "telefone": "+55 55 3422-5533",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "gn-ibirapuita",
+    "categoria": "ctg",
+    "nome": "GN Ibirapuitã",
+    "descricao": {
+      "pt": "GN Ibirapuitã mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "GN Ibirapuitã mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "GN Ibirapuitã keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Armando Grillo, 88",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "gt-os-tauras",
+    "categoria": "ctg",
+    "nome": "GT Os Tauras",
+    "descricao": {
+      "pt": "GT Os Tauras mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "GT Os Tauras mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "GT Os Tauras keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Constantino da Costa Leite, 210",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "gt-reponte-de-lacadores",
+    "categoria": "ctg",
+    "nome": "GT Reponte de Laçadores",
+    "descricao": {
+      "pt": "GT Reponte de Laçadores mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
+      "es": "GT Reponte de Laçadores mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "GT Reponte de Laçadores keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Coronel Antonio Freitas Valle, 877",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "cultura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "loja-tradicao-do-gaucho",
+    "categoria": "lojagaucha",
+    "nome": "Loja Tradição do Gaúcho",
+    "descricao": {
+      "pt": "Loja tradicional de artigos gaúchos no centro de Alegrete: pilchas, bombachas, chapéus, botas, bombas, cuias e indumentária campeira.",
+      "es": "Tienda tradicional de artículos gauchos en el centro de Alegrete: pilchas, bombachas, sombreros, botas, bombillas, mates e indumentaria campera.",
+      "en": "Traditional gaúcho outfitter in downtown Alegrete: pilchas, bombachas, hats, boots, bombillas, mate gourds and country wear."
+    },
+    "endereco": "Avenida Assis Brasil, 180 - Centro",
+    "telefone": "+55 55 3422-1757",
+    "tags": [
+      "pilchas",
+      "artigos gauchos",
+      "tradicao"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "bolichao-do-gaucho",
+    "categoria": "lojagaucha",
+    "nome": "Bolichão do Gaúcho",
+    "descricao": {
+      "pt": "Casa de artigos campeiros com botas, bombachas, guaiacas, chapéus, laços, esporas, freios, cilhas, baixeiros e arreios completos.",
+      "es": "Casa de artículos camperos con botas, bombachas, guayacas, sombreros, lazos, espuelas, frenos, cinchas, bajeras y aperos completos.",
+      "en": "Country-gear shop with boots, bombachas, guaiacas, hats, lassos, spurs, bits, cinches, saddle pads and full horse tack."
+    },
+    "endereco": "Rua Venâncio Aires, 440",
+    "telefone": "+55 55 3422-1046",
+    "website": "https://bolichaodogaucho.blogspot.com/",
+    "tags": [
+      "artigos campeiros",
+      "arreios",
+      "pilchas"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "loja-baita-chao",
+    "categoria": "lojagaucha",
+    "nome": "Loja Baita Chão | Moda Gaúcha",
+    "descricao": {
+      "pt": "Moda gaúcha contemporânea: pilchas, bombachas, camisas, vestidos de prenda e acessórios para quem vive a tradição com estilo.",
+      "es": "Moda gaucha contemporánea: pilchas, bombachas, camisas, vestidos de prenda y accesorios para quien vive la tradición con estilo.",
+      "en": "Contemporary gaúcho fashion: pilchas, bombachas, shirts, prenda dresses and accessories for living the tradition in style."
+    },
+    "endereco": "Rua dos Andradas, 28 - Centro",
+    "telefone": "+55 55 99610-9912",
+    "instagram": "@lojabaitachao",
+    "tags": [
+      "moda gaucha",
+      "pilchas",
+      "prenda"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "correaria-bairros",
+    "categoria": "lojagaucha",
+    "nome": "Correaria Bairros",
+    "descricao": {
+      "pt": "Correaria tradicional de Alegrete: fabricação de botas, bastos, caronas, tiradores e arreios em couro, além de conserto de artigos campeiros.",
+      "es": "Correaría tradicional de Alegrete: fabricación de botas, bastos, caronas, tiradores y aperos en cuero, además de arreglo de artículos camperos.",
+      "en": "Traditional leather workshop in Alegrete: handmade boots, saddle trees, saddle pads, tiradores and leather tack, plus repairs of country gear."
+    },
+    "endereco": "Rua Professor Eduardo Faraco, 392 - Cidade Alta",
+    "telefone": "+55 55 99987-9369",
+    "tags": [
+      "correaria",
+      "couro",
+      "arreios"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "casa-do-gaucho-alegrete",
+    "categoria": "lojagaucha",
+    "nome": "Casa do Gaúcho",
+    "descricao": {
+      "pt": "Loja de artigos gaúchos e artesanato com pilchas, bombachas, chapéus, mates e presentes regionais; com filial na Rua dos Andradas.",
+      "es": "Tienda de artículos gauchos y artesanía con pilchas, bombachas, sombreros, mates y regalos regionales; con sucursal en la Rua dos Andradas.",
+      "en": "Gaúcho goods and handicraft store with pilchas, bombachas, hats, mate sets and regional gifts; branch on Rua dos Andradas."
+    },
+    "endereco": "Rua Duque de Caxias, 1895 - Centro",
+    "telefone": "+55 55 3412-5130",
+    "tags": [
+      "artigos gauchos",
+      "artesanato",
+      "pilchas"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "the-house-of-the-gaucho",
+    "categoria": "lojagaucha",
+    "nome": "The House of the Gaucho",
+    "descricao": {
+      "pt": "Loja de vestuário e artigos gaúchos em Alegrete, com pilchas e indumentária campeira para tradicionalistas e visitantes.",
+      "es": "Tienda de ropa y artículos gauchos en Alegrete, con pilchas e indumentaria campera para tradicionalistas y visitantes.",
+      "en": "Clothing and gaúcho-goods store in Alegrete, offering pilchas and country wear for traditionalists and visitors."
+    },
+    "endereco": "Alegrete - RS",
+    "tags": [
+      "artigos gauchos",
+      "vestuario",
+      "pilchas"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "padaria-do-nero",
+    "categoria": "padaria",
+    "nome": "Padaria do Nero",
+    "descricao": {
+      "pt": "Casa da lendária bolacha do Nero, a bolacha torrada que virou símbolo de Alegrete desde 1972. Tradição mantida por antigos padeiros, com pães, cucas e a receita campeira que conquistou a região.",
+      "es": "Hogar de la legendaria bolacha do Nero, la galleta tostada que es símbolo de Alegrete desde 1972. Tradición mantenida por antiguos panaderos, con panes, cucas y la receta campera que conquistó la región.",
+      "en": "Home of the legendary bolacha do Nero, the toasted biscuit that has been an Alegrete icon since 1972. The tradition is kept alive by former bakers, with breads, cucas and the country recipe that won over the region."
+    },
+    "endereco": "Rua dos Andradas, 217 - Centro",
+    "tags": [
+      "padaria",
+      "bolacha do nero",
+      "tradicao"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "padaria-rosariense",
+    "categoria": "padaria",
+    "nome": "Padaria Rosariense",
+    "descricao": {
+      "pt": "Uma das padarias mais queridas de Alegrete: pães fresquinhos, cucas, confeitaria, salgados e cafezinho, com unidades no Centro e na Cidade Alta.",
+      "es": "Una de las panaderías más queridas de Alegrete: panes fresquitos, cucas, repostería, salados y cafecito, con sucursales en el Centro y en la Cidade Alta.",
+      "en": "One of Alegrete's best-loved bakeries: fresh bread, cucas, pastries, savory snacks and coffee, with branches downtown and in Cidade Alta."
+    },
+    "endereco": "Avenida Assis Brasil, 810 - Centro",
+    "telefone": "+55 55 3422-3856",
+    "tags": [
+      "padaria",
+      "confeitaria",
+      "pao"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "padaria-alegretense",
+    "categoria": "padaria",
+    "nome": "Padaria Alegretense",
+    "descricao": {
+      "pt": "Padaria de bairro com pão quente todos os dias, cucas, doces e salgados para o café da manhã e da tarde do alegretense.",
+      "es": "Panadería de barrio con pan caliente todos los días, cucas, dulces y salados para el desayuno y la merienda del alegretense.",
+      "en": "Neighborhood bakery with fresh bread daily, cucas, sweets and savory snacks for breakfast and afternoon coffee in Alegrete."
+    },
+    "endereco": "Rua Ícaro Ferreira Costa, 296",
+    "telefone": "+55 55 3422-3895",
+    "tags": [
+      "padaria",
+      "pao",
+      "doces"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "padaria-canto-doce",
+    "categoria": "padaria",
+    "nome": "Padaria e Confeitaria Canto Doce",
+    "descricao": {
+      "pt": "Padaria e confeitaria no Centro com pães, bolos, tortas, doces finos e salgados feitos na hora para qualquer ocasião.",
+      "es": "Panadería y confitería en el Centro con panes, tortas, pasteles, dulces finos y salados hechos al momento para cualquier ocasión.",
+      "en": "Downtown bakery and confectionery with breads, cakes, pies, fine sweets and freshly made savory snacks for any occasion."
+    },
+    "endereco": "Rua General Sampaio, 131 - Centro",
+    "instagram": "@padariacantodoce",
+    "tags": [
+      "padaria",
+      "confeitaria",
+      "bolos"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "padaria-delicia-do-pao",
+    "categoria": "padaria",
+    "nome": "Padaria Delícia do Pão",
+    "descricao": {
+      "pt": "Padaria da Vila Nova com pão fresco, cucas, lanches e doces caseiros, atendendo a vizinhança com sabor de casa.",
+      "es": "Panadería de la Vila Nova con pan fresco, cucas, snacks y dulces caseros, atendiendo al barrio con sabor de casa.",
+      "en": "Vila Nova bakery with fresh bread, cucas, snacks and homemade sweets, serving the neighborhood with a homemade taste."
+    },
+    "endereco": "Rua Simplício Jaques, 690 - Vila Nova",
+    "tags": [
+      "padaria",
+      "pao",
+      "lanches"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "quinta-aurora",
+    "categoria": "cafe",
+    "nome": "Quinta da Aurora",
+    "descricao": {
+      "pt": "Cafeteria charmosa para um café especial, brunch e confeitaria artesanal.",
+      "es": "Cafetería con encanto para un café especial, brunch y repostería artesanal.",
+      "en": "Charming café for specialty coffee, brunch and artisan pastries."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@quintadeaurora",
+    "lat": -29.7829,
+    "lng": -55.7915,
+    "tags": [
+      "café",
+      "brunch"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "quiero-cafe",
+    "categoria": "cafe",
+    "nome": "Quiero Café",
+    "descricao": {
+      "pt": "Cafeteria para um espresso, lanches e doces no dia a dia.",
+      "es": "Cafetería para un espresso, snacks y dulces en el día a día.",
+      "en": "Café for espresso, snacks and sweets any day of the week."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@quierocafealegretejp",
+    "lat": -29.7842,
+    "lng": -55.7918,
+    "tags": [
+      "café"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "padaria-rosariense",
+    "categoria": "cafe",
+    "nome": "Padaria Rosariense",
+    "descricao": {
+      "pt": "Padaria e confeitaria com pães, salgados, doces e café fresquinho.",
+      "es": "Panadería y confitería con panes, salados, dulces y café fresco.",
+      "en": "Bakery and patisserie with breads, savory snacks, sweets and fresh coffee."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@padariarosariense",
+    "lat": -29.7848,
+    "lng": -55.7896,
+    "tags": [
+      "padaria",
+      "doces"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "braseiro-parrilla",
+    "categoria": "restaurante",
+    "nome": "Braseiro Parrilla",
+    "descricao": {
+      "pt": "Parrilla com cortes na brasa e o melhor do churrasco de fronteira.",
+      "es": "Parrilla con cortes a la brasa y lo mejor del asado de frontera.",
+      "en": "Parrilla grill with flame-cooked cuts and the best of border barbecue."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@braseiroparrillaoficial",
+    "lat": -29.7822,
+    "lng": -55.7889,
+    "tags": [
+      "parrilla",
+      "churrasco"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "villa-gastronomia",
+    "categoria": "restaurante",
+    "nome": "Villa Gastronomia",
+    "descricao": {
+      "pt": "Restaurante e gastrobar com cardápio variado e ambiente para reunir os amigos.",
+      "es": "Restaurante y gastrobar con menú variado y ambiente para reunir amigos.",
+      "en": "Restaurant and gastrobar with a varied menu and a great spot to gather friends."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@villagastronomia_alegrete",
+    "lat": -29.7835,
+    "lng": -55.7888,
+    "tags": [
+      "gastrobar"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "midas88",
+    "categoria": "restaurante",
+    "nome": "Midas88 Gastrobar",
+    "descricao": {
+      "pt": "Gastrobar com pratos variados, drinks e música ao vivo.",
+      "es": "Gastrobar con platos variados, tragos y música en vivo.",
+      "en": "Gastrobar with varied dishes, drinks and live music."
+    },
+    "endereco": "Alegrete - RS",
+    "lat": -29.7826,
+    "lng": -55.7902,
+    "tags": [
+      "gastrobar",
+      "drinks"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "uk-pizza-burger",
+    "categoria": "restaurante",
+    "nome": "UK Pizza Burguer",
+    "descricao": {
+      "pt": "Pizzas e hambúrgueres artesanais para comer no local ou levar.",
+      "es": "Pizzas y hamburguesas artesanales para comer en el lugar o llevar.",
+      "en": "Artisan pizzas and burgers to eat in or take away."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@uk_pizza_burger",
+    "lat": -29.784,
+    "lng": -55.7912,
+    "tags": [
+      "pizza",
+      "hambúrguer"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "sushi-house",
+    "categoria": "restaurante",
+    "nome": "Sushi House",
+    "descricao": {
+      "pt": "Culinária japonesa com sushi, sashimi e combinados.",
+      "es": "Cocina japonesa con sushi, sashimi y combinados.",
+      "en": "Japanese cuisine with sushi, sashimi and combos."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@sushihousealegrete",
+    "lat": -29.7819,
+    "lng": -55.7908,
+    "tags": [
+      "japonesa",
+      "sushi"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "haru-sushi",
+    "categoria": "restaurante",
+    "nome": "Haru Sushi",
+    "descricao": {
+      "pt": "Sushi bar japonês com pratos quentes, temakis e combinados.",
+      "es": "Sushi bar japonés con platos calientes, temakis y combinados.",
+      "en": "Japanese sushi bar with hot dishes, temaki and combos."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@harusushibar_alegrete",
+    "lat": -29.7845,
+    "lng": -55.7889,
+    "tags": [
+      "japonesa",
+      "sushi"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "yamato-sushi",
+    "categoria": "restaurante",
+    "nome": "Yamato Sushi",
+    "descricao": {
+      "pt": "Restaurante japonês com sushi, sashimi e rodízio.",
+      "es": "Restaurante japonés con sushi, sashimi y tenedor libre.",
+      "en": "Japanese restaurant with sushi, sashimi and all-you-can-eat."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@yamatosushialegrete",
+    "lat": -29.7813,
+    "lng": -55.7899,
+    "tags": [
+      "japonesa",
+      "sushi"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "tio-bola",
+    "categoria": "bar",
+    "nome": "Tio Bola Cervejas Especiais",
+    "descricao": {
+      "pt": "Cervejaria com rótulos especiais e ambiente para apreciar boas cervejas.",
+      "es": "Cervecería con etiquetas especiales y ambiente para disfrutar buenas cervezas.",
+      "en": "Craft beer house with special labels and a great spot to enjoy good beer."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@tiobolacervejasespeciais",
+    "lat": -29.7827,
+    "lng": -55.7896,
+    "tags": [
+      "cervejaria",
+      "cerveja artesanal"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "cabanas-alegrete",
+    "categoria": "camping",
+    "nome": "Cabanas Alegrete",
+    "descricao": {
+      "pt": "Cabanas para temporada e finais de semana; reservas e contato pelo Instagram.",
+      "es": "Cabañas para temporada y fines de semana; reservas y contacto por Instagram.",
+      "en": "Cabins for seasons and weekends; booking and contact via Instagram."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@cabanasalegrete",
+    "tags": [
+      "cabanas"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "portal-das-aguas",
+    "categoria": "camping",
+    "nome": "Portal das Águas",
+    "descricao": {
+      "pt": "Espaço de lazer e hospedagem junto à água, ideal para descanso em família.",
+      "es": "Espacio de ocio y hospedaje junto al agua, ideal para descanso en familia.",
+      "en": "Leisure and lodging spot by the water, ideal for a family getaway."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@portal.das.aguas",
+    "tags": [
+      "natureza",
+      "lazer"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "circuito-mw",
+    "categoria": "esporte",
+    "nome": "Circuito de Corridas MW Performance",
+    "descricao": {
+      "pt": "Circuito de corridas de rua que reúne atletas da região em diversas etapas.",
+      "es": "Circuito de carreras de calle que reúne atletas de la región en varias etapas.",
+      "en": "Road-running circuit gathering regional athletes across several stages."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@circuitomwperformance",
+    "website": "https://www.circuitomw.com.br",
+    "tags": [
+      "corrida",
+      "evento"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "torneio-padel",
+    "categoria": "esporte",
+    "nome": "Torneio Internacional de Padel",
+    "descricao": {
+      "pt": "Torneio internacional de padel organizado pelo Match Point, reunindo duplas da fronteira.",
+      "es": "Torneo internacional de pádel organizado por Match Point, reuniendo parejas de la frontera.",
+      "en": "International padel tournament organized by Match Point, gathering pairs from the border."
+    },
+    "endereco": "Alegrete - RS",
+    "instagram": "@padelmatchpoint",
+    "tags": [
+      "padel",
+      "torneio"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "gruta-fatima-nova-esperanca",
+    "categoria": "atracao",
+    "nome": "Gruta Nossa Senhora de Fátima (Nova Esperança do Sul)",
+    "descricao": {
+      "pt": "Gruta e santuário de devoção a Nossa Senhora de Fátima em Nova Esperança do Sul, ponto de fé e turismo religioso na região.",
+      "es": "Gruta y santuario de devoción a Nuestra Señora de Fátima en Nova Esperança do Sul, punto de fe y turismo religioso en la región.",
+      "en": "Grotto and shrine devoted to Our Lady of Fátima in Nova Esperança do Sul, a place of faith and religious tourism in the region."
+    },
+    "endereco": "Nova Esperança do Sul - RS",
+    "lat": -29.3927409,
+    "lng": -54.7647802,
+    "tags": [
+      "gruta",
+      "fé"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "praia-areias-brancas",
+    "categoria": "atracao",
+    "nome": "Praia de Areias Brancas (Rosário do Sul)",
+    "descricao": {
+      "pt": "Praia de água doce às margens do rio Santa Maria, em Rosário do Sul, com areias claras e lazer no verão.",
+      "es": "Playa de agua dulce a orillas del río Santa Maria, en Rosário do Sul, con arenas claras y ocio en verano.",
+      "en": "Freshwater beach on the Santa Maria river in Rosário do Sul, with pale sands and summer leisure."
+    },
+    "endereco": "Rosário do Sul - RS",
+    "lat": -30.2470085,
+    "lng": -54.9154943,
+    "tags": [
+      "praia",
+      "rio"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "praia-jacaqua",
+    "categoria": "atracao",
+    "nome": "Praia do Jacaquá (São Francisco de Assis)",
+    "descricao": {
+      "pt": "Balneário de água doce em São Francisco de Assis, point de verão para banho, sol e camping às margens do rio.",
+      "es": "Balneario de agua dulce en São Francisco de Assis, punto de verano para baño, sol y camping a orillas del río.",
+      "en": "Freshwater bathing spot in São Francisco de Assis, a summer destination for swimming, sun and riverside camping."
+    },
+    "endereco": "São Francisco de Assis - RS",
+    "lat": -29.6834145,
+    "lng": -55.191725,
+    "tags": [
+      "praia",
+      "rio"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "praia-rainha-do-sol",
+    "categoria": "atracao",
+    "nome": "Praia e Camping Rainha do Sol (Manoel Viana)",
+    "descricao": {
+      "pt": "Praia e camping às margens do rio Ibicuí, em Manoel Viana, com área para barracas, banho e lazer no verão.",
+      "es": "Playa y camping a orillas del río Ibicuí, en Manoel Viana, con área para carpas, baño y ocio en verano.",
+      "en": "Beach and campground on the Ibicuí river in Manoel Viana, with tent areas, swimming and summer leisure."
+    },
+    "endereco": "Manoel Viana - RS",
+    "lat": -29.595828,
+    "lng": -55.4779199,
+    "tags": [
+      "praia",
+      "camping",
+      "rio"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "clube-tiro-parceria",
+    "categoria": "esporte",
+    "nome": "Clube de Tiro Parceria",
+    "descricao": {
+      "pt": "Clube de tiro esportivo com estande, treinamentos e provas para praticantes da modalidade.",
+      "es": "Club de tiro deportivo con polígono, entrenamientos y competencias para practicantes.",
+      "en": "Sport-shooting club with a range, training and competitions for enthusiasts."
+    },
+    "endereco": "Alegrete - RS",
+    "website": "https://www.clubedetiroparceria.com.br",
+    "tags": [
+      "tiro esportivo",
+      "clube"
+    ],
+    "confirmado": false
+  }
+]
