@@ -763,5 +763,11 @@
   "az_map_h": "Olivais no mapa da fronteira",
   "az_map_note": "Localizações aproximadas por município e localidade, para dar uma ideia de onde estão os olivais. Confirme endereços e a venda diretamente com cada produtor.",
   "az_chip_home": "Alegrete",
-  "az_read": "Ler matéria"
+  "az_read": "Ler matéria",
+  "nav_g_discover": "Conhecer",
+  "nav_g_plan": "Planejar",
+  "nav_g_live": "Viver",
+  "nav_gastronomia": "Gastronomia",
+  "nav_agenda": "Agenda de eventos",
+  "nav_ecossistema": "Ecossistema"
 }

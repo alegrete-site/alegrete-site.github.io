@@ -763,5 +763,11 @@
   "az_map_h": "Olive groves on the frontier map",
   "az_map_note": "Approximate locations by municipality and locality, to give a sense of where the groves are. Confirm addresses and sales directly with each producer.",
   "az_chip_home": "Alegrete",
-  "az_read": "Read article"
+  "az_read": "Read article",
+  "nav_g_discover": "Discover",
+  "nav_g_plan": "Plan",
+  "nav_g_live": "Live here",
+  "nav_gastronomia": "Food",
+  "nav_agenda": "Event calendar",
+  "nav_ecossistema": "Ecosystem"
 }

@@ -763,5 +763,11 @@
   "az_map_h": "Olivares en el mapa de la frontera",
   "az_map_note": "Ubicaciones aproximadas por municipio y localidad, para dar una idea de dónde están los olivares. Confirma direcciones y la venta directamente con cada productor.",
   "az_chip_home": "Alegrete",
-  "az_read": "Leer nota"
+  "az_read": "Leer nota",
+  "nav_g_discover": "Conocer",
+  "nav_g_plan": "Planificar",
+  "nav_g_live": "Vivir",
+  "nav_gastronomia": "Gastronomía",
+  "nav_agenda": "Agenda de eventos",
+  "nav_ecossistema": "Ecosistema"
 }
