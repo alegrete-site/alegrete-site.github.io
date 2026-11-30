@@ -1477,14 +1477,17 @@
       "es": "Inmobiliaria con inmuebles para venta y alquiler en Alegrete y región, con búsqueda on-line por barrio y tipo.",
       "en": "Sales and rentals in Alegrete and the region, with an online search by district and property type."
     },
-    "endereco": "Alegrete - RS",
-    "website": "https://www.imobiliariarima.com.br",
+    "endereco": "Rua Gaspar Martins, 55 - Centro",
+    "telefone": "+55 55 3422-4700",
+    "website": "https://imobiliariarima.com.br",
+    "lat": -29.783,
+    "lng": -55.794,
     "tags": [
       "aluguel",
       "venda",
       "online"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "imob-icone",
@@ -1495,14 +1498,17 @@
       "es": "Asesoría inmobiliaria en Alegrete con foco en alquiler, venta y administración de inmuebles.",
       "en": "A real-estate advisory in Alegrete focused on rentals, sales and property management."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Luiz de Freitas, 219 - Centro",
+    "telefone": "+55 55 3422-0236",
     "website": "https://www.iconealegrete.com.br",
+    "lat": -29.7806,
+    "lng": -55.7895,
     "tags": [
       "aluguel",
       "venda",
       "administração"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "imob-evaristo",
@@ -1513,14 +1519,17 @@
       "es": "Inmobiliaria en el centro de Alegrete, con inmuebles residenciales y comerciales para alquiler y venta.",
       "en": "A downtown agency with residential and commercial properties to rent and buy."
     },
-    "endereco": "Centro - Alegrete - RS",
+    "endereco": "Av. Dr. Lauro Dornelles, 31 - Centro",
+    "telefone": "+55 55 3422-6882",
     "website": "https://www.evaristoimoveisrs.com.br",
+    "lat": -29.7799,
+    "lng": -55.7954,
     "tags": [
       "aluguel",
       "venda",
       "centro"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "imob-contalii",
@@ -1531,14 +1540,17 @@
       "es": "Inmobiliaria con CRECI, con inmuebles en barrios como Centro y Cidade Alta, alquiler y venta.",
       "en": "A CRECI agency with listings in districts such as Centro and Cidade Alta, rentals and sales."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Barão do Cerro Largo, 1161, sala 13 - Centro",
+    "telefone": "+55 55 99955-3553",
     "website": "https://www.contaliimoveis.com.br",
+    "lat": -29.785,
+    "lng": -55.7963,
     "tags": [
       "aluguel",
       "venda",
       "creci"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "imob-realiza",
@@ -1549,14 +1561,17 @@
       "es": "Inmuebles urbanos y rurales para alquiler y venta en Alegrete y región.",
       "en": "Urban and rural properties for rent and sale in Alegrete and the region."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Liberato José de Mello, 54 - Jardim Planalto",
+    "telefone": "+55 55 2026-0860",
     "website": "https://www.imobiliariarealizaalegrete.com.br",
+    "lat": -29.8062,
+    "lng": -55.8113,
     "tags": [
       "aluguel",
       "venda",
       "rural"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "imob-samsul",
@@ -1567,13 +1582,16 @@
       "es": "Inmobiliaria pionera en el alquiler sin fiador en Alegrete, alternativa práctica para quien llega sin garante local.",
       "en": "A pioneer of no-guarantor rentals in Alegrete, a practical option for newcomers without a local guarantor."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Tiradentes, 94 - Centro",
+    "telefone": "+55 55 3422-2524",
     "website": "https://www.urbano.samsulimoveis.com.br",
+    "lat": -29.7869,
+    "lng": -55.7866,
     "tags": [
       "aluguel",
       "sem fiador"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "agencia-estacao-alegrete",
