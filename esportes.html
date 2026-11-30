@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Esportes & Lazer · Alegrete | Um baita destino</title>
+  <title>Esportes &amp; Lazer · Alegrete | Um baita destino</title>
   <meta name="description" content="Esportes em Alegrete: corridas, padel, caiaque, quadras de futebol society e hipismo, com localização no mapa." />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="css/styles.css?v=20261130a" />
+  <link rel="stylesheet" href="css/styles.css?v=20261130b" />
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-  <script src="js/app.js?v=20261130a" defer></script>
-  <script src="js/content.js?v=20261130a" defer></script>
+  <script src="js/app.js?v=20261130b" defer></script>
+  <script src="js/content.js?v=20261130b" defer></script>
+  <script src="js/esportes-regiao.js?v=20261130b" defer></script>
 </head>
 <body>
   <div id="header-slot"></div>
@@ -22,7 +23,7 @@
   <section class="page-hero">
     <div class="wrap">
       <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_sports">Esportes</span></div>
-      <h1 data-i18n="sports_h">Esportes & lazer</h1>
+      <h1 data-i18n="sports_h">Esportes &amp; lazer</h1>
       <p class="lead" data-i18n="sports_lead">Corridas pelo Pampa, padel, caiaque no Ibirapuitã, hipismo e quadras para a pelada de sempre.</p>
     </div>
   </section>
@@ -31,15 +32,33 @@
     <div class="wrap">
       <div class="section-head reveal">
         <span class="eyebrow" data-i18n="sports_pre">Mexa-se</span>
-        <h2 data-i18n="sports_h">Esportes & lazer</h2>
+        <h2 data-i18n="sports_h">Esportes &amp; lazer</h2>
         <p data-i18n="sports_p">Uma cidade ativa o ano inteiro: do asfalto às águas, do campo às quadras.</p>
       </div>
       <div class="grid grid-2">
         <div class="feature reveal"><span class="ico"><i data-lucide="footprints"></i></span><div><h4 data-i18n="sports_run_h">Corridas de rua</h4><p data-i18n="sports_run_p"></p></div></div>
-        <div class="feature reveal" data-delay="60"><span class="ico"><i data-lucide="volleyball"></i></span><div><h4 data-i18n="sports_padel_h">Padel & quadras</h4><p data-i18n="sports_padel_p"></p></div></div>
+        <div class="feature reveal" data-delay="60"><span class="ico"><i data-lucide="volleyball"></i></span><div><h4 data-i18n="sports_padel_h">Padel &amp; quadras</h4><p data-i18n="sports_padel_p"></p></div></div>
         <div class="feature reveal" data-delay="120"><span class="ico"><i data-lucide="waves"></i></span><div><h4 data-i18n="sports_water_h">Esportes náuticos</h4><p data-i18n="sports_water_p"></p></div></div>
-        <div class="feature reveal" data-delay="180"><span class="ico"><i data-lucide="medal"></i></span><div><h4 data-i18n="sports_horse_h">Hipismo & provas campeiras</h4><p data-i18n="sports_horse_p"></p></div></div>
+        <div class="feature reveal" data-delay="180"><span class="ico"><i data-lucide="medal"></i></span><div><h4 data-i18n="sports_horse_h">Hipismo &amp; provas campeiras</h4><p data-i18n="sports_horse_p"></p></div></div>
       </div>
+    </div>
+  </section>
+
+  <section class="section section--paper2" id="regiao">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow" data-i18n="sreg_pre">Calendário esportivo</span>
+        <h2 data-i18n="sreg_h">Esportes na região</h2>
+        <p data-i18n="sreg_p">Caiacadas, corridas, pedal, provas campeiras e torneios de pesca num raio de até 500 km de Alegrete, no Brasil, no Uruguai e na Argentina. Escolha a modalidade e o mês.</p>
+      </div>
+      <div class="sreg-tools">
+        <div class="filter-bar" id="sregMods" role="group" aria-label="Modalidade"></div>
+        <div class="sreg-months" id="sregMonths" role="group" aria-label="Mês"></div>
+        <span class="sreg-count" id="sregCount" aria-live="polite"></span>
+      </div>
+      <div class="sreg-list" id="sregList"></div>
+      <div class="map-shell sreg-map reveal"><div id="sregMap" class="leaflet-map"></div></div>
+      <p class="muted center mt-s" data-i18n="sreg_note">Datas e distâncias (em linha reta) são aproximadas. Confirme com os organizadores antes de viajar.</p>
     </div>
   </section>
 
@@ -48,8 +67,8 @@
       <div class="grid grid-2 tri-grid">
         <div class="tri-copy reveal">
           <span class="tri-flags" aria-hidden="true">🇧🇷 🇺🇾 🇦🇷</span>
-          <span class="eyebrow" data-i18n="tri_pre">Travessia Trinacional</span>
-          <h2 data-i18n="tri_h">Caiacada da Tríplice Fronteira</h2>
+          <span class="eyebrow" data-i18n="tri_pre">Tríplice Fronteira</span>
+          <h2 data-i18n="tri_h">Travessia Trinacional a Remo</h2>
           <p data-i18n="tri_p">Onde Brasil, Uruguai e Argentina se encontram, caiaqueiros de toda a fronteira remam juntos pelas águas do Quaraí e do Uruguai até o Marco Zero e a histórica Ponte de Ferro.</p>
           <p data-i18n="tri_p2">O grupo alegretense Tropeiros de Capincho já participou de diferentes edições, incluindo a 4ª Travessia Trinacional.</p>
           <div class="tri-actions">

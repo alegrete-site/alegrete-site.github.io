@@ -61,7 +61,7 @@
     "nome": "Museu do Gaúcho, Ícaro Ferreira da Costa",
     "cat": "historia",
     "img": "museu-gaucho",
-    "local": "R. Santa Catarina, 130",
+    "local": "Av. República Riograndense, 216 · Santos Dumont (antigo Aeroporto Federal)",
     "visita": {
       "pt": "Mediante agendamento · (55) 3426-2448",
       "es": "Con cita previa · (55) 3426-2448",
@@ -118,7 +118,7 @@
     "nome": "CEPAL, Centro de Pesquisa e Documentação",
     "cat": "historia",
     "img": "cepal",
-    "local": "R. Castro Alves, 1 · (55) 3422-4585",
+    "local": "Largo da Viação Férrea (Praça João Modesto de Souza) · (55) 3422-4585",
     "visita": {
       "pt": "Referência em memória e história",
       "es": "Referencia en memoria e historia",
@@ -129,8 +129,8 @@
       "es": "Dedicado a preservar la memoria y la historia del municipio, con documentos, fotografías y registros de la formación de Alegrete.",
       "en": "Dedicated to preserving the town's memory and history, with documents, photographs and records of Alegrete's formation."
     },
-    "lat": -29.7858,
-    "lng": -55.7935
+    "lat": -29.7760947,
+    "lng": -55.788685
   },
   {
     "id": "praca-getulio",

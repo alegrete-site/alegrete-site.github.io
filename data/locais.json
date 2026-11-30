@@ -925,15 +925,15 @@
   {
     "id": "caiacada-triplice-fronteira",
     "categoria": "atracao",
-    "nome": "Caiacada da Tríplice Fronteira",
+    "nome": "Travessia Trinacional a Remo",
     "descricao": {
       "pt": "Travessia de caiaque na Tríplice Fronteira Brasil–Uruguai–Argentina: a partir de Quaraí/Barra do Quaraí, os caiaqueiros descem até o Marco Zero e a histórica Ponte de Ferro, no encontro dos rios Quaraí e Uruguai.",
       "es": "Travesía de kayak en la Triple Frontera Brasil–Uruguay–Argentina: desde Quaraí/Barra do Quaraí, los kayakistas bajan hasta el Marco Cero y el histórico Puente de Hierro, en el encuentro de los ríos Cuareim y Uruguay.",
       "en": "Kayak crossing at the Brazil–Uruguay–Argentina triple border: starting from Quaraí/Barra do Quaraí, paddlers descend to the Zero Mark and the historic Iron Bridge, where the Quaraí and Uruguay rivers meet."
     },
-    "endereco": "Quaraí / Barra do Quaraí - RS (Tríplice Fronteira)",
-    "lat": -30.205,
-    "lng": -57.555,
+    "endereco": "Parque Beira-Rio, Barra do Quaraí - RS (Tríplice Fronteira)",
+    "lat": -30.2089,
+    "lng": -57.5505,
     "tags": [
       "caiaque",
       "fronteira",
@@ -2009,7 +2009,7 @@
   {
     "id": "ctg-farroupilha",
     "categoria": "ctg",
-    "nome": "CTG Farroupilha",
+    "nome": "CTG Farroupilha (Centro Farroupilha de Tradições Gaúchas)",
     "descricao": {
       "pt": "CTG Farroupilha mantém viva a cultura campeira de Alegrete, danças, rodeios crioulos, chimarrão e a tradição farroupilha.",
       "es": "CTG Farroupilha mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
@@ -2165,6 +2165,338 @@
       "cultura"
     ],
     "confirmado": true
+  },
+  {
+    "id": "arquivo-historico",
+    "categoria": "cultura",
+    "nome": "Arquivo Histórico Municipal Miguel Jacques Trindade",
+    "descricao": {
+      "pt": "Guarda documentos, fotografias e registros da história de Alegrete. Funciona no mesmo prédio do Museu do Gaúcho, de terça a sexta, das 7h às 17h30.",
+      "es": "Guarda documentos, fotografías y registros de la historia de Alegrete. Funciona en el mismo edificio del Museo del Gaúcho, de martes a viernes, de 7 a 17:30.",
+      "en": "Holds documents, photographs and records of Alegrete's history. Shares the building of the Gaúcho Museum, open Tuesday to Friday, 7 am to 5:30 pm."
+    },
+    "endereco": "Av. República Riograndense, 216 - Santos Dumont",
+    "telefone": "+55 55 3961-1667",
+    "lat": -29.7973917,
+    "lng": -55.7613229,
+    "tags": [
+      "arquivo",
+      "história"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "biblioteca-mario-quintana",
+    "categoria": "cultura",
+    "nome": "Biblioteca Pública Municipal Mário Quintana",
+    "descricao": {
+      "pt": "A biblioteca pública da terra natal de Mario Quintana, dentro do Centro Cultural Adão Ortiz Houayek.",
+      "es": "La biblioteca pública de la tierra natal de Mario Quintana, dentro del Centro Cultural Adão Ortiz Houayek.",
+      "en": "The public library of Mario Quintana's hometown, inside the Adão Ortiz Houayek Cultural Center."
+    },
+    "endereco": "Praça Oswaldo Aranha, s/n - Centro",
+    "telefone": "+55 55 3961-1668",
+    "lat": -29.7793416,
+    "lng": -55.7895446,
+    "tags": [
+      "biblioteca",
+      "literatura"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "museu-historia-natural",
+    "categoria": "cultura",
+    "nome": "Museu de História Natural de Alegrete",
+    "descricao": {
+      "pt": "Acervo de história natural no Largo da Viação Férrea, junto ao CEPAL. Aberto de segunda a sábado, das 9h às 18h, com entrada gratuita.",
+      "es": "Acervo de historia natural en el Largo da Viação Férrea, junto al CEPAL. Abierto de lunes a sábado, de 9 a 18, con entrada gratuita.",
+      "en": "Natural history collection at the old railway square, next to CEPAL. Open Monday to Saturday, 9 am to 6 pm, free admission."
+    },
+    "endereco": "Praça João Modesto de Souza, s/n (Largo da Viação Férrea) - Centro",
+    "telefone": "+55 55 3422-4585",
+    "lat": -29.7760947,
+    "lng": -55.788685,
+    "tags": [
+      "museu",
+      "natureza"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "museu-eneas-galvao",
+    "categoria": "cultura",
+    "nome": "Museu Histórico Marechal Enéas Galvão",
+    "descricao": {
+      "pt": "Museu militar no quartel do 12º Batalhão de Engenharia de Combate Blindado. Visitas guiadas, por estar em área militar.",
+      "es": "Museo militar en el cuartel del 12º Batallón de Ingeniería de Combate Blindado. Visitas guiadas, por estar en área militar.",
+      "en": "Military museum inside the 12th Armored Combat Engineer Battalion barracks. Guided visits only, as it is a military area."
+    },
+    "endereco": "Av. Visconde de Tamandaré, s/n - Centro (12º BE Cmb Bld)",
+    "telefone": "+55 55 3422-4218",
+    "lat": -29.7801404,
+    "lng": -55.7846114,
+    "tags": [
+      "museu",
+      "militar"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "museu-vasco-alves",
+    "categoria": "cultura",
+    "nome": "Museu Coronel Vasco Alves Nunes Pereira",
+    "descricao": {
+      "pt": "Museu rural do interior de Alegrete, na região do Rivadávia. Confirme o funcionamento antes de ir.",
+      "es": "Museo rural del interior de Alegrete, en la región de Rivadávia. Confirme el funcionamiento antes de ir.",
+      "en": "Rural museum in the Alegrete countryside, in the Rivadávia area. Check opening before you go."
+    },
+    "endereco": "Zona rural, região do Rivadávia",
+    "tags": [
+      "museu",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-amizade-vasco-alves",
+    "categoria": "ctg",
+    "nome": "CTG Amizade de Vasco Alves",
+    "descricao": {
+      "pt": "Primeiro CTG fundado no interior de Alegrete, no distrito de Vasco Alves.",
+      "es": "Primer CTG fundado en el interior de Alegrete, en el distrito de Vasco Alves.",
+      "en": "The first CTG founded in rural Alegrete, in the Vasco Alves district."
+    },
+    "endereco": "4º Distrito, Vasco Alves - Zona Rural",
+    "lat": -30.0366101,
+    "lng": -55.8485392,
+    "tags": [
+      "tradicao",
+      "ctg",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-sentinela-ibicui",
+    "categoria": "ctg",
+    "nome": "CTG Sentinela do Ibicuí",
+    "descricao": {
+      "pt": "CTG da localidade de Mariano Pinto, às margens do Rio Ibicuí, com sede inaugurada em 1968.",
+      "es": "CTG de la localidad de Mariano Pinto, a orillas del río Ibicuí, con sede inaugurada en 1968.",
+      "en": "CTG in the Mariano Pinto area, on the banks of the Ibicuí River, with its hall opened in 1968."
+    },
+    "endereco": "Mariano Pinto, margens do Rio Ibicuí - Zona Rural",
+    "lat": -29.3415373,
+    "lng": -56.0412812,
+    "tags": [
+      "tradicao",
+      "ctg",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-tradicao-rio-grande",
+    "categoria": "ctg",
+    "nome": "CTG Tradição do Rio Grande",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rincão de São Miguel - Zona Rural",
+    "lat": -29.6767929,
+    "lng": -55.8233786,
+    "tags": [
+      "tradicao",
+      "ctg",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-nico-dornelles",
+    "categoria": "ctg",
+    "nome": "CTG Nico Dornelles",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Benvindo Moutinho, 160 - Passo Novo",
+    "telefone": "+55 55 99966-4813",
+    "lat": -29.6814493,
+    "lng": -55.5396076,
+    "tags": [
+      "tradicao",
+      "ctg",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-dona-luiza",
+    "categoria": "ctg",
+    "nome": "CTG Dona Luiza",
+    "descricao": {
+      "pt": "Nascido como piquete, tornou-se CTG em setembro de 2026, uma nova fase do tradicionalismo alegretense.",
+      "es": "Nacido como piquete, se convirtió en CTG en septiembre de 2026, una nueva etapa del tradicionalismo alegretense.",
+      "en": "Started as a piquete and became a CTG in September 2026, a new chapter for Alegrete's traditionalism."
+    },
+    "endereco": "Rua Anita Garibaldi, 126 - São João",
+    "lat": -29.7953917,
+    "lng": -55.7931738,
+    "tags": [
+      "tradicao",
+      "ctg"
+    ],
+    "confirmado": true
+  },
+  {
+    "id": "ctg-lanceiros-canabarro",
+    "categoria": "ctg",
+    "nome": "CTG Lanceiros de Canabarro",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Santa Marta, 893",
+    "tags": [
+      "tradicao",
+      "ctg"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "ctg-querencia-charrua",
+    "categoria": "ctg",
+    "nome": "CTG Querência Charrua",
+    "descricao": {
+      "pt": "CTG da localidade de Jacaraí, no interior. A sede está em recuperação, com mobilização da 4ª Região Tradicionalista.",
+      "es": "CTG de la localidad de Jacaraí, en el interior. La sede está en recuperación, con apoyo de la 4ª Región Tradicionalista.",
+      "en": "CTG in the rural Jacaraí area. Its hall is being restored with support from the 4th Traditionalist Region."
+    },
+    "endereco": "Jacaraí - Zona Rural",
+    "tags": [
+      "tradicao",
+      "ctg",
+      "rural"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "dtg-emilio-zuneda",
+    "categoria": "ctg",
+    "nome": "DTG Emílio Zuñeda",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "endereco": "Rua Barros Cassal, 2555 - Emílio Zuñeda",
+    "telefone": "+55 55 3422-2522",
+    "lat": -29.7938277,
+    "lng": -55.8051193,
+    "tags": [
+      "tradicao",
+      "dtg"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "gt-adao-brandolt",
+    "categoria": "ctg",
+    "nome": "GT Adão Brandolt",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "tags": [
+      "tradicao",
+      "gt"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "gt-igiquiqua",
+    "categoria": "ctg",
+    "nome": "GT Igiquiquá",
+    "descricao": {
+      "pt": "Entidade tradicionalista de Alegrete, filiada à 4ª Região Tradicionalista: danças, rodeios, chimarrão e a tradição farroupilha.",
+      "es": "Entidad tradicionalista de Alegrete, afiliada a la 4ª Región Tradicionalista: danzas, jineteadas, mate y la tradición farroupilha.",
+      "en": "Alegrete traditionalist group, part of the 4th Traditionalist Region: folk dances, rodeos, chimarrão and Farroupilha tradition."
+    },
+    "tags": [
+      "tradicao",
+      "gt"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "piquete-afuncaal",
+    "categoria": "ctg",
+    "nome": "Piquete Tradicionalista AFUNCAAL",
+    "descricao": {
+      "pt": "Piquete tradicionalista de Alegrete, presença constante no Acampamento e no desfile dos Festejos Farroupilhas.",
+      "es": "Piquete tradicionalista de Alegrete, presencia constante en el Campamento y el desfile de los Festejos Farroupilhas.",
+      "en": "Alegrete traditionalist piquete, a regular at the Farroupilha encampment and parade."
+    },
+    "endereco": "Avenida Pedreiras - Pedreiras",
+    "lat": -29.8064319,
+    "lng": -55.8140733,
+    "tags": [
+      "tradicao",
+      "piquete"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "piquete-presilha-amizade",
+    "categoria": "ctg",
+    "nome": "Piquete Presilha da Amizade",
+    "descricao": {
+      "pt": "Piquete tradicionalista de Alegrete, presença constante no Acampamento e no desfile dos Festejos Farroupilhas.",
+      "es": "Piquete tradicionalista de Alegrete, presencia constante en el Campamento y el desfile de los Festejos Farroupilhas.",
+      "en": "Alegrete traditionalist piquete, a regular at the Farroupilha encampment and parade."
+    },
+    "tags": [
+      "tradicao",
+      "piquete"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "piquete-filhos-do-cerro",
+    "categoria": "ctg",
+    "nome": "Piquete Filhos do Cerro",
+    "descricao": {
+      "pt": "Piquete tradicionalista de Alegrete, presença constante no Acampamento e no desfile dos Festejos Farroupilhas.",
+      "es": "Piquete tradicionalista de Alegrete, presencia constante en el Campamento y el desfile de los Festejos Farroupilhas.",
+      "en": "Alegrete traditionalist piquete, a regular at the Farroupilha encampment and parade."
+    },
+    "tags": [
+      "tradicao",
+      "piquete"
+    ],
+    "confirmado": false
+  },
+  {
+    "id": "piquete-tradicao-gaucha",
+    "categoria": "ctg",
+    "nome": "Piquete Tradição Gaúcha",
+    "descricao": {
+      "pt": "Piquete tradicionalista de Alegrete, presença constante no Acampamento e no desfile dos Festejos Farroupilhas.",
+      "es": "Piquete tradicionalista de Alegrete, presencia constante en el Campamento y el desfile de los Festejos Farroupilhas.",
+      "en": "Alegrete traditionalist piquete, a regular at the Farroupilha encampment and parade."
+    },
+    "tags": [
+      "tradicao",
+      "piquete"
+    ],
+    "confirmado": false
   },
   {
     "id": "loja-tradicao-do-gaucho",

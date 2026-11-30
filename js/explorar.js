@@ -37,14 +37,25 @@
   const FILTERS = [
     { id: 'comer', key: 'explore_f_food', cats: ['restaurante', 'bar', 'cafe', 'padaria', 'agroindustria'] },
     { id: 'dormir', key: 'explore_f_stay', cats: ['hotel', 'pousada', 'camping'] },
-    { id: 'natureza', key: 'explore_f_nature', cats: ['rio', 'reserva', 'trilha', 'esporte', 'quadra'] },
+    { id: 'natureza', key: 'explore_f_nature', cats: ['rio', 'reserva', 'trilha', 'esporte', 'quadra', 'lazer_regional'] },
     { id: 'cultura', key: 'explore_f_culture', cats: ['atracao', 'cultura', 'ctg', 'lojagaucha', 'evento_local'] },
     { id: 'vinhos', key: 'explore_f_wine', cats: ['vinicola', 'azeite'] },
     { id: 'saude', key: 'explore_f_health', cats: ['hospital', 'upa', 'posto', 'ambulatorio'] },
     { id: 'estudar', key: 'explore_f_study', cats: ['universidade', 'pesquisa', 'estudante'] },
     { id: 'morar', key: 'explore_f_home', cats: ['imobiliaria'] },
-    { id: 'viagem', key: 'explore_f_travel', cats: ['agencia', 'freeshop'] },
+    { id: 'viagem', key: 'explore_f_travel', cats: ['agencia', 'freeshop', 'passeio_regional'] },
   ];
+
+  /* Cultura e tradição mostra só o que fica em Alegrete. Os "atracao" de
+     locais.json são passeios fora do município (termas, capitais, praias):
+     seguem assim nos dados, porque a página Região depende disso, mas no
+     filtro vão para Viagem ou, se forem esporte e lazer, para Natureza. */
+  const LAZER_TAGS = ['caiaque', 'pesca', 'praia'];
+  const regionalFilterCat = (p) => {
+    if (p.categoria !== 'atracao') return p.categoria;
+    return (p.tags || []).some((x) => LAZER_TAGS.includes(x)) ? 'lazer_regional' : 'passeio_regional';
+  };
+  const filterCat = (p) => p.fcat || p.cat;
 
   /* Página onde cada categoria aparece no site. */
   const CAT_PAGE = {
@@ -94,9 +105,10 @@
   }
 
   async function loadPlaces() {
-    const [locais, atrativos, vinicolas, azeites] = await Promise.all([
+    const [locais, atrativos, vinicolas, azeites, esportes] = await Promise.all([
       getJSON('data/locais.json'), getJSON('data/atrativos.json'),
       getJSON('data/vinicolas.json'), getJSON('data/azeites.json'),
+      getJSON('data/esportes-regiao.json'),
     ]);
     const list = [];
     const seen = new Set();
@@ -105,7 +117,7 @@
       lat: a.lat, lng: a.lng, page: 'atrativos.html',
     }));
     (locais || []).forEach((p) => addPlace(list, seen, {
-      nome: p.nome, cat: p.categoria, desc: p.descricao, endereco: p.endereco, tags: p.tags,
+      nome: p.nome, cat: p.categoria, fcat: regionalFilterCat(p), desc: p.descricao, endereco: p.endereco, tags: p.tags,
       telefone: p.telefone, lat: p.lat, lng: p.lng, page: CAT_PAGE[p.categoria] || 'atrativos.html',
     }));
     (vinicolas || []).forEach((v) => addPlace(list, seen, {
@@ -113,6 +125,10 @@
     }));
     ((azeites && azeites.produtores) || []).forEach((z) => addPlace(list, seen, {
       nome: z.nome, cat: 'azeite', desc: z.nota, endereco: z.local, lat: z.lat, lng: z.lng, page: 'azeites.html',
+    }));
+    /* Eventos esportivos da região: entram em Natureza e esporte. */
+    (esportes || []).forEach((e) => addPlace(list, seen, {
+      nome: e.nome, cat: 'esporte', desc: e.desc, endereco: e.cidade, lat: e.lat, lng: e.lng, page: 'esportes.html',
     }));
     list.forEach((p) => {
       p.hasGeo = typeof p.lat === 'number' && typeof p.lng === 'number';
@@ -131,7 +147,7 @@
 
   function visiblePlaces() {
     const f = FILTERS.find((x) => x.id === state.filter);
-    return state.places.filter((p) => (!f || f.cats.includes(p.cat)) && (!state.query || matches(placeText(p), state.query)));
+    return state.places.filter((p) => (!f || f.cats.includes(filterCat(p))) && (!state.query || matches(placeText(p), state.query)));
   }
 
   function pageLabel(href) {

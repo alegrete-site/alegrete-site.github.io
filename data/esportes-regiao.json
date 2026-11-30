@@ -1,0 +1,986 @@
+[
+  {
+    "id": "caiaqueiros-manoel-viana",
+    "modalidade": "agua",
+    "nome": "Encontro de Caiaqueiros de Manoel Viana",
+    "cidade": "Manoel Viana - RS",
+    "local": "Rio Ibicuí, Praia e Camping Rainha do Sol",
+    "meses": [
+      12
+    ],
+    "proxima": "2026-12-19",
+    "desc": {
+      "pt": "Encontro gratuito com descida de cerca de 20 km pelo Rio Ibicuí, camping livre na Praia Rainha do Sol, show e sorteio de brindes. Inscrições até 13 de dezembro.",
+      "es": "Encuentro gratuito con una bajada de unos 20 km por el río Ibicuí, camping libre en la playa Rainha do Sol, show y sorteo de premios. Inscripciones hasta el 13 de diciembre.",
+      "en": "Free gathering with a roughly 20 km descent of the Ibicuí River, free camping at Rainha do Sol beach, a live show and a prize raffle. Sign up by December 13."
+    },
+    "link": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/p/DfsGhM8yGf4/"
+    },
+    "fontes": [
+      "https://www.instagram.com/p/DfsGhM8yGf4/",
+      "https://www.alegretetudo.com.br/rio-ibicui-sera-cenario-de-mais-uma-edicao-do-encontro-dos-caiaqueiros-em-manoel-viana/",
+      "https://www.even3.com.br/encontro-de-caiaqueiros-593236/"
+    ],
+    "lat": -29.5958,
+    "lng": -55.4779,
+    "confirmado": true
+  },
+  {
+    "id": "caiacada-ecologica-fronteira",
+    "modalidade": "agua",
+    "nome": "Caiacada Ecológica da Fronteira",
+    "cidade": "Rosário do Sul - RS",
+    "local": "Rio Santa Maria, chegada na Praia das Areias Brancas",
+    "meses": [
+      2
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Descida coletiva de cerca de 28 km pelo Rio Santa Maria até a Praia das Areias Brancas, com pernoite no camping municipal e remadores do RS e do Uruguai.",
+      "es": "Bajada colectiva de unos 28 km por el río Santa María hasta la playa Areias Brancas, con noche en el camping municipal y kayakistas de Rio Grande do Sul y Uruguay.",
+      "en": "Group descent of about 28 km down the Santa Maria River to Areias Brancas beach, with an overnight stay at the municipal campground and paddlers from southern Brazil and Uruguay."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.rosariodosul.rs.gov.br/noticia/impressao?id=617"
+    },
+    "fontes": [
+      "https://www.rosariodosul.rs.gov.br/noticia/impressao?id=617"
+    ],
+    "lat": -30.247,
+    "lng": -54.9155,
+    "confirmado": true
+  },
+  {
+    "id": "travessia-trinacional",
+    "modalidade": "agua",
+    "nome": "Travessia Trinacional a Remo",
+    "cidade": "Barra do Quaraí - RS · Bella Unión (UY) · Monte Caseros (AR)",
+    "local": "Rios Quaraí e Uruguai, acampamento na Ilha Brasileira",
+    "meses": [
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Remada de integração entre Brasil, Uruguai e Argentina na tríplice fronteira, com 15 a 25 km de percurso, acampamento na Ilha Brasileira e mais de 400 remadores na 7ª edição.",
+      "es": "Travesía a remo de integración entre Brasil, Uruguay y Argentina en la triple frontera, con 15 a 25 km de recorrido, campamento en la Isla Brasilera y más de 400 remeros en la 7ª edición.",
+      "en": "Tri-national paddle bringing Brazil, Uruguay and Argentina together at the triple border, 15 to 25 km long, with a campout on Brazilian Island and over 400 paddlers at the 7th edition."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://jornalcidade.net.br/esporte/local/setima-travessia-trinacional-reune-mais-de-400-remadores"
+    },
+    "fontes": [
+      "https://jornalcidade.net.br/esporte/local/setima-travessia-trinacional-reune-mais-de-400-remadores",
+      "https://corrientes.tur.ar/monte-caseros-barra-do-quarai-y-bella-union-seran-sede-de-la-septima-travesia-trinacional/"
+    ],
+    "lat": -30.2089,
+    "lng": -57.5505,
+    "confirmado": true
+  },
+  {
+    "id": "caiacada-mata",
+    "modalidade": "agua",
+    "nome": "Caiacada de Mata",
+    "cidade": "Mata - RS",
+    "local": "Rio Toropi, de Vila Clara ao balneário municipal",
+    "meses": [
+      12
+    ],
+    "proxima": "2026-12-05",
+    "desc": {
+      "pt": "Encontro anual de caiaqueiros com descida de cerca de 20 km pelo Rio Toropi até o balneário municipal de Mata, unindo esporte, natureza e amizade.",
+      "es": "Encuentro anual de kayakistas con una bajada de unos 20 km por el río Toropi hasta el balneario municipal de Mata, que une deporte, naturaleza y amistad.",
+      "en": "Annual kayakers' meetup with a roughly 20 km descent of the Toropi River to the Mata municipal riverside park, combining sport, nature and friendship."
+    },
+    "link": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/p/DfnmfIYTtvm/"
+    },
+    "fontes": [
+      "https://www.instagram.com/p/DfnmfIYTtvm/",
+      "https://regional24h.com.br/noticia/875/1-caiacada-reune-dezenas-de-pessoas-na-mata.html"
+    ],
+    "lat": -29.5565,
+    "lng": -54.3531,
+    "confirmado": true
+  },
+  {
+    "id": "caiacada-toropi",
+    "modalidade": "agua",
+    "nome": "Caiacada Ecológica de Toropi",
+    "cidade": "Toropi - RS",
+    "local": "Toropi, região central do RS",
+    "meses": [
+      5,
+      6
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Caiacada ecológica promovida pelo município de Toropi, na região central do RS, entre o fim de maio e o início de junho.",
+      "es": "Bajada ecológica en kayak organizada por el municipio de Toropi, en la región central de Rio Grande do Sul, entre fines de mayo y principios de junio.",
+      "en": "Eco kayak descent organized by the town of Toropi, in central Rio Grande do Sul, between late May and early June."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.amcentro.com.br/noticias-turismo/eventos-da-regiao/1288"
+    },
+    "fontes": [
+      "https://www.amcentro.com.br/noticias-turismo/eventos-da-regiao/1288"
+    ],
+    "lat": -29.4782,
+    "lng": -54.2244,
+    "confirmado": false
+  },
+  {
+    "id": "caiaque-piratini-slg",
+    "modalidade": "agua",
+    "nome": "Encontro Missioneiro de Caiaque Rio Piratini",
+    "cidade": "São Luiz Gonzaga - RS",
+    "local": "Rio Piratini",
+    "meses": [
+      4
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Encontro de caiaqueiros das Missões, no feriado de Tiradentes, com descida de cerca de 33 km pelo Rio Piratini e participantes de várias cidades gaúchas.",
+      "es": "Encuentro de kayakistas de las Misiones, en el feriado de Tiradentes, con una bajada de unos 33 km por el río Piratini y participantes de varias ciudades gaúchas.",
+      "en": "Missions-region kayak meetup over the Tiradentes holiday, with a descent of about 33 km on the Piratini River and paddlers from across Rio Grande do Sul."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.saoluizgonzaga.rs.gov.br/site/noticias/esportes/81882-com-mais-de-100-participantes-1-encontro-missioneiro-de-caiaque-rio-piratini-ocorre-nesta-sexta-feira-e-sabado"
+    },
+    "fontes": [
+      "https://g1.globo.com/rs/rio-grande-do-sul/videos-bom-dia-rio-grande/video/sao-luiz-gonzaga-tem-encontro-de-caiaques-11560364.ghtml",
+      "https://www.saoluizgonzaga.rs.gov.br/site/noticias/esportes/81882-com-mais-de-100-participantes-1-encontro-missioneiro-de-caiaque-rio-piratini-ocorre-nesta-sexta-feira-e-sabado"
+    ],
+    "lat": -28.4075,
+    "lng": -54.9609,
+    "confirmado": false
+  },
+  {
+    "id": "descida-camaqua",
+    "modalidade": "agua",
+    "nome": "Descida do Camaquã",
+    "cidade": "Bagé - RS",
+    "local": "Rio Camaquã, a partir do Rincão do Inferno",
+    "meses": [
+      1
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Tradicional descida de caiaque pelo Rio Camaquã, com mais de 30 edições e foco na preservação ambiental do Pampa.",
+      "es": "Tradicional bajada en kayak por el río Camaquã, con más de 30 ediciones y foco en la preservación ambiental de la Pampa.",
+      "en": "Long-running kayak descent of the Camaquã River, now past 30 editions, with a focus on protecting the Pampa environment."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.bage.rs.gov.br/noticias/31a-edicao-da-descida-do-camaqua-acontece-nos-dias-16-17-e-18-de-janeiro"
+    },
+    "fontes": [
+      "https://www.bage.rs.gov.br/noticias/31a-edicao-da-descida-do-camaqua-acontece-nos-dias-16-17-e-18-de-janeiro",
+      "https://www.jornalminuano.com.br/noticia/2025/01/15/descida-do-rio-camaqua-recebe-126-inscricoes"
+    ],
+    "lat": -30.8675,
+    "lng": -53.7033,
+    "confirmado": true
+  },
+  {
+    "id": "caiaqueiros-rio-uruguai",
+    "modalidade": "agua",
+    "nome": "Encontro Internacional de Caiaqueiros do Rio Uruguai",
+    "cidade": "Novo Machado e Porto Mauá - RS · Alba Posse (AR)",
+    "local": "Rio Uruguai, do Balneário Lajeado Corredeira ao porto de Porto Mauá",
+    "meses": [
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Encontro binacional de caiaqueiros brasileiros e argentinos, com descida pelo Rio Uruguai de Novo Machado até Porto Mauá e mais de 340 remadores em 2026.",
+      "es": "Encuentro binacional de kayakistas brasileños y argentinos, con una bajada por el río Uruguay desde Novo Machado hasta Porto Mauá y más de 340 remeros en 2026.",
+      "en": "Brazil-Argentina kayakers' meetup paddling down the Uruguay River from Novo Machado to Porto Mauá, with over 340 paddlers in 2026."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://jornalnoroeste.com.br/noticia/esporte/4o-encontro-internacional-de-caiaqueiros-sera-realizado-em-novembro-no-rio-uruguai"
+    },
+    "fontes": [
+      "https://jornalnoroeste.com.br/noticia/esporte/4o-encontro-internacional-de-caiaqueiros-sera-realizado-em-novembro-no-rio-uruguai",
+      "https://www.clicportela.com.br/noticia/182414/mais-de-340-caiaqueiros-participam-de-encontro-internacional-no-rio-uruguai"
+    ],
+    "lat": -27.4882,
+    "lng": -54.5817,
+    "confirmado": true
+  },
+  {
+    "id": "caiaqueiros-forqueta",
+    "modalidade": "agua",
+    "nome": "Encontro de Caiaqueiros do Rio Forqueta",
+    "cidade": "Marques de Souza a Lajeado - RS",
+    "local": "Rios Forqueta e Taquari, do Camping da Pedra até a Ponte de Ferro de Lajeado",
+    "meses": [
+      9
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Encontro regional com cerca de 43 km pelos rios Forqueta e Taquari, acampamento e confraternização no Vale do Taquari.",
+      "es": "Encuentro regional con unos 43 km por los ríos Forqueta y Taquari, campamento y confraternización en el Valle del Taquari.",
+      "en": "Regional meetup covering about 43 km on the Forqueta and Taquari rivers, with camping and socializing in the Taquari Valley."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://grupoahora.net.br/conteudos/2026/09/05/rio-forqueta-sera-cenario-de-encontro-regional-de-caiaqueiros/"
+    },
+    "fontes": [
+      "https://grupoahora.net.br/conteudos/2026/09/05/rio-forqueta-sera-cenario-de-encontro-regional-de-caiaqueiros/"
+    ],
+    "lat": -29.3276,
+    "lng": -52.0962,
+    "confirmado": true
+  },
+  {
+    "id": "aguas-que-unen",
+    "modalidade": "agua",
+    "nome": "Travesía en kayak Aguas que Unen",
+    "cidade": "Concepción del Uruguay (AR)",
+    "local": "Río Uruguay, da Reserva Isla del Puerto às ilhas do Parque Islas y Canales Verdes",
+    "meses": [
+      1
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Travessia de caiaque de vários dias pelo Rio Uruguai, ligando reservas naturais de ilhas em Entre Ríos.",
+      "es": "Travesía en kayak de varios días por el río Uruguay que une reservas naturales de islas en Entre Ríos.",
+      "en": "Multi-day kayak crossing on the Uruguay River linking island nature reserves in Entre Ríos."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.lapiramide.net/noticias/2026/01/10/334664-travesia-en-kayak-aguas-que-unen-3-edicion-2026"
+    },
+    "fontes": [
+      "https://www.lapiramide.net/noticias/2026/01/10/334664-travesia-en-kayak-aguas-que-unen-3-edicion-2026",
+      "https://03442.com.ar/2026/01/travesia-en-kayak-aguas-que-unen-3-edicion-2026/"
+    ],
+    "lat": -32.4852,
+    "lng": -58.232,
+    "confirmado": true
+  },
+  {
+    "id": "meia-independencia",
+    "modalidade": "corrida",
+    "nome": "Meia Maratona da Independência",
+    "cidade": "Alegrete - RS",
+    "local": "Parque Dr. Lauro Dornelles",
+    "meses": [
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Meia maratona de 21 km com provas de 10 km e 4 km, que reúne corredores de toda a Fronteira Oeste no feriado de Finados.",
+      "es": "Media maratón de 21 km con pruebas de 10 km y 4 km que reúne a corredores de toda la Frontera Oeste en el feriado de Finados.",
+      "en": "A 21 km half marathon with 10 km and 4 km races that draws runners from across the western border region over the All Souls' Day holiday."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.sesc-rs.com.br/noticias/4o-meia-maratona-da-independencia-em-alegrete-acontece-no-dia-0211/"
+    },
+    "fontes": [
+      "https://www.sesc-rs.com.br/noticias/4o-meia-maratona-da-independencia-em-alegrete-acontece-no-dia-0211/"
+    ],
+    "lat": -29.791,
+    "lng": -55.7624,
+    "confirmado": false
+  },
+  {
+    "id": "meia-uruguaiana",
+    "modalidade": "corrida",
+    "nome": "Meia Maratona Internacional de Uruguaiana",
+    "cidade": "Uruguaiana - RS",
+    "local": "Largada na Ponte Internacional",
+    "meses": [
+      10
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Uma das provas de rua mais tradicionais do interior gaúcho, com quase três décadas de história e largada junto à ponte que liga o Brasil à Argentina.",
+      "es": "Una de las carreras de calle más tradicionales del interior gaúcho, con casi tres décadas de historia y largada junto al puente que une Brasil con Argentina.",
+      "en": "One of the most traditional road races in inland Rio Grande do Sul, nearly three decades old, starting beside the bridge to Argentina."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://running.life/pt/event/meia-maratona-internacional-de-uruguaiana"
+    },
+    "fontes": [
+      "https://running.life/pt/event/meia-maratona-internacional-de-uruguaiana"
+    ],
+    "lat": -29.7457,
+    "lng": -57.0907,
+    "confirmado": true
+  },
+  {
+    "id": "meia-sao-borja",
+    "modalidade": "corrida",
+    "nome": "Rústica e Meia Maratona Internacional São Borja/Santo Tomé",
+    "cidade": "São Borja - RS · Santo Tomé (AR)",
+    "local": "São Borja",
+    "meses": [
+      5,
+      6
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Meia maratona e rústica de caráter binacional, que celebra a integração entre São Borja e Santo Tomé, na beira do Rio Uruguai.",
+      "es": "Media maratón y carrera rústica de carácter binacional que celebra la integración entre São Borja y Santo Tomé, a orillas del río Uruguay.",
+      "en": "A binational half marathon and shorter race celebrating the bond between São Borja and Santo Tomé on the Uruguay River."
+    },
+    "link": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/ascors.rs/"
+    },
+    "fontes": [
+      "https://www.instagram.com/ascors.rs/"
+    ],
+    "lat": -28.6592,
+    "lng": -56.0044,
+    "confirmado": false
+  },
+  {
+    "id": "maratona-santa-maria",
+    "modalidade": "corrida",
+    "nome": "Maratona Internacional de Santa Maria",
+    "cidade": "Santa Maria - RS",
+    "local": "Santa Maria",
+    "meses": [
+      9
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "A maratona completa mais próxima da Fronteira Oeste, com percursos de 5 km a 42 km no coração do Rio Grande do Sul.",
+      "es": "La maratón completa más cercana a la Frontera Oeste, con recorridos de 5 km a 42 km en el corazón de Rio Grande do Sul.",
+      "en": "The closest full marathon to the western border region, with courses from 5 km to 42 km in the heart of Rio Grande do Sul."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://running.life/pt/event/maratona-internacional-de-santa-maria"
+    },
+    "fontes": [
+      "https://running.life/pt/event/maratona-internacional-de-santa-maria"
+    ],
+    "lat": -29.6861,
+    "lng": -53.8069,
+    "confirmado": true
+  },
+  {
+    "id": "sesc-livramento",
+    "modalidade": "corrida",
+    "nome": "Circuito Sesc de Corridas, etapa Livramento",
+    "cidade": "Santana do Livramento - RS · Rivera (UY)",
+    "local": "Parque Internacional e Praça Internacional",
+    "meses": [
+      8
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Corrida de rua que cruza a Fronteira da Paz e termina na Praça Internacional, entre o Brasil e o Uruguai.",
+      "es": "Carrera de calle que recorre la Frontera de la Paz y termina en la Plaza Internacional, entre Brasil y Uruguay.",
+      "en": "A road race through the Peace Border that finishes in the International Square, straddling Brazil and Uruguay."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.sesc-rs.com.br/circuitodecorridas/"
+    },
+    "fontes": [
+      "https://www.sesc-rs.com.br/circuitodecorridas/"
+    ],
+    "lat": -30.8963,
+    "lng": -55.5352,
+    "confirmado": true
+  },
+  {
+    "id": "sesc-uruguaiana",
+    "modalidade": "corrida",
+    "nome": "Circuito Sesc de Corridas, etapa Uruguaiana",
+    "cidade": "Uruguaiana - RS",
+    "local": "Areias Beach Club",
+    "meses": [
+      2
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Etapa de verão do circuito estadual do Sesc, com provas curtas para todas as idades às margens do Rio Uruguai.",
+      "es": "Etapa de verano del circuito estatal del Sesc, con pruebas cortas para todas las edades a orillas del río Uruguay.",
+      "en": "Summer stage of Sesc's statewide running circuit, with short races for all ages by the Uruguay River."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.sesc-rs.com.br/noticias/2a-etapa-do-circuito-sesc-de-corridas-2026-reune-mais-de-300-atletas/"
+    },
+    "fontes": [
+      "https://www.sesc-rs.com.br/noticias/2a-etapa-do-circuito-sesc-de-corridas-2026-reune-mais-de-300-atletas/"
+    ],
+    "lat": -29.7561,
+    "lng": -57.0868,
+    "confirmado": true
+  },
+  {
+    "id": "circuito-conesul-sfa",
+    "modalidade": "corrida",
+    "nome": "Circuito de Corridas Conesul, etapa São Francisco de Assis",
+    "cidade": "São Francisco de Assis - RS",
+    "local": "Loja Conesul, Rua 13 de Janeiro, 1315",
+    "meses": [
+      8
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Circuito regional de corridas curtas pelas cidades onde a Rede Conesul tem lojas, em parceria com o Sesc.",
+      "es": "Circuito regional de carreras cortas por las ciudades donde la Red Conesul tiene tiendas, junto con el Sesc.",
+      "en": "A regional circuit of short races held in towns with Rede Conesul stores, run with Sesc."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://running.life/pt/event/circuito-de-corridas-conesul-etapa-sao-francisco"
+    },
+    "fontes": [
+      "https://running.life/pt/event/circuito-de-corridas-conesul-etapa-sao-francisco"
+    ],
+    "lat": -29.5592,
+    "lng": -55.121,
+    "confirmado": true
+  },
+  {
+    "id": "desafio-coxilhas",
+    "modalidade": "corrida",
+    "nome": "Desafio das Coxilhas (Rústica de São Gabriel)",
+    "cidade": "São Gabriel - RS",
+    "local": "Ginásio São Gabriel",
+    "meses": [
+      4
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Rústica tradicional que abre a semana de aniversário de São Gabriel, pelas coxilhas da Terra dos Marechais.",
+      "es": "Carrera rústica tradicional que abre la semana de aniversario de São Gabriel, por las cuchillas de la Tierra de los Mariscales.",
+      "en": "A traditional road race that opens São Gabriel's anniversary week across the rolling hills of the Land of the Marshals."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.saogabriel.rs.gov.br/noticias/sao-gabriel-celebra-180-anos-com-programacao-especial-que-valoriza-historia-cultura-e-tradicao-ao-longo-de-2026"
+    },
+    "fontes": [
+      "https://www.saogabriel.rs.gov.br/noticias/sao-gabriel-celebra-180-anos-com-programacao-especial-que-valoriza-historia-cultura-e-tradicao-ao-longo-de-2026"
+    ],
+    "lat": -30.3342,
+    "lng": -54.3227,
+    "confirmado": true
+  },
+  {
+    "id": "ultra-12h-santo-angelo",
+    "modalidade": "corrida",
+    "nome": "Ultramaratona 12 Horas Cidade dos Anjos",
+    "cidade": "Santo Ângelo - RS",
+    "local": "Santo Ângelo",
+    "meses": [
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Ultramaratona por tempo, em que os atletas correm durante 12 horas na capital das Missões.",
+      "es": "Ultramaratón por tiempo en la que los atletas corren durante 12 horas en la capital de las Misiones.",
+      "en": "A timed ultramarathon in which runners cover as much distance as they can in 12 hours in the Missions capital."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://running.life/en/event/ultramaratona-12-horas-cidade-dos-anjos"
+    },
+    "fontes": [
+      "https://running.life/en/event/ultramaratona-12-horas-cidade-dos-anjos"
+    ],
+    "lat": -28.3,
+    "lng": -54.267,
+    "confirmado": true
+  },
+  {
+    "id": "salto-run",
+    "modalidade": "corrida",
+    "nome": "Campeonato Salto Run",
+    "cidade": "Salto (UY)",
+    "local": "Etapas em Salto",
+    "meses": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Circuito de corridas de rua em etapas na cidade de Salto, às margens do Rio Uruguai, com corredores uruguaios e argentinos.",
+      "es": "Circuito de carreras de calle por etapas en la ciudad de Salto, a orillas del río Uruguay, con corredores uruguayos y argentinos.",
+      "en": "A multi-stage road-running series in Salto on the Uruguay River, drawing Uruguayan and Argentine runners."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.diariocambio.com.uy/running-mas-de-170-corredores-desafiaron-el-frio-en-la-4a-fecha-del-campeonato-salto-run-2026"
+    },
+    "fontes": [
+      "https://www.diariocambio.com.uy/running-mas-de-170-corredores-desafiaron-el-frio-en-la-4a-fecha-del-campeonato-salto-run-2026"
+    ],
+    "lat": -31.3889,
+    "lng": -57.9609,
+    "confirmado": true
+  },
+  {
+    "id": "ciclotur-alegrete",
+    "modalidade": "pedal",
+    "nome": "Ciclotur MTB Alegrete",
+    "cidade": "Alegrete - RS",
+    "local": "Sítio Aqualar e estradas do interior",
+    "meses": [
+      5
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Passeio de cicloturismo em mountain bike de 31 km pelas estradas do interior alegretense, com café da manhã e medalha.",
+      "es": "Paseo de cicloturismo en bicicleta de montaña de 31 km por los caminos rurales de Alegrete, con desayuno y medalla.",
+      "en": "A 31 km mountain bike tour on Alegrete's rural roads, with breakfast and a finisher medal."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/alegrete-retoma-cicloturismo-com-evento-que-vai-reunir-atletas-da-regiao/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/alegrete-retoma-cicloturismo-com-evento-que-vai-reunir-atletas-da-regiao/"
+    ],
+    "lat": -29.7902,
+    "lng": -55.7949,
+    "confirmado": false
+  },
+  {
+    "id": "500-millas-norte",
+    "modalidade": "pedal",
+    "nome": "500 Millas del Norte",
+    "cidade": "Artigas (UY)",
+    "local": "Departamento de Artigas",
+    "meses": [
+      3,
+      4
+    ],
+    "proxima": "2027-03-24",
+    "desc": {
+      "pt": "Clássica do ciclismo de estrada uruguaio, disputada em etapas com chegadas em Artigas, cidade vizinha a Quaraí.",
+      "es": "Clásica del ciclismo de ruta uruguayo, disputada por etapas con llegadas en Artigas, ciudad vecina de Quaraí.",
+      "en": "A classic Uruguayan road cycling stage race finishing in Artigas, just across the river from Quaraí."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://elpueblodigital.uy/el-ciclismo-uruguayo-ya-tiene-su-calendario-para-la-temporada-2026-2027/"
+    },
+    "fontes": [
+      "https://elpueblodigital.uy/el-ciclismo-uruguayo-ya-tiene-su-calendario-para-la-temporada-2026-2027/"
+    ],
+    "lat": -30.6171,
+    "lng": -56.9373,
+    "confirmado": false
+  },
+  {
+    "id": "500-millas-master",
+    "modalidade": "pedal",
+    "nome": "500 Millas Máster",
+    "cidade": "Artigas (UY)",
+    "local": "Departamento de Artigas",
+    "meses": [
+      10,
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Versão para ciclistas veteranos da tradicional prova de estrada do norte uruguaio, com três dias de disputa em Artigas.",
+      "es": "Versión para ciclistas máster de la tradicional prueba de ruta del norte uruguayo, con tres días de competencia en Artigas.",
+      "en": "A masters edition of northern Uruguay's traditional road race, held over three days in Artigas."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://elpueblodigital.uy/el-ciclismo-uruguayo-ya-tiene-su-calendario-para-la-temporada-2026-2027/"
+    },
+    "fontes": [
+      "https://elpueblodigital.uy/el-ciclismo-uruguayo-ya-tiene-su-calendario-para-la-temporada-2026-2027/"
+    ],
+    "lat": -30.6171,
+    "lng": -56.9373,
+    "confirmado": true
+  },
+  {
+    "id": "semana-crioula-bage",
+    "modalidade": "campeira",
+    "nome": "Semana Crioula Internacional de Bagé",
+    "cidade": "Bagé - RS",
+    "local": "Parque da Associação Rural de Bagé",
+    "meses": [
+      3
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Um dos maiores eventos campeiros do Mercosul, com gineteadas, laço e provas tradicionais na capital da Campanha.",
+      "es": "Uno de los mayores eventos camperos del Mercosur, con jineteadas, pruebas de lazo y competencias tradicionales en la capital de la Campaña.",
+      "en": "One of the largest gaucho rodeo events in Mercosur, with bronc riding, roping and traditional contests in Bagé."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.agrolink.com.br/eventos/semana-crioula-internacional-2026"
+    },
+    "fontes": [
+      "https://www.agrolink.com.br/eventos/semana-crioula-internacional-2026"
+    ],
+    "lat": -31.3314,
+    "lng": -54.1063,
+    "confirmado": false
+  },
+  {
+    "id": "rodeio-mercosul",
+    "modalidade": "campeira",
+    "nome": "Rodeio Internacional do Mercosul",
+    "cidade": "São Gabriel - RS",
+    "local": "Parque de Exposições Assis Brasil",
+    "meses": [
+      4
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Rodeio crioulo com competidores de vários países do Mercosul, no aniversário de São Gabriel, com programação campeira, artística e cultural.",
+      "es": "Rodeo criollo con competidores de varios países del Mercosur, en el aniversario de São Gabriel, con programa campero, artístico y cultural.",
+      "en": "A gaucho rodeo with riders from across Mercosur, held for São Gabriel's anniversary with contests, music and culture."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.saogabriel.rs.gov.br/noticias/280-rodeio-internacional-do-mercosul-e-oficialmente-aberto-em-sao-gabriel"
+    },
+    "fontes": [
+      "https://www.saogabriel.rs.gov.br/noticias/280-rodeio-internacional-do-mercosul-e-oficialmente-aberto-em-sao-gabriel"
+    ],
+    "lat": -30.3468,
+    "lng": -54.3045,
+    "confirmado": true
+  },
+  {
+    "id": "campereada-livramento",
+    "modalidade": "campeira",
+    "nome": "Campereada Internacional de Sant'Ana do Livramento",
+    "cidade": "Santana do Livramento - RS",
+    "local": "Santana do Livramento",
+    "meses": [
+      4,
+      5
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Com mais de quatro décadas de história, é um dos maiores rodeios crioulos da fronteira com o Uruguai, com provas campeiras, bailes e shows.",
+      "es": "Con más de cuatro décadas de historia, es uno de los mayores rodeos criollos de la frontera con Uruguay, con pruebas camperas, bailes y espectáculos.",
+      "en": "Running for over four decades, it is one of the largest gaucho rodeos on the Uruguay border, with ranch contests, dances and concerts."
+    },
+    "link": {
+      "type": "instagram",
+      "url": "https://www.instagram.com/campereada_internacional/"
+    },
+    "fontes": [
+      "https://www.instagram.com/campereada_internacional/"
+    ],
+    "lat": -30.8894,
+    "lng": -55.5318,
+    "confirmado": true
+  },
+  {
+    "id": "rodeio-crioulo-alegrete",
+    "modalidade": "campeira",
+    "nome": "Rodeio Crioulo de Alegrete (Festival da Linguiça Campeira)",
+    "cidade": "Alegrete - RS",
+    "local": "Parque Dr. Lauro Dornelles",
+    "meses": [
+      4
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Gineteada com premiação em dinheiro, atração central do Festival da Linguiça Campeira, uma das maiores festas de Alegrete.",
+      "es": "Jineteada con premios en efectivo, atracción central del Festival de la Linguiça Campeira, una de las mayores fiestas de Alegrete.",
+      "en": "A bronc-riding rodeo with cash prizes, the centerpiece of the Campeira Sausage Festival, one of Alegrete's biggest events."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/tag/rodeio-crioulo-de-alegrete/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/tag/rodeio-crioulo-de-alegrete/"
+    ],
+    "lat": -29.791,
+    "lng": -55.7624,
+    "confirmado": true
+  },
+  {
+    "id": "espora-solidaria",
+    "modalidade": "campeira",
+    "nome": "Espora Solidária",
+    "cidade": "Quaraí - RS",
+    "local": "Sindicato Rural de Quaraí",
+    "meses": [
+      3
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Rodeio beneficente com paleteada, Doma de Ouro, gineteadas e laço, que já destinou mais de R$ 500 mil a entidades de Quaraí.",
+      "es": "Rodeo solidario con paleteada, Doma de Oro, jineteadas y lazo, que ya destinó más de R$ 500 mil a instituciones de Quaraí.",
+      "en": "A charity rodeo with paleteada, Doma de Ouro, bronc riding and roping that has raised over R$ 500,000 for Quaraí institutions."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://canaldocriador.com.br/geral/rodeio-solidario-quarai-12-edicao/"
+    },
+    "fontes": [
+      "https://canaldocriador.com.br/geral/rodeio-solidario-quarai-12-edicao/"
+    ],
+    "lat": -30.3818,
+    "lng": -56.4527,
+    "confirmado": true
+  },
+  {
+    "id": "cavalgada-chama-crioula",
+    "modalidade": "campeira",
+    "nome": "Cavalgada da Chama Crioula da 4ª Região Tradicionalista",
+    "cidade": "Alegrete - RS (chegada)",
+    "local": "Chegada ao CTG Oswaldo Aranha",
+    "meses": [
+      8,
+      9
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Cavalgada de vários dias em que cavalarianos da Fronteira Oeste conduzem a Chama Crioula até Alegrete para abrir os Festejos Farroupilhas.",
+      "es": "Cabalgata de varios días en la que jinetes de la Frontera Oeste llevan la Llama Criolla hasta Alegrete para abrir los Festejos Farroupilhas.",
+      "en": "A multi-day horseback ride in which riders from the western border carry the Gaucho Flame to Alegrete to open the Farroupilha festivities."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/depois-de-16-dias-de-cavalgada-integrantes-da-4a-rt-chegam-ao-ctg-oswaldo-aranha/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/depois-de-16-dias-de-cavalgada-integrantes-da-4a-rt-chegam-ao-ctg-oswaldo-aranha/"
+    ],
+    "lat": -29.7902,
+    "lng": -55.7949,
+    "confirmado": true
+  },
+  {
+    "id": "gp-gentil-carlesso",
+    "modalidade": "hipismo",
+    "nome": "GP Gentil Carlesso",
+    "cidade": "Alegrete - RS",
+    "local": "Jockey Club de Alegrete, Hipódromo Nilton Bruno Carlesso",
+    "meses": [
+      4,
+      5
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Tradicional carreira de cancha reta de 600 metros que reúne os melhores potros da região numa das maiores pistas retas do Brasil.",
+      "es": "Tradicional carrera de cancha recta de 600 metros que reúne a los mejores potros de la región en una de las mayores pistas rectas de Brasil.",
+      "en": "A traditional 600 m straight-track horse race featuring the region's top colts on one of Brazil's longest straight tracks."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/gp-gentil-carlesso-movimenta-o-turfe-em-alegrete-neste-fim-de-semana/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/gp-gentil-carlesso-movimenta-o-turfe-em-alegrete-neste-fim-de-semana/"
+    ],
+    "lat": -29.7914,
+    "lng": -55.759,
+    "confirmado": true
+  },
+  {
+    "id": "hipica-barao-cerro-largo",
+    "modalidade": "hipismo",
+    "nome": "Temporada Hípica Barão do Cerro Largo",
+    "cidade": "Alegrete - RS",
+    "local": "Centro Hípico José de Abreu (6º RCB)",
+    "meses": [
+      6
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Concurso de saltos com cavaleiros militares e civis de todo o estado, aberto ao público e gratuito, no regimento de cavalaria de Alegrete.",
+      "es": "Concurso de saltos con jinetes militares y civiles de todo el estado, abierto al público y gratuito, en el regimiento de caballería de Alegrete.",
+      "en": "A free, public show-jumping competition for military and civilian riders from across the state, held at Alegrete's cavalry regiment."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/temporada-hipica-barao-do-cerro-largo-movimenta-alegrete-e-consagra-campeoes-do-salto/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/temporada-hipica-barao-do-cerro-largo-movimenta-alegrete-e-consagra-campeoes-do-salto/"
+    ],
+    "lat": -29.7742,
+    "lng": -55.8133,
+    "confirmado": true
+  },
+  {
+    "id": "hipica-bage",
+    "modalidade": "hipismo",
+    "nome": "Temporada Hípica de Bagé",
+    "cidade": "Bagé - RS",
+    "local": "Círculo Militar de Bagé",
+    "meses": [
+      8
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Etapa da temporada hípica militar com concurso de saltos, atrações para a família e entrada gratuita.",
+      "es": "Etapa de la temporada hípica militar con concurso de saltos, atracciones para la familia y entrada gratuita.",
+      "en": "A stage of the military equestrian season with show jumping, family attractions and free entry."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://jornalcidade.net.br/esporte/bage-sedia-temporada-hipica-entre-os-dias-21-e-23/"
+    },
+    "fontes": [
+      "https://jornalcidade.net.br/esporte/bage-sedia-temporada-hipica-entre-os-dias-21-e-23/"
+    ],
+    "lat": -31.3185,
+    "lng": -54.1126,
+    "confirmado": true
+  },
+  {
+    "id": "copa-velocross",
+    "modalidade": "motor",
+    "nome": "Copa CT Velocross",
+    "cidade": "Alegrete - RS",
+    "local": "CT Velocross, Estrada dos Pinheiros, perto da BR-290",
+    "meses": [
+      7
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Competição de velocross com pilotos de várias cidades, um dos principais eventos de motociclismo off-road da região, com camping no local.",
+      "es": "Competencia de velocross con pilotos de varias ciudades, uno de los principales eventos de motociclismo off-road de la región, con camping en el lugar.",
+      "en": "A velocross motorcycle competition with riders from many towns, one of the region's main off-road events, with on-site camping."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/copa-ct-velocross-promete-fim-de-semana-de-velocidade-e-adrenalina-em-alegrete/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/copa-ct-velocross-promete-fim-de-semana-de-velocidade-e-adrenalina-em-alegrete/"
+    ],
+    "lat": -29.7902,
+    "lng": -55.7949,
+    "confirmado": false
+  },
+  {
+    "id": "festival-piava",
+    "modalidade": "pesca",
+    "nome": "Festival Trinacional da Piava",
+    "cidade": "Barra do Quaraí - RS",
+    "local": "Parque Beira Rio, encontro dos rios Quaraí e Uruguai",
+    "meses": [
+      3
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Torneio de pesca da piava no encontro dos rios Quaraí e Uruguai, com torneio infantil de pesque e solte, gastronomia, shows e integração entre Brasil, Uruguai e Argentina.",
+      "es": "Torneo de pesca de la boga en la confluencia de los ríos Cuareim y Uruguay, con torneo infantil de pesca con devolución, gastronomía, espectáculos e integración entre Brasil, Uruguay y Argentina.",
+      "en": "A piava fishing tournament where the Quaraí meets the Uruguay River, with a catch-and-release kids' contest, food, music and three-country integration."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://barradoquarai.rs.gov.br/noticia/visualizar/id/1044/?festival-trinacional-da-piava-2026.html="
+    },
+    "fontes": [
+      "https://barradoquarai.rs.gov.br/noticia/visualizar/id/1044/?festival-trinacional-da-piava-2026.html="
+    ],
+    "lat": -30.2089,
+    "lng": -57.5505,
+    "confirmado": true
+  },
+  {
+    "id": "regata-ecologica-ibirapuita",
+    "modalidade": "agua",
+    "nome": "Regata Ecológica do Rio Ibirapuitã",
+    "cidade": "Alegrete - RS",
+    "local": "Porto dos Aguateiros, Rio Ibirapuitã",
+    "meses": [
+      11
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Regata em que as equipes descem o Rio Ibirapuitã recolhendo lixo das margens, unindo esporte e educação ambiental. A 15ª edição reuniu 20 equipes.",
+      "es": "Regata en la que los equipos navegan el río Ibirapuitã recogiendo residuos de las orillas, uniendo deporte y educación ambiental. La 15ª edición reunió 20 equipos.",
+      "en": "A regatta in which teams travel the Ibirapuitã River collecting litter from its banks, combining sport and environmental care. The 15th edition drew 20 teams."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.alegretetudo.com.br/15a-regata-ecologica-reune-20-equipes-e-encontra-menos-lixo-nas-margens-do-rio-ibirapuita/"
+    },
+    "fontes": [
+      "https://www.alegretetudo.com.br/15a-regata-ecologica-reune-20-equipes-e-encontra-menos-lixo-nas-margens-do-rio-ibirapuita/"
+    ],
+    "lat": -29.7905,
+    "lng": -55.7924,
+    "confirmado": true
+  },
+  {
+    "id": "verao-areias-brancas",
+    "modalidade": "outro",
+    "nome": "Circuito Verão nas Areias Brancas",
+    "cidade": "Rosário do Sul - RS",
+    "local": "Praia das Areias Brancas, Rio Santa Maria",
+    "meses": [
+      1,
+      2,
+      3
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Torneios de beach soccer, vôlei e futevôlei na areia branca da praia de rio mais famosa da Fronteira Oeste.",
+      "es": "Torneos de fútbol playa, vóley y futvóley en la arena blanca de la playa de río más famosa de la Frontera Oeste.",
+      "en": "Beach soccer, volleyball and footvolley tournaments on the white sand of the western border's best-known river beach."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.rosariodosul.rs.gov.br/noticia/view/682/esporte-movimenta-rosario-do-sul-com-calendario-diversificado-no-primeiro-semestre-de-2026"
+    },
+    "fontes": [
+      "https://www.rosariodosul.rs.gov.br/noticia/view/682/esporte-movimenta-rosario-do-sul-com-calendario-diversificado-no-primeiro-semestre-de-2026"
+    ],
+    "lat": -30.255,
+    "lng": -54.9013,
+    "confirmado": true
+  },
+  {
+    "id": "seven-carnaval",
+    "modalidade": "outro",
+    "nome": "Seven del Carnaval (rugby)",
+    "cidade": "Paso de los Libres (AR)",
+    "local": "Club Náutico Libreño",
+    "meses": [
+      2
+    ],
+    "proxima": null,
+    "desc": {
+      "pt": "Torneio internacional de rugby seven com clubes da Argentina, do Brasil e do Uruguai, em frente a Uruguaiana.",
+      "es": "Torneo internacional de rugby seven con clubes de Argentina, Brasil y Uruguay, frente a Uruguaiana.",
+      "en": "An international rugby sevens tournament with clubs from Argentina, Brazil and Uruguay, just across from Uruguaiana."
+    },
+    "link": {
+      "type": "site",
+      "url": "https://www.diarioellibertador.com.ar/rotundo-exito-alcanzo-el-seven-de-carnaval-en-paso-de-los-libres/"
+    },
+    "fontes": [
+      "https://www.diarioellibertador.com.ar/rotundo-exito-alcanzo-el-seven-de-carnaval-en-paso-de-los-libres/"
+    ],
+    "lat": -29.7126,
+    "lng": -57.088,
+    "confirmado": true
+  }
+]
