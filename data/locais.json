@@ -190,8 +190,11 @@
       "es": "Cafetería y dulcería de Alegrete: cafés especiales, tortas, dulces finos y brunch.",
       "en": "Alegrete café and patisserie: specialty coffee, cakes, fine sweets and brunch."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Gaspar Martins, 275 - Centro",
+    "telefone": "+55 55 3421-3532",
     "instagram": "@_delicatti",
+    "lat": -29.783,
+    "lng": -55.7943,
     "tags": [
       "café",
       "doces",
@@ -225,11 +228,13 @@
       "es": "Cafetería para un espresso, snacks y una pausa en el centro.",
       "en": "Café for an espresso, snacks and a downtown break."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Vasco Alves, 87 - Centro",
+    "lat": -29.7841,
+    "lng": -55.7925,
     "tags": [
       "café"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "agua-na-boca",
@@ -240,12 +245,15 @@
       "es": "Cafés, helados y dulces, parada dulce para los días calurosos del Pampa.",
       "en": "Coffee, ice cream and sweets, a sweet stop for hot Pampa days."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Gaspar Martins, 93 - Centro",
+    "telefone": "+55 55 99706-5993",
+    "lat": -29.7835,
+    "lng": -55.7925,
     "tags": [
       "café",
       "sorvete"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "rosa-chiclete",
@@ -256,12 +264,15 @@
       "es": "Bombonería y café con bombones, dulces y cafés especiales.",
       "en": "Confectionery and café with chocolates, sweets and specialty coffee."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua dos Andradas, 166 - Centro",
+    "telefone": "+55 55 99980-0551",
+    "lat": -29.7863,
+    "lng": -55.796,
     "tags": [
       "café",
       "doces"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "hotel-cavera",
@@ -1000,14 +1011,14 @@
       "en": "Alegrete's postcard and scene of the 1923 battle, over the Ibirapuitã."
     },
     "endereco": "Rio Ibirapuitã, Bairro Ibirapuitã, Alegrete - RS",
-    "foto": "assets/img/ponte-ibirapuita.jpg",
     "lat": -29.7850313,
     "lng": -55.7745078,
     "tags": [
       "monumento",
       "história"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/ponte-ibirapuita.jpg"
   },
   {
     "id": "igreja-matriz",
@@ -1019,14 +1030,14 @@
       "en": "A 1919 Gothic-style church, an architectural landmark downtown."
     },
     "endereco": "Praça Getúlio Vargas - Centro",
-    "foto": "assets/img/igreja-matriz.jpg",
     "lat": -29.78345,
     "lng": -55.79035,
     "tags": [
       "igreja",
       "arquitetura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/igreja-matriz.jpg"
   },
   {
     "id": "estacao-ferroviaria",
@@ -1038,14 +1049,14 @@
       "en": "Century-old station home to the steam engine, a memory of the Pampa rails."
     },
     "endereco": "Largo João Modesto de Souza, Centro, Alegrete - RS",
-    "foto": "assets/img/estacao-ferroviaria.jpg",
     "lat": -29.7782394,
     "lng": -55.7886788,
     "tags": [
       "ferrovia",
       "história"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/estacao-ferroviaria.jpg"
   },
   {
     "id": "museu-oswaldo-aranha",
@@ -1113,12 +1124,15 @@
       "es": "Ambulatorio dedicado al seguimiento de gestantes de alto riesgo, reforzando la red materno-infantil del municipio.",
       "en": "Clinic dedicated to monitoring high-risk pregnancies, strengthening the town's maternal and child health network."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua General Sampaio, 88 - Vila Nova (complexo da Santa Casa de Alegrete)",
+    "telefone": "+55 55 3422-2888",
+    "lat": -29.7747,
+    "lng": -55.7914,
     "tags": [
       "materno-infantil",
       "gestantes"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "caps-alegrete",
@@ -1130,12 +1144,12 @@
       "en": "Public mental health care, with multidisciplinary support and therapeutic activities."
     },
     "endereco": "Praça Dr. Alexandre Lisboa, Cidade Alta, Alegrete - RS",
+    "lat": -29.7892338,
+    "lng": -55.7952586,
     "tags": [
       "saúde mental"
     ],
-    "confirmado": true,
-    "lat": -29.7892338,
-    "lng": -55.7952586
+    "confirmado": true
   },
   {
     "id": "esf-promorar",
@@ -1146,12 +1160,14 @@
       "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) que atiende el barrio y alrededores: consultas, vacunas y seguimiento.",
       "en": "Primary Care unit (Family Health Strategy) serving the neighborhood: appointments, vaccines and follow-up."
     },
-    "endereco": "Bairro Promorar - Alegrete",
+    "endereco": "Rua Aloísio Santos Morais, s/n - Promorar",
+    "lat": -29.7923,
+    "lng": -55.7704,
     "tags": [
       "atenção primária",
       "esf"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "esf-vera-cruz",
@@ -1162,12 +1178,14 @@
       "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) con consultas, vacunas y seguimiento de salud familiar.",
       "en": "Primary Care unit (Family Health Strategy) offering appointments, vaccines and family health follow-up."
     },
-    "endereco": "Bairro Vera Cruz - Alegrete",
+    "endereco": "Rua Maximino Marinho, 307 - Vera Cruz",
+    "lat": -29.7943,
+    "lng": -55.8064,
     "tags": [
       "atenção primária",
       "esf"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "esf-cidade-alta",
@@ -1178,12 +1196,14 @@
       "es": "Unidad de Atención Primaria (Estrategia Salud de la Familia) de referencia para los vecinos de la región.",
       "en": "Primary Care unit (Family Health Strategy) serving residents of the area."
     },
-    "endereco": "Bairro Cidade Alta - Alegrete",
+    "endereco": "Rua Bento Gonçalves, 592 - Cidade Alta",
+    "lat": -29.789,
+    "lng": -55.8014,
     "tags": [
       "atenção primária",
       "esf"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "esf-honorio-lemes",
@@ -1232,14 +1252,14 @@
     },
     "endereco": "RS-377, Km 27, Passo Novo, Alegrete - RS",
     "website": "https://www.iffarroupilha.edu.br/",
+    "lat": -29.709563,
+    "lng": -55.5284969,
     "tags": [
       "federal",
       "técnico",
       "agropecuária"
     ],
-    "confirmado": true,
-    "lat": -29.709563,
-    "lng": -55.5284969
+    "confirmado": true
   },
   {
     "id": "urcamp-alegrete",
@@ -1252,13 +1272,13 @@
     },
     "endereco": "Praça Getúlio Vargas, 47, Centro, Alegrete - RS",
     "website": "https://urcamp.edu.br/",
+    "lat": -29.7837654,
+    "lng": -55.7916665,
     "tags": [
       "comunitária",
       "graduação"
     ],
-    "confirmado": true,
-    "lat": -29.7837654,
-    "lng": -55.7916665
+    "confirmado": true
   },
   {
     "id": "pampatec",
@@ -1270,14 +1290,14 @@
       "en": "Innovation hub connecting university, companies and government, supporting startups and the region's technological development."
     },
     "endereco": "Av. Tiarajú, Bairro Ibirapuitã, Alegrete - RS",
+    "lat": -29.7937506,
+    "lng": -55.7633815,
     "tags": [
       "inovação",
       "startups",
       "tecnologia"
     ],
-    "confirmado": true,
-    "lat": -29.7937506,
-    "lng": -55.7633815
+    "confirmado": true
   },
   {
     "id": "casa-do-estudante-alegrete",
@@ -1288,19 +1308,19 @@
       "es": "Residencia estudantil que apoya a universitarios de fuera de la ciudad, fortaleciendo la permanencia y la vida académica en Alegrete.",
       "en": "Student housing that supports out-of-town university students, strengthening retention and academic life in Alegrete."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Avenida Tiarajú, 810 - Ibirapuitã (Campus Alegrete da Unipampa)",
+    "telefone": "+55 55 3421-8400",
+    "lat": -29.7958,
+    "lng": -55.7669,
     "tags": [
       "moradia",
       "universitários"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "parque-lauro-dornelles",
     "categoria": "evento_local",
-    "categorias": [
-      "natureza"
-    ],
     "nome": "Parque Dr. Lauro Dornelles",
     "descricao": {
       "pt": "Principal parque urbano e palco dos grandes eventos da cidade (Festival da Linguiça, Exposição Agropecuária e feiras), reunindo natureza, lazer e cultura num só lugar.",
@@ -1316,7 +1336,10 @@
       "lazer",
       "natureza"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "categorias": [
+      "natureza"
+    ]
   },
   {
     "id": "clube-caixeiral",
@@ -1327,13 +1350,16 @@
       "es": "Tradicional club social de la ciudad, escenario de bailes, graduaciones, cenas y eventos culturales durante el año.",
       "en": "A traditional social club, hosting balls, graduations, dinners and cultural events throughout the year."
     },
-    "endereco": "Centro - Alegrete",
+    "endereco": "Rua Gaspar Martins, 38 - Centro",
+    "telefone": "+55 55 3422-1052",
+    "lat": -29.7833,
+    "lng": -55.7919,
     "tags": [
       "clube",
       "bailes",
       "formaturas"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "sicredi-eventos",
@@ -1344,13 +1370,15 @@
       "es": "Espacio utilizado para ferias, encuentros y eventos corporativos y comunitarios en la ciudad.",
       "en": "A venue used for fairs, gatherings and corporate or community events in town."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Avenida Assis Brasil, 1395 - Cidade Alta",
+    "lat": -29.8012,
+    "lng": -55.8023,
     "tags": [
       "corporativo",
       "feiras",
       "encontros"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "cabanas-camping-cia",
@@ -1480,8 +1508,8 @@
     "endereco": "Rua Gaspar Martins, 55 - Centro",
     "telefone": "+55 55 3422-4700",
     "website": "https://imobiliariarima.com.br",
-    "lat": -29.783,
-    "lng": -55.794,
+    "lat": -29.7834,
+    "lng": -55.7921,
     "tags": [
       "aluguel",
       "venda",
@@ -1602,9 +1630,11 @@
       "es": "Agencia de viajes y turismo en el centro de Alegrete, con paquetes, pasajes aéreos e itinerarios a medida.",
       "en": "Travel agency in downtown Alegrete offering tour packages, flights and tailor-made itineraries."
     },
-    "endereco": "Rua Barão do Amazonas, 338",
+    "endereco": "Rua Barão do Amazonas, 338 - Centro",
     "telefone": "+55 55 99919-7722",
     "instagram": "@estacaoalegrete",
+    "lat": -29.7849,
+    "lng": -55.7864,
     "tags": [
       "turismo",
       "viagens"
@@ -1620,9 +1650,11 @@
       "es": "Agencia de turismo de Alegrete para viajes nacionales e internacionales, paquetes y excursiones.",
       "en": "Alegrete travel agency for domestic and international trips, packages and excursions."
     },
-    "endereco": "Rua Luís de Freitas, 32",
+    "endereco": "Rua Luiz de Freitas, 32 - Centro",
     "telefone": "+55 55 99964-1007",
     "instagram": "@givitur",
+    "lat": -29.7792,
+    "lng": -55.789,
     "tags": [
       "turismo",
       "viagens"
@@ -1638,9 +1670,11 @@
       "es": "Agencia de viajes con pasajes, paquetes de ocio y atención personalizada en Alegrete.",
       "en": "Travel agency with tickets, leisure packages and personalized service in Alegrete."
     },
-    "endereco": "Rua Gaspar Martins, 404",
+    "endereco": "Rua Gaspar Martins, 404 - Centro",
     "telefone": "+55 55 99963-3471",
     "instagram": "@vipturismoalegrete",
+    "lat": -29.7826,
+    "lng": -55.7956,
     "tags": [
       "turismo",
       "viagens"
@@ -1673,9 +1707,11 @@
       "es": "Agencia de viajes con paquetes por el Mercosur, pasajes y excursiones desde Alegrete.",
       "en": "Travel agency with Mercosur packages, tickets and excursions departing from Alegrete."
     },
-    "endereco": "Rua General Sampaio, 152",
+    "endereco": "Rua General Sampaio, 152 A - Centro",
     "telefone": "+55 55 3422-6015",
     "instagram": "@mercosulviagens2021",
+    "lat": -29.7755,
+    "lng": -55.791,
     "tags": [
       "turismo",
       "viagens"
@@ -1691,9 +1727,11 @@
       "es": "Agencia de turismo con guía acreditado en Cadastur (nº 21.406009.49-3), especializada en excursiones para conciertos, viajes turísticos y concursos públicos, con seguridad, comodidad y organización en cada itinerario.",
       "en": "Travel agency with a Cadastur-accredited guide (no. 21.406009.49-3), specializing in excursions to concerts, sightseeing trips and public-exam travel, with safety, comfort and organization on every route."
     },
-    "endereco": "Rua João Pedro Nunes da Silveira, 317",
+    "endereco": "Rua João Pedro Nunes da Silveira, 317 - Nossa Senhora da Conceição Aparecida",
     "telefone": "+55 55 99649-6647",
     "instagram": "@rafaelpedrosoexcursoes",
+    "lat": -29.8016,
+    "lng": -55.7415,
     "tags": [
       "turismo",
       "viagens",
@@ -1710,8 +1748,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Rua Francisco Pesce Padula, 407",
+    "endereco": "Rua Francisco Pesce Padula, 407 - Dr. Romário Araújo de Oliveira",
     "telefone": "+55 55 3421-3461",
+    "lat": -29.8077,
+    "lng": -55.7537,
     "tags": [
       "linguica",
       "carnes"
@@ -1727,8 +1767,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Rua Coronel Antônio de Freitas Vale, 392",
-    "telefone": "+55 55 99626-1903",
+    "endereco": "Rua Coronel Antônio Freitas Valle, 392 - Progresso",
+    "telefone": "+55 55 3422-6865",
+    "lat": -29.8,
+    "lng": -55.8136,
     "tags": [
       "linguica",
       "carnes"
@@ -1744,8 +1786,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Rua Simplício Jaques, 816",
+    "endereco": "Rua Simplício Jacques, 816 - Vila Nova",
     "telefone": "+55 55 3422-6058",
+    "lat": -29.7754,
+    "lng": -55.7906,
     "tags": [
       "linguica",
       "carnes"
@@ -1761,8 +1805,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Ibicuí, 178 · e Av. Assis Brasil, 869",
-    "telefone": "+55 55 99621-4904",
+    "endereco": "Avenida Ibicuí, 178 - Ibirapuitã",
+    "telefone": "+55 55 3422-0005",
+    "lat": -29.7853,
+    "lng": -55.7716,
     "tags": [
       "linguica",
       "carnes"
@@ -1778,8 +1824,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Rua Bento Manoel, 189",
+    "endereco": "Rua Bento Manoel, 189 - Centro",
     "telefone": "+55 55 3422-2929",
+    "lat": -29.7984,
+    "lng": -55.8035,
     "tags": [
       "linguica",
       "carnes"
@@ -1795,8 +1843,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 3393",
-    "telefone": "+55 55 3422-4629",
+    "endereco": "Rua Gaspar Martins, 528 - Centro",
+    "telefone": "+55 55 3422-3060",
+    "lat": -29.7821,
+    "lng": -55.7968,
     "tags": [
       "linguica",
       "carnes"
@@ -1812,8 +1862,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Assis Brasil, 469",
+    "endereco": "Avenida Assis Brasil, 469 - Centro",
     "telefone": "+55 55 99948-2434",
+    "lat": -29.7929,
+    "lng": -55.7998,
     "tags": [
       "linguica",
       "carnes"
@@ -1829,8 +1881,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Tiaraju, 2310",
+    "endereco": "Avenida Tiarajú, 2310 - Ibirapuitã",
     "telefone": "+55 55 3426-3084",
+    "lat": -29.7979,
+    "lng": -55.7566,
     "tags": [
       "linguica",
       "carnes"
@@ -1846,8 +1900,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 3393",
+    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 3393 - Centro",
     "telefone": "+55 55 3422-4629",
+    "lat": -29.8012,
+    "lng": -55.7981,
     "tags": [
       "linguica",
       "carnes"
@@ -1863,8 +1919,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Joaquim Pahim, 3465",
+    "endereco": "Avenida Joaquim Pahim, 3465 - Balneário Caverá",
     "telefone": "+55 55 99920-3765",
+    "lat": -29.816,
+    "lng": -55.768,
     "tags": [
       "linguica",
       "carnes"
@@ -1880,8 +1938,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Avenida Ibicuí, 331 · e R. Álvaro Ignácio de Medeiros, 483",
+    "endereco": "Avenida Ibicuí, 331 - Ibirapuitã",
     "telefone": "+55 55 3422-8767",
+    "lat": -29.7855,
+    "lng": -55.7707,
     "tags": [
       "linguica",
       "carnes"
@@ -1897,8 +1957,10 @@
       "es": "Agroindustria y casa de carnes de Alegrete, productora de la tradicional linguiça campera, patrimonio del sabor gaucho.",
       "en": "Alegrete meat producer crafting the traditional 'linguiça campeira' country sausage, a hallmark of gaúcho flavor."
     },
-    "endereco": "Rua Coronel Antônio de Freitas Valle, 392",
-    "telefone": "+55 55 99626-1903",
+    "endereco": "Rua Coronel Antônio Freitas Valle, 392 - Progresso",
+    "telefone": "+55 55 3422-6865",
+    "lat": -29.8,
+    "lng": -55.8136,
     "tags": [
       "linguica",
       "carnes"
@@ -1914,8 +1976,10 @@
       "es": "CTG Aconchego dos Caranchos mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Aconchego dos Caranchos keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Avenida Major João Cezimbra Jaques, 371",
+    "endereco": "Rua Major João Cezimbra Jaques, 371 - Assunção",
     "telefone": "+55 55 3422-5533",
+    "lat": -29.8011,
+    "lng": -55.7956,
     "tags": [
       "tradicao",
       "ctg",
@@ -1932,8 +1996,9 @@
       "es": "CTG Capela Queimada mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Capela Queimada keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Irmãos Timbaúva, s/n",
-    "telefone": "+55 55 3422-5533",
+    "endereco": "Rua Irmãos Timbaúva, s/n - Ibirapuitã",
+    "lat": -29.7884,
+    "lng": -55.7737,
     "tags": [
       "tradicao",
       "ctg",
@@ -1950,8 +2015,11 @@
       "es": "CTG Farroupilha mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Farroupilha keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Avenida Eurípedes Brasil Milano, 509",
+    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 509 - Centro",
     "telefone": "+55 55 3422-3388",
+    "website": "http://ctgfarroupilha.com.br/",
+    "lat": -29.7873,
+    "lng": -55.779,
     "tags": [
       "tradicao",
       "ctg",
@@ -1968,8 +2036,10 @@
       "es": "CTG Honório Lemes mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Honório Lemes keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Avenida Caverá, 136",
+    "endereco": "Avenida Caverá, 136 - Ibirapuitã",
     "telefone": "+55 55 99932-9192",
+    "lat": -29.7894,
+    "lng": -55.7697,
     "tags": [
       "tradicao",
       "ctg",
@@ -1986,7 +2056,10 @@
       "es": "CTG Oswaldo Aranha mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Oswaldo Aranha keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rodovia Osvaldo Aranha",
+    "endereco": "Durasnal, 3º Subdistrito - Zona Rural",
+    "telefone": "+55 55 99943-2966",
+    "lat": -29.8529,
+    "lng": -55.6003,
     "tags": [
       "tradicao",
       "ctg",
@@ -2003,8 +2076,10 @@
       "es": "CTG Vaqueanos da Fronteira mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "CTG Vaqueanos da Fronteira keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Bento Manoel, 1405",
+    "endereco": "Rua Bento Manoel, 1405 - Cidade Alta",
     "telefone": "+55 55 99908-1909",
+    "lat": -29.7877,
+    "lng": -55.8001,
     "tags": [
       "tradicao",
       "ctg",
@@ -2021,8 +2096,10 @@
       "es": "DTG Juventude mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "DTG Juventude keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Irmãos Timbaúva, s/n",
-    "telefone": "+55 55 3422-5533",
+    "endereco": "Rua Planalto, 420 - Saudade",
+    "telefone": "+55 55 3422-2522",
+    "lat": -29.8026,
+    "lng": -55.8074,
     "tags": [
       "tradicao",
       "ctg",
@@ -2039,7 +2116,10 @@
       "es": "GN Ibirapuitã mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "GN Ibirapuitã keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Armando Grillo, 88",
+    "endereco": "Rua Armando Grillo, 99 - Joaquim Fonseca Milano",
+    "telefone": "+55 55 99996-8532",
+    "lat": -29.787,
+    "lng": -55.8059,
     "tags": [
       "tradicao",
       "ctg",
@@ -2056,7 +2136,10 @@
       "es": "GT Os Tauras mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "GT Os Tauras keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Constantino da Costa Leite, 210",
+    "endereco": "Rua Constantino da Costa Leite, 210 - Airton Senna",
+    "telefone": "+55 55 99920-1979",
+    "lat": -29.802,
+    "lng": -55.7697,
     "tags": [
       "tradicao",
       "ctg",
@@ -2073,7 +2156,9 @@
       "es": "GT Reponte de Laçadores mantiene viva la cultura campera de Alegrete, danzas, jineteadas, mate y la tradición farroupilha.",
       "en": "GT Reponte de Laçadores keeps Alegrete's gaúcho heritage alive, folk dances, rodeos, chimarrão and Farroupilha tradition."
     },
-    "endereco": "Rua Coronel Antonio Freitas Valle, 877",
+    "endereco": "Rua Coronel Antônio Freitas Valle, 877 - Progresso",
+    "lat": -29.7991,
+    "lng": -55.8146,
     "tags": [
       "tradicao",
       "ctg",
@@ -2092,6 +2177,8 @@
     },
     "endereco": "Avenida Assis Brasil, 180 - Centro",
     "telefone": "+55 55 3422-1757",
+    "lat": -29.7904,
+    "lng": -55.799,
     "tags": [
       "pilchas",
       "artigos gauchos",
@@ -2108,9 +2195,12 @@
       "es": "Casa de artículos camperos con botas, bombachas, guayacas, sombreros, lazos, espuelas, frenos, cinchas, bajeras y aperos completos.",
       "en": "Country-gear shop with boots, bombachas, guaiacas, hats, lassos, spurs, bits, cinches, saddle pads and full horse tack."
     },
-    "endereco": "Rua Venâncio Aires, 440",
+    "endereco": "Rua Vasco Alves, 220, sala 105 - Centro",
     "telefone": "+55 55 3422-1046",
     "website": "https://bolichaodogaucho.blogspot.com/",
+    "instagram": "@bolichaodogaucho",
+    "lat": -29.7837,
+    "lng": -55.7938,
     "tags": [
       "artigos campeiros",
       "arreios",
@@ -2130,6 +2220,8 @@
     "endereco": "Rua dos Andradas, 28 - Centro",
     "telefone": "+55 55 99610-9912",
     "instagram": "@lojabaitachao",
+    "lat": -29.7875,
+    "lng": -55.7964,
     "tags": [
       "moda gaucha",
       "pilchas",
@@ -2146,8 +2238,10 @@
       "es": "Correaría tradicional de Alegrete: fabricación de botas, bastos, caronas, tiradores y aperos en cuero, además de arreglo de artículos camperos.",
       "en": "Traditional leather workshop in Alegrete: handmade boots, saddle trees, saddle pads, tiradores and leather tack, plus repairs of country gear."
     },
-    "endereco": "Rua Professor Eduardo Faraco, 392 - Cidade Alta",
-    "telefone": "+55 55 99987-9369",
+    "endereco": "Rua Doutor Eduardo Faraco, 394 - Cidade Alta",
+    "telefone": "+55 55 3422-3647",
+    "lat": -29.8014,
+    "lng": -55.7996,
     "tags": [
       "correaria",
       "couro",
@@ -2164,31 +2258,16 @@
       "es": "Tienda de artículos gauchos y artesanía con pilchas, bombachas, sombreros, mates y regalos regionales; con sucursal en la Rua dos Andradas.",
       "en": "Gaúcho goods and handicraft store with pilchas, bombachas, hats, mate sets and regional gifts; branch on Rua dos Andradas."
     },
-    "endereco": "Rua Duque de Caxias, 1895 - Centro",
-    "telefone": "+55 55 3412-5130",
+    "endereco": "Avenida Doutor Eurípedes Brasil Milano, 2055 - Centro",
+    "telefone": "+55 55 3422-4202",
+    "lat": -29.7902,
+    "lng": -55.7939,
     "tags": [
       "artigos gauchos",
       "artesanato",
       "pilchas"
     ],
     "confirmado": true
-  },
-  {
-    "id": "the-house-of-the-gaucho",
-    "categoria": "lojagaucha",
-    "nome": "The House of the Gaucho",
-    "descricao": {
-      "pt": "Loja de vestuário e artigos gaúchos em Alegrete, com pilchas e indumentária campeira para tradicionalistas e visitantes.",
-      "es": "Tienda de ropa y artículos gauchos en Alegrete, con pilchas e indumentaria campera para tradicionalistas y visitantes.",
-      "en": "Clothing and gaúcho-goods store in Alegrete, offering pilchas and country wear for traditionalists and visitors."
-    },
-    "endereco": "Alegrete - RS",
-    "tags": [
-      "artigos gauchos",
-      "vestuario",
-      "pilchas"
-    ],
-    "confirmado": false
   },
   {
     "id": "padaria-do-nero",
@@ -2200,12 +2279,15 @@
       "en": "Home of the legendary bolacha do Nero, the toasted biscuit that has been an Alegrete icon since 1972. The tradition is kept alive by former bakers, with breads, cucas and the country recipe that won over the region."
     },
     "endereco": "Rua dos Andradas, 217 - Centro",
+    "telefone": "+55 55 99707-4964",
+    "lat": -29.7858,
+    "lng": -55.7959,
     "tags": [
       "padaria",
       "bolacha do nero",
       "tradicao"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "padaria-rosariense",
@@ -2218,6 +2300,8 @@
     },
     "endereco": "Avenida Assis Brasil, 810 - Centro",
     "telefone": "+55 55 3422-3856",
+    "lat": -29.7959,
+    "lng": -55.8008,
     "tags": [
       "padaria",
       "confeitaria",
@@ -2234,8 +2318,11 @@
       "es": "Panadería de barrio con pan caliente todos los días, cucas, dulces y salados para el desayuno y la merienda del alegretense.",
       "en": "Neighborhood bakery with fresh bread daily, cucas, sweets and savory snacks for breakfast and afternoon coffee in Alegrete."
     },
-    "endereco": "Rua Ícaro Ferreira Costa, 296",
+    "endereco": "Rua Ícaro Ferreira da Costa, 296 - Jardim Planalto",
     "telefone": "+55 55 3422-3895",
+    "instagram": "@padariaalegretense",
+    "lat": -29.8074,
+    "lng": -55.8116,
     "tags": [
       "padaria",
       "pao",
@@ -2253,7 +2340,10 @@
       "en": "Downtown bakery and confectionery with breads, cakes, pies, fine sweets and freshly made savory snacks for any occasion."
     },
     "endereco": "Rua General Sampaio, 131 - Centro",
+    "telefone": "+55 55 3421-1055",
     "instagram": "@padariacantodoce",
+    "lat": -29.7754,
+    "lng": -55.7908,
     "tags": [
       "padaria",
       "confeitaria",
@@ -2270,7 +2360,10 @@
       "es": "Panadería de la Vila Nova con pan fresco, cucas, snacks y dulces caseros, atendiendo al barrio con sabor de casa.",
       "en": "Vila Nova bakery with fresh bread, cucas, snacks and homemade sweets, serving the neighborhood with a homemade taste."
     },
-    "endereco": "Rua Simplício Jaques, 690 - Vila Nova",
+    "endereco": "Rua Simplício Jacques, 690 - Vila Nova",
+    "telefone": "+55 55 3426-2906",
+    "lat": -29.7757,
+    "lng": -55.7896,
     "tags": [
       "padaria",
       "pao",
@@ -2324,15 +2417,16 @@
       "es": "Panadería y confitería con panes, salados, dulces y café fresco.",
       "en": "Bakery and patisserie with breads, savory snacks, sweets and fresh coffee."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Avenida Assis Brasil, 810 - Centro",
+    "telefone": "+55 55 3422-3856",
     "instagram": "@padariarosariense",
-    "lat": -29.7848,
-    "lng": -55.7896,
+    "lat": -29.7959,
+    "lng": -55.8008,
     "tags": [
       "padaria",
       "doces"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "braseiro-parrilla",
@@ -2485,22 +2579,6 @@
     "confirmado": false
   },
   {
-    "id": "cabanas-alegrete",
-    "categoria": "camping",
-    "nome": "Cabanas Alegrete",
-    "descricao": {
-      "pt": "Cabanas para temporada e finais de semana; reservas e contato pelo Instagram.",
-      "es": "Cabañas para temporada y fines de semana; reservas y contacto por Instagram.",
-      "en": "Cabins for seasons and weekends; booking and contact via Instagram."
-    },
-    "endereco": "Alegrete - RS",
-    "instagram": "@cabanasalegrete",
-    "tags": [
-      "cabanas"
-    ],
-    "confirmado": false
-  },
-  {
     "id": "portal-das-aguas",
     "categoria": "camping",
     "nome": "Portal das Águas",
@@ -2509,13 +2587,16 @@
       "es": "Espacio de ocio y hospedaje junto al agua, ideal para descanso en familia.",
       "en": "Leisure and lodging spot by the water, ideal for a family getaway."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Interior do município, Inhanduí (Estrada Municipal Maneco Bicca)",
+    "telefone": "+55 55 99974-1029",
     "instagram": "@portal.das.aguas",
+    "lat": -29.7446,
+    "lng": -55.9359,
     "tags": [
       "natureza",
       "lazer"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "circuito-mw",
@@ -2526,14 +2607,16 @@
       "es": "Circuito de carreras de calle que reúne atletas de la región en varias etapas.",
       "en": "Road-running circuit gathering regional athletes across several stages."
     },
-    "endereco": "Alegrete - RS",
-    "instagram": "@circuitomwperformance",
+    "endereco": "Parque Rui Ramos (Praça dos Patinhos), Avenida Eurípedes Brasil Milano - Centro",
     "website": "https://www.circuitomw.com.br",
+    "instagram": "@circuitomwperformance",
+    "lat": -29.7852,
+    "lng": -55.7779,
     "tags": [
       "corrida",
       "evento"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "torneio-padel",
@@ -2544,13 +2627,15 @@
       "es": "Torneo internacional de pádel organizado por Match Point, reuniendo parejas de la frontera.",
       "en": "International padel tournament organized by Match Point, gathering pairs from the border."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Maurício Cardoso, 1184 - Cidade Alta",
     "instagram": "@padelmatchpoint",
+    "lat": -29.7996,
+    "lng": -55.8005,
     "tags": [
       "padel",
       "torneio"
     ],
-    "confirmado": false
+    "confirmado": true
   },
   {
     "id": "gruta-fatima-nova-esperanca",
@@ -2634,12 +2719,16 @@
       "es": "Club de tiro deportivo con polígono, entrenamientos y competencias para practicantes.",
       "en": "Sport-shooting club with a range, training and competitions for enthusiasts."
     },
-    "endereco": "Alegrete - RS",
+    "endereco": "Rua Joaquim Antônio, 458 - Centro",
+    "telefone": "+55 55 3422-7607",
     "website": "https://www.clubedetiroparceria.com.br",
+    "instagram": "@clubedetiroparceria",
+    "lat": -29.7839,
+    "lng": -55.7839,
     "tags": [
       "tiro esportivo",
       "clube"
     ],
-    "confirmado": false
+    "confirmado": true
   }
 ]
