@@ -3,6 +3,16 @@
    ============================================================ */
 window.ALEGRETE = window.ALEGRETE || { lang: 'pt', t: {} };
 const SUPPORTED_LANGS = ['pt', 'es', 'en'];
+// Versão dos arquivos (vem do ?v= do próprio app.js no HTML). Ao publicar mudanças,
+// troque o ?v= nas páginas para o navegador baixar os arquivos novos em vez do cache.
+const ASSET_V = (() => {
+  try {
+    return new URL(document.currentScript.src).searchParams.get('v') || '';
+  } catch (e) {
+    return '';
+  }
+})();
+const withV = (url) => (ASSET_V ? `${url}?v=${ASSET_V}` : url);
 
 /* ---- Helpers ---- */
 function refreshIcons() {
@@ -31,7 +41,7 @@ function detectLang() {
 async function loadLang(lang) {
   let dict = {};
   try {
-    const res = await fetch(`i18n/ui.${lang}.json`);
+    const res = await fetch(withV(`i18n/ui.${lang}.json`));
     dict = await res.json();
   } catch (e) {
     console.warn('i18n indisponível para', lang, e);
@@ -92,7 +102,7 @@ function initBurger() {
 }
 
 /* ---- Navigation: grupos com lista suspensa (desktop) ---- */
-const DESKTOP_NAV = window.matchMedia('(min-width: 981px)');
+const DESKTOP_NAV = window.matchMedia('(min-width: 1181px)');
 
 function closeNavGroups(except) {
   document.querySelectorAll('.nav-group.open').forEach((g) => {
@@ -192,8 +202,8 @@ function initReveal() {
 /* ---- Boot ---- */
 document.addEventListener('DOMContentLoaded', async () => {
   await Promise.all([
-    injectPartial('header-slot', 'components/header.html'),
-    injectPartial('footer-slot', 'components/footer.html'),
+    injectPartial('header-slot', withV('components/header.html')),
+    injectPartial('footer-slot', withV('components/footer.html')),
   ]);
   initHeaderBehaviour();
   await loadLang(detectLang());

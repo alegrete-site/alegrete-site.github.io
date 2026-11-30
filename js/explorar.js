@@ -182,9 +182,8 @@
     if (!p.marker || !state.map) return;
     state.map.setView([p.lat, p.lng], 16);
     p.marker.openPopup();
-    if (window.matchMedia('(max-width: 880px)').matches) {
-      document.getElementById('exploreMap').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
+    // o mapa fica acima da lista: volta até ele para mostrar o lugar escolhido
+    document.getElementById('exploreMap').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 
   /* ---- Lista de resultados ---- */

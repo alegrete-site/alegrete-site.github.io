@@ -14,22 +14,21 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/styles.css?v=20261129b" />
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-  <script src="js/app.js" defer></script>
-  <script src="js/content.js" defer></script>
-  <script src="js/explorar.js" defer></script>
+  <script src="js/app.js?v=20261129b" defer></script>
+  <script src="js/content.js?v=20261129b" defer></script>
+  <script src="js/explorar.js?v=20261129b" defer></script>
 </head>
 <body>
   <div id="header-slot"></div>
 
   <main>
-    <section class="page-hero">
+    <section class="page-hero page-hero--compact">
       <div class="wrap">
         <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_explore">Explorar</span></div>
         <h1 data-i18n="explore_title">Explorar Alegrete</h1>
-        <p class="lead" data-i18n="explore_lead">Encontre qualquer lugar ou página do site: busque por nome, tipo ou endereço e veja tudo no mapa.</p>
         <div class="explore-search" role="search">
           <label class="visually-hidden" for="exploreSearch" data-i18n="explore_search_label">Buscar no site</label>
           <i data-lucide="search" aria-hidden="true"></i>
@@ -38,23 +37,22 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="explore-top">
       <div class="wrap">
+        <div class="filter-bar" id="exploreFilter" role="group" aria-label="Filtrar por tema"></div>
         <div class="explore-pages" id="explorePages" hidden>
           <h2 data-i18n="explore_pages_h">Páginas encontradas</h2>
           <ul></ul>
         </div>
+        <div class="map-shell explore-map"><div id="exploreMap" class="leaflet-map"></div></div>
+      </div>
+    </section>
 
-        <div class="filter-bar" id="exploreFilter" role="group" aria-label="Filtrar por tema"></div>
-
-        <div class="explore-layout">
-          <div class="explore-results">
-            <p class="explore-count" id="exploreCount" aria-live="polite"></p>
-            <p class="muted" id="exploreNone" hidden data-i18n="explore_none">Nada encontrado. Tente outra palavra.</p>
-            <ul class="explore-list" id="exploreList"></ul>
-          </div>
-          <div class="map-shell explore-map"><div id="exploreMap" class="leaflet-map"></div></div>
-        </div>
+    <section class="section explore-results">
+      <div class="wrap">
+        <p class="explore-count" id="exploreCount" aria-live="polite"></p>
+        <p class="muted" id="exploreNone" hidden data-i18n="explore_none">Nada encontrado. Tente outra palavra.</p>
+        <ul class="explore-list" id="exploreList"></ul>
       </div>
     </section>
 
