@@ -223,7 +223,7 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-link--explore svg { width: 16px; height: 16px; }
 /* Explorar em destaque: botão preenchido no topo */
-.nav-link--explore { background: var(--navy); color: #fff; padding: 8px 15px; border-radius: 999px; margin-left: 6px; }
+.nav-link--explore { background: var(--navy); color: #fff; padding: 8px 15px; border-radius: 999px; margin-right: 6px; }
 .nav-link--explore:hover, .nav-link--explore.active { background: var(--red); color: #fff; }
 .nav-link--explore.active::after { display: none; }
 .explore-quick { display: none; width: 40px; height: 40px; border-radius: 50%; place-items: center; background: var(--navy); color: #fff; }
@@ -261,7 +261,7 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 1180px) {
   .burger { display: inline-flex; }
   .explore-quick { display: grid; }
-  .nav-link--explore { margin-left: 0; align-self: flex-start; }
+  .nav-link--explore { margin-right: 0; grid-column: 1 / -1; justify-self: start; }
   /* no celular, o mesmo menu vira o painel do botão, com todas as listas abertas */
   .nav {
     position: fixed; inset: var(--header-h) 0 auto 0; z-index: 99; display: none;
