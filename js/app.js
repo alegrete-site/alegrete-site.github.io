@@ -100,43 +100,15 @@ function initHeaderBehaviour() {
     );
   }
 
-  // Active nav highlight (top links, dropdown items and their group button)
+  // Active nav highlight: exact page, or a related page listed in data-pages
   const page = location.pathname.split('/').pop() || 'index.html';
   document.querySelectorAll('.nav a, .mobile-nav a').forEach((a) => {
-    if (a.getAttribute('href') !== page) return;
+    const exact = a.getAttribute('href') === page;
+    const related = (a.dataset.pages || '').split(' ').includes(page);
+    if (!exact && !related) return;
     a.classList.add('active');
-    a.setAttribute('aria-current', 'page');
-    const group = a.closest('.nav-group');
-    if (group) group.querySelector('.nav-toggle').classList.add('active');
+    if (exact) a.setAttribute('aria-current', 'page');
   });
-
-  // Desktop dropdown menus (hover opening is handled in CSS)
-  const initNavDropdowns = () => {
-    const groups = [...document.querySelectorAll('.nav-group')];
-    const setOpen = (group, open) => {
-      group.classList.toggle('open', open);
-      group.querySelector('.nav-toggle').setAttribute('aria-expanded', String(open));
-    };
-    const closeAll = (except) => groups.forEach((g) => g !== except && setOpen(g, false));
-
-    groups.forEach((group) => {
-      group.querySelector('.nav-toggle').addEventListener('click', () => {
-        const open = !group.classList.contains('open');
-        closeAll(group);
-        setOpen(group, open);
-      });
-      group.addEventListener('focusout', (e) => {
-        if (!group.contains(e.relatedTarget)) setOpen(group, false);
-      });
-    });
-
-    document.addEventListener('click', (e) => e.target.closest('.nav-group') || closeAll());
-    document.addEventListener('keydown', (e) => {
-      const open = e.key === 'Escape' && groups.find((g) => g.classList.contains('open'));
-      if (open) { setOpen(open, false); open.querySelector('.nav-toggle').focus(); }
-    });
-  };
-  initNavDropdowns();
 
   // Language switch buttons
   document.querySelectorAll('.lang-switch button').forEach((b) =>
