@@ -41,7 +41,8 @@
     { id: 'cultura', key: 'explore_f_culture', cats: ['atracao', 'cultura', 'ctg', 'lojagaucha', 'evento_local'] },
     { id: 'vinhos', key: 'explore_f_wine', cats: ['vinicola', 'azeite'] },
     { id: 'saude', key: 'explore_f_health', cats: ['hospital', 'upa', 'posto', 'ambulatorio'] },
-    { id: 'estudar', key: 'explore_f_study', cats: ['universidade', 'pesquisa', 'estudante', 'imobiliaria'] },
+    { id: 'estudar', key: 'explore_f_study', cats: ['universidade', 'pesquisa', 'estudante'] },
+    { id: 'morar', key: 'explore_f_home', cats: ['imobiliaria'] },
     { id: 'viagem', key: 'explore_f_travel', cats: ['agencia', 'freeshop'] },
   ];
 
