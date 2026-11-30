@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explorar Alegrete · mapa e busca | Um baita destino</title>
+  <meta name="description" content="Mapa interativo de Alegrete com busca: encontre restaurantes, hotéis, atrativos, trilhas, vinícolas, serviços de saúde e todas as páginas do site em um só lugar." />
+  <meta property="og:title" content="Explorar Alegrete: mapa interativo e busca" />
+  <meta property="og:description" content="Todos os lugares e páginas do portal de Alegrete em um mapa com busca." />
+  <meta property="og:image" content="assets/img/portico.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/content.js" defer></script>
+  <script src="js/explorar.js" defer></script>
+</head>
+<body>
+  <div id="header-slot"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="breadcrumb"><a href="index.html" data-i18n="nav_home">Início</a> · <span data-i18n="nav_explore">Explorar</span></div>
+        <h1 data-i18n="explore_title">Explorar Alegrete</h1>
+        <p class="lead" data-i18n="explore_lead">Encontre qualquer lugar ou página do site: busque por nome, tipo ou endereço e veja tudo no mapa.</p>
+        <div class="explore-search" role="search">
+          <label class="visually-hidden" for="exploreSearch" data-i18n="explore_search_label">Buscar no site</label>
+          <i data-lucide="search" aria-hidden="true"></i>
+          <input type="search" id="exploreSearch" name="q" autocomplete="off" data-i18n-attr="placeholder:explore_search_ph" placeholder="Ex.: churrasco, hotel, vinícola, trilha, saúde" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="explore-pages" id="explorePages" hidden>
+          <h2 data-i18n="explore_pages_h">Páginas encontradas</h2>
+          <ul></ul>
+        </div>
+
+        <div class="filter-bar" id="exploreFilter" role="group" aria-label="Filtrar por tema"></div>
+
+        <div class="explore-layout">
+          <div class="explore-results">
+            <p class="explore-count" id="exploreCount" aria-live="polite"></p>
+            <p class="muted" id="exploreNone" hidden data-i18n="explore_none">Nada encontrado. Tente outra palavra.</p>
+            <ul class="explore-list" id="exploreList"></ul>
+          </div>
+          <div class="map-shell explore-map"><div id="exploreMap" class="leaflet-map"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper2" id="todas-as-paginas">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="explore_sitemap_pre">Mapa do site</span>
+          <h2 data-i18n="explore_sitemap_h">Todas as páginas</h2>
+          <p data-i18n="explore_sitemap_p">O site inteiro em um só lugar, organizado por tema.</p>
+        </div>
+        <div class="sitemap" id="sitemap"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-slot"></div>
+</body>
+</html>

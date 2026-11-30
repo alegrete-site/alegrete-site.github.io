@@ -76,6 +76,69 @@ function updateLangSwitch(lang) {
 /* Translation lookup usable by other scripts */
 window.t = (key, fallback) => (window.ALEGRETE.t[key] != null ? window.ALEGRETE.t[key] : (fallback || key));
 
+/* ---- Navigation: burger (celular) ---- */
+function initBurger() {
+  const burger = document.getElementById('burger');
+  const nav = document.getElementById('siteNav');
+  if (!burger || !nav) return;
+  const setOpen = (open) => {
+    nav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  };
+  burger.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+  nav.addEventListener('click', (e) => {
+    if (e.target.closest('a')) setOpen(false);
+  });
+}
+
+/* ---- Navigation: grupos com lista suspensa (desktop) ---- */
+const DESKTOP_NAV = window.matchMedia('(min-width: 981px)');
+
+function closeNavGroups(except) {
+  document.querySelectorAll('.nav-group.open').forEach((g) => {
+    if (g === except) return;
+    g.classList.remove('open');
+    g.querySelector('.nav-top').setAttribute('aria-expanded', 'false');
+  });
+}
+
+function initNavGroups() {
+  document.querySelectorAll('.nav-group').forEach((group) => {
+    const btn = group.querySelector('.nav-top');
+    btn.addEventListener('click', () => {
+      if (!DESKTOP_NAV.matches) return; // no celular as listas ficam sempre abertas
+      const open = !group.classList.contains('open');
+      closeNavGroups(group);
+      group.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', String(open));
+    });
+    group.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !group.classList.contains('open')) return;
+      closeNavGroups();
+      btn.focus();
+    });
+    group.addEventListener('focusout', (e) => {
+      if (!group.contains(e.relatedTarget)) closeNavGroups();
+    });
+  });
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.nav-group')) closeNavGroups();
+  });
+}
+
+/* ---- Navigation: destaca a página atual e o grupo que a contém ---- */
+function markActiveNav() {
+  const page = location.pathname.split('/').pop() || 'index.html';
+  document.querySelectorAll('.nav a').forEach((a) => {
+    const href = a.getAttribute('href');
+    if (href !== page) return;
+    a.classList.add('active');
+    a.setAttribute('aria-current', 'page');
+    const group = a.closest('.nav-group');
+    if (group) group.querySelector('.nav-top').classList.add('active');
+  });
+}
+
 /* ---- Header behaviour ---- */
 function initHeaderBehaviour() {
   const header = document.getElementById('siteHeader');
@@ -85,30 +148,9 @@ function initHeaderBehaviour() {
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  const burger = document.getElementById('burger');
-  const mnav = document.getElementById('mobileNav');
-  if (burger && mnav) {
-    burger.addEventListener('click', () => {
-      const open = mnav.classList.toggle('open');
-      burger.setAttribute('aria-expanded', String(open));
-    });
-    mnav.querySelectorAll('a').forEach((a) =>
-      a.addEventListener('click', () => {
-        mnav.classList.remove('open');
-        burger.setAttribute('aria-expanded', 'false');
-      })
-    );
-  }
-
-  // Active nav highlight: exact page, or a related page listed in data-pages
-  const page = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav a, .mobile-nav a').forEach((a) => {
-    const exact = a.getAttribute('href') === page;
-    const related = (a.dataset.pages || '').split(' ').includes(page);
-    if (!exact && !related) return;
-    a.classList.add('active');
-    if (exact) a.setAttribute('aria-current', 'page');
-  });
+  initBurger();
+  initNavGroups();
+  markActiveNav();
 
   // Language switch buttons
   document.querySelectorAll('.lang-switch button').forEach((b) =>
