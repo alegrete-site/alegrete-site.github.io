@@ -279,7 +279,9 @@
       "en": "A traditional square in southern Alegrete, in the Saudade district. Lined with trees and benches, it is a neighbourhood leisure landmark along Avenida Marechal Rondon."
     },
     "lat": -29.8006,
-    "lng": -55.8039
+    "lng": -55.8039,
+    "img": "cards/praca-bebedouro",
+    "img_credito": "Jornal Em Questão"
   },
   {
     "id": "parque-nehyta",
@@ -297,7 +299,9 @@
       "en": "Facing Parque Rui Ramos by the Ibirapuitã river, this is the open-air sports park: beach football and volleyball courts plus a running and walking track, great for exercise and family leisure."
     },
     "lat": -29.7865,
-    "lng": -55.7761
+    "lng": -55.7761,
+    "img": "cards/parque-nehyta",
+    "img_credito": "Alegrete Tudo"
   },
   {
     "id": "obelisco",
@@ -493,7 +497,7 @@
     "id": "fazenda-cascata",
     "nome": "Fazenda da Cascata (Museu)",
     "cat": "natureza",
-    "img": "",
+    "img": "cards/fazenda-cascata",
     "local": "2º Distrito (Passo Novo) · acesso pela BR-290, km 533",
     "visita": {
       "pt": "Propriedade particular · visita mediante agendamento",
@@ -506,13 +510,14 @@
       "en": "A traditional gaúcho farm turned open-air museum: architecture and collection preserved in keeping with tradition, a trail to a waterfall and a country lunch with regional food. Featured on the Grandes Fazendas show (Canal Rural), with a trail mapped on Wikiloc."
     },
     "lat": -30.0247,
-    "lng": -55.3722
+    "lng": -55.3722,
+    "img_credito": "Site da Fazenda da Cascata"
   },
   {
     "id": "pia-de-estancia",
     "nome": "Piá de Estância",
     "cat": "historia",
-    "img": "",
+    "img": "cards/pia-de-estancia",
     "local": "Praça Nova (Praça da Juventude)",
     "visita": {
       "pt": "Visitação livre",
@@ -525,13 +530,14 @@
       "en": "A monument honoring the piá, the ranch child, and the country life that shaped Alegrete. One of the city's postcards, it celebrates childhood in the Pampa and the gaúcho heritage passed down through generations."
     },
     "lat": -29.8009,
-    "lng": -55.7633
+    "lng": -55.7633,
+    "img_credito": "Blog \"Eu sabia, e tu sabias?\""
   },
   {
     "id": "lagoa-parove",
     "nome": "Lagoa do Parové",
     "cat": "natureza",
-    "img": "",
+    "img": "cards/lagoa-parove",
     "local": "2º Distrito (Passo Novo) · BR-290, km 533, mais 5,5 km de estrada de chão",
     "visita": {
       "pt": "Atrativo natural · acesso rural",
@@ -544,13 +550,14 @@
       "en": "A natural lake roughly 1,100 m by 500 m, formed in the natural hollows of a rolling hill. Guarani legend says its waters were born from the tears of Panaim, carrying stories of love and mystery from the Pampa."
     },
     "lat": -29.9764,
-    "lng": -55.356
+    "lng": -55.356,
+    "img_credito": "Blog Deposito, 2014"
   },
   {
     "id": "ilha-dos-milanos",
     "nome": "Ilha dos Milanos",
     "cat": "natureza",
-    "img": "",
+    "img": "cards/ilha-dos-milanos",
     "local": "Rio Ibirapuitã · área urbana, ao sul do Centro",
     "visita": {
       "pt": "Reserva ecológica · visitação restrita",
@@ -563,13 +570,14 @@
       "en": "An ecological reserve of great importance to the region's environmental balance. It shelters diverse flora and fauna and is one of the last refuges of the howler monkey, broad-snouted caiman, otter, giant otter, deer and many birds."
     },
     "lat": -29.7908,
-    "lng": -55.7854
+    "lng": -55.7854,
+    "img_credito": "Alegrete Tudo / imagem de drone de Marcos Duarte"
   },
   {
     "id": "balneario-cavera",
     "nome": "Balneário Caverá",
     "cat": "natureza",
-    "img": "",
+    "img": "cards/balneario-cavera",
     "local": "Rio Caverá · ~5 km do centro",
     "visita": {
       "pt": "Banho · alta temporada de verão",
@@ -582,7 +590,8 @@
       "en": "A bathing spot on the banks of the Caverá River, about 5 km from downtown, listed among Rio Grande do Sul's waters suitable for swimming. A traditional summer leisure spot amid the natural Pampa landscape."
     },
     "lat": -29.819,
-    "lng": -55.7712
+    "lng": -55.7712,
+    "img_credito": "Alegrete Tudo"
   },
   {
     "id": "balneario-boiao",
@@ -607,7 +616,7 @@
     "id": "ponte-de-pedra-tigre",
     "nome": "Ponte de Pedra do Tigre",
     "cat": "natureza",
-    "img": "",
+    "img": "cards/ponte-de-pedra-tigre",
     "local": "Cerro do Tigre · 2º Distrito, via RSC-377 e ALE-285",
     "visita": {
       "pt": "Marco histórico-natural · acesso difícil",
@@ -620,6 +629,7 @@
       "en": "A rock formation shaped like a natural bridge, sculpted by millennia of erosion at Cerro do Tigre. It spanned about 40 m over a 15 m-high crater. In May 2021 the bridge collapsed through natural erosion; the site, however, is still visited for the beauty of its landscape and the place it holds in Alegrete's culture."
     },
     "lat": -29.6635,
-    "lng": -55.3962
+    "lng": -55.3962,
+    "img_credito": "Alegrete Tudo"
   }
 ]

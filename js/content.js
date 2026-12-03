@@ -89,11 +89,23 @@
     return gmaps([p.nome, p.endereco].filter(Boolean).join(', '));
   }
 
+  // Selo sobre a imagem do card: "Imagem ilustrativa" quando ela foi criada a
+  // partir de descrições do local, ou o crédito quando é uma foto real.
+  function mediaTag(ilustrativa, credito) {
+    if (ilustrativa) {
+      return `<span class="media-tag">${esc(window.t('img_illustrative', 'Imagem ilustrativa'))}</span>`;
+    }
+    if (credito) {
+      return `<span class="media-tag">${esc(window.t('photo_credit', 'Foto'))}: ${esc(credito)}</span>`;
+    }
+    return '';
+  }
+
   function cardHTML(p) {
     const cat = CATS[p.categoria] || CATS.atracao;
     const catLabel = window.t(cat.label, p.categoria);
     const media = p.foto
-      ? `<img src="${esc(p.foto)}" alt="${esc(p.nome)}" loading="lazy" onerror="this.style.display='none'">`
+      ? `<img src="${esc(p.foto)}" alt="${esc(p.nome)}" width="640" height="400" loading="lazy" onerror="this.style.display='none'">${mediaTag(p.foto_ilustrativa, p.foto_credito)}`
       : `<div class="ph"><i data-lucide="${cat.icon}"></i></div>`;
 
     const meta = [];

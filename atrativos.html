@@ -12,10 +12,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700;800&family=Cinzel:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="css/styles.css?v=20261130b" />
+  <link rel="stylesheet" href="css/styles.css?v=20261202a" />
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
-  <script src="js/app.js?v=20261130b" defer></script>
+  <script src="js/app.js?v=20261202a" defer></script>
 </head>
 <body>
   <div id="header-slot"></div>
@@ -109,6 +109,13 @@
         });
       }
 
+      // Selo sobre a imagem: "Imagem ilustrativa" ou o crédito da foto real.
+      function mediaTag(d) {
+        if (d.img_ilustrativa) return '<span class="media-tag">' + esc(tt('img_illustrative', 'Imagem ilustrativa')) + '</span>';
+        if (d.img_credito) return '<span class="media-tag">' + esc(tt('photo_credit', 'Foto')) + ': ' + esc(d.img_credito) + '</span>';
+        return '';
+      }
+
       function renderList() {
         var el = document.getElementById('atrList');
         if (!el) return;
@@ -116,7 +123,8 @@
         el.innerHTML = items.map(function (d, i) {
           var cat = CATS[d.cat] || CATS.cultura;
           var media = d.img
-            ? '<img src="assets/img/' + d.img + '.jpg" alt="' + d.nome + '" loading="lazy">'
+            ? '<img src="assets/img/' + d.img + '.jpg" alt="' + d.nome + '" loading="lazy">' +
+              mediaTag(d)
             : '<span class="ph" style="position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,0.6)"><i data-lucide="landmark"></i></span>';
           return '' +
             '<article class="atr reveal" data-delay="' + ((i % 3) * 60) + '">' +

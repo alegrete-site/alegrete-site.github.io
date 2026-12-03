@@ -16,7 +16,9 @@
       "churrasco",
       "centro"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/pampa-grill.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "churrascaria-tradicao",
@@ -35,7 +37,9 @@
     "tags": [
       "churrasco"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/churrascaria-tradicao.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "churrascaria-prodocimo",
@@ -54,7 +58,9 @@
       "churrasco",
       "centro"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/churrascaria-prodocimo.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "q-brasa",
@@ -72,7 +78,9 @@
     "tags": [
       "churrasco"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/q-brasa.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "brazao-pizzaria",
@@ -89,7 +97,9 @@
     "tags": [
       "pizza"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/brazao-pizzaria.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "ukiosk",
@@ -108,7 +118,9 @@
       "praça",
       "lanches"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ukiosk.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "busanello",
@@ -126,7 +138,9 @@
       "chopp",
       "happy hour"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/busanello.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "dom-lagar",
@@ -144,7 +158,9 @@
       "chopp",
       "pizza"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/dom-lagar.jpg",
+    "foto_credito": "Instagram @domlagarto"
   },
   {
     "id": "bocao-lanches",
@@ -161,7 +177,9 @@
     "tags": [
       "lanches"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/bocao-lanches.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "butiquim-cafe",
@@ -179,7 +197,9 @@
       "café",
       "doces"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/butiquim-cafe.jpg",
+    "foto_credito": "Cardapio.menu"
   },
   {
     "id": "delicatti",
@@ -253,7 +273,9 @@
       "café",
       "sorvete"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agua-na-boca.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "rosa-chiclete",
@@ -291,7 +313,9 @@
       "conforto",
       "centro"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/hotel-cavera.jpg",
+    "foto_credito": "Site oficial do Hotel Caverá"
   },
   {
     "id": "hotel-texacao-cavera",
@@ -310,7 +334,9 @@
       "estrada",
       "br-290"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/hotel-texacao-cavera.jpg",
+    "foto_credito": "Trip.com"
   },
   {
     "id": "hotel-alvorada",
@@ -328,7 +354,9 @@
     "tags": [
       "centro"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/hotel-alvorada.jpg",
+    "foto_credito": "Site oficial do Hotel Alvorada"
   },
   {
     "id": "hotel-alegrete",
@@ -345,7 +373,9 @@
     "tags": [
       "negócios"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/hotel-alegrete.jpg",
+    "foto_credito": "Travelmyth"
   },
   {
     "id": "pousada-sao-jorge",
@@ -362,7 +392,9 @@
     "tags": [
       "econômico"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/pousada-sao-jorge.jpg",
+    "foto_credito": "Travelmyth"
   },
   {
     "id": "pousada-mercosul",
@@ -379,7 +411,9 @@
     "tags": [
       "econômico"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/pousada-mercosul.jpg",
+    "foto_credito": "Booking.com"
   },
   {
     "id": "rambo-hotel",
@@ -396,7 +430,9 @@
     "tags": [
       "custo-benefício"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/rambo-hotel.jpg",
+    "foto_credito": "Trip.com"
   },
   {
     "id": "pousada-flores",
@@ -414,7 +450,9 @@
       "econômico",
       "centro"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/pousada-flores.jpg",
+    "foto_credito": "Lemes Hotel"
   },
   {
     "id": "camping-ibirapuita",
@@ -451,7 +489,9 @@
       "corrida",
       "evento"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/meia-maratona.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "circuito-conesul",
@@ -485,7 +525,9 @@
     "tags": [
       "padel"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/padel-alegrete.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "society-alegrete",
@@ -503,7 +545,9 @@
       "futebol",
       "society"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/society-alegrete.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "hipica-alegrete",
@@ -521,7 +565,9 @@
       "hipismo",
       "cavalo"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/hipica-alegrete.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "rio-ibirapuita",
@@ -540,7 +586,8 @@
       "caiaque",
       "sup"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/eicapampa.jpg"
   },
   {
     "id": "rio-ibicui",
@@ -557,7 +604,9 @@
     "tags": [
       "pesca"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/rio-ibicui.jpg",
+    "foto_credito": "Wikimedia Commons / Odacir Blanco (CC BY-SA 3.0)"
   },
   {
     "id": "apa-ibirapuita",
@@ -575,7 +624,9 @@
       "pampa",
       "conservação"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/apa-ibirapuita.jpg",
+    "foto_credito": "Wikimedia Commons / Carlos Souto (CC BY-SA 4.0)"
   },
   {
     "id": "rebio-ibirapuita",
@@ -592,7 +643,9 @@
     "tags": [
       "conservação"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/rebio-ibirapuita.jpg",
+    "foto_credito": "Wikimedia Commons / Emanuelle Leães Alves (CC BY-SA 4.0)"
   },
   {
     "id": "caminho-do-pampa",
@@ -610,7 +663,8 @@
       "trilha",
       "trekking"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/caminho-pampa.jpg"
   },
   {
     "id": "cascata-no-pampa",
@@ -647,7 +701,9 @@
       "turismo rural",
       "história"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/trilha-fortaleza.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "trilha-rincao-paraiso",
@@ -665,7 +721,9 @@
       "trilha",
       "ecoturismo"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/trilha-rincao-paraiso.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "freeshop-rivera",
@@ -683,7 +741,9 @@
       "compras",
       "uruguai"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/freeshop-rivera.jpg",
+    "foto_credito": "Wikimedia Commons / Mx. Granger (CC0)"
   },
   {
     "id": "freeshop-uruguaiana",
@@ -701,7 +761,9 @@
       "compras",
       "argentina"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/freeshop-uruguaiana.jpg",
+    "foto_credito": "Wikimedia Commons / Geogast (CC BY-SA 4.0)"
   },
   {
     "id": "freeshop-artigas",
@@ -719,7 +781,9 @@
       "compras",
       "uruguai"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/freeshop-artigas.jpg",
+    "foto_credito": "Wikimedia Commons / MaeCatirina (CC BY-SA 4.0)"
   },
   {
     "id": "freeshop-salto",
@@ -737,7 +801,9 @@
       "compras",
       "termas"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/freeshop-salto.jpg",
+    "foto_credito": "Wikimedia Commons / Shant (CC BY 2.5)"
   },
   {
     "id": "vinicola-almaden",
@@ -755,7 +821,9 @@
       "vinho",
       "enoturismo"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/vinicola-almaden.jpg",
+    "foto_credito": "Melhores Destinos"
   },
   {
     "id": "vinicola-guatambu",
@@ -773,7 +841,9 @@
       "vinho",
       "enoturismo"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/vinicola-guatambu.jpg",
+    "foto_credito": "Blog Pontos pra Voar"
   },
   {
     "id": "termas-salto",
@@ -791,7 +861,9 @@
       "termas",
       "uruguai"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/termas-salto.jpg",
+    "foto_credito": "Wikimedia Commons / ManuelaGB (CC BY-SA 3.0)"
   },
   {
     "id": "montevideu",
@@ -809,7 +881,9 @@
       "capital",
       "uruguai"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/montevideu.jpg",
+    "foto_credito": "Wikimedia Commons / Felipe Restrepo Acosta (CC BY-SA 4.0)"
   },
   {
     "id": "buenos-aires",
@@ -827,7 +901,9 @@
       "capital",
       "argentina"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/buenos-aires.jpg",
+    "foto_credito": "Wikimedia Commons / Horacio Cambeiro (CC BY-SA 4.0)"
   },
   {
     "id": "corrientes",
@@ -844,7 +920,9 @@
     "tags": [
       "argentina"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/corrientes.jpg",
+    "foto_credito": "Wikimedia Commons / Guillermo Sebastián Pereira Poizón (CC BY-SA 2.0)"
   },
   {
     "id": "termas-federacion",
@@ -862,7 +940,9 @@
       "termas",
       "argentina"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/termas-federacion.jpg",
+    "foto_credito": "Wikimedia Commons / Ezarate (CC BY-SA 4.0)"
   },
   {
     "id": "termas-dayman",
@@ -880,7 +960,9 @@
       "termas",
       "uruguai"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/termas-dayman.jpg",
+    "foto_credito": "Wikimedia Commons / Fadesga (CC BY-SA 3.0)"
   },
   {
     "id": "termas-romanas",
@@ -901,7 +983,9 @@
       "spa",
       "rs"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/termas-romanas.jpg",
+    "foto_credito": "Site oficial do Resort Termas Romanas"
   },
   {
     "id": "pesca-dourado-uruguai",
@@ -920,7 +1004,9 @@
       "dourado",
       "argentina"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/pesca-dourado-uruguai.jpg",
+    "foto_credito": "Wikimedia Commons / Mx. Granger (CC0)"
   },
   {
     "id": "caiacada-triplice-fronteira",
@@ -939,7 +1025,9 @@
       "fronteira",
       "aventura"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/caiacada-triplice-fronteira.jpg",
+    "foto_credito": "Wikimedia Commons / Gmmv1980 (CC BY-SA 3.0)"
   },
   {
     "id": "caiaqueiros-alegrete",
@@ -959,7 +1047,9 @@
       "aventura",
       "rio"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/caiaqueiros-alegrete.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "tropeiros-de-capincho",
@@ -979,7 +1069,8 @@
       "aventura",
       "rio"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/triplice_fronteira/grupo-tropeiros.jpg"
   },
   {
     "id": "caiacada-ecologica-fronteira",
@@ -999,7 +1090,9 @@
       "fronteira",
       "ecologia"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/caiacada-ecologica-fronteira.jpg",
+    "foto_credito": "Prefeitura de Rosário do Sul"
   },
   {
     "id": "ponte-borges",
@@ -1074,7 +1167,8 @@
       "museu",
       "história"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/museu-oswaldo-aranha.jpg"
   },
   {
     "id": "santa-casa-alegrete",
@@ -1094,7 +1188,9 @@
       "referência",
       "uti neonatal"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/santa-casa-alegrete.jpg",
+    "foto_credito": "Governo do Estado do Rio Grande do Sul"
   },
   {
     "id": "pronto-atendimento-alegrete",
@@ -1132,7 +1228,9 @@
       "materno-infantil",
       "gestantes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ambulatorio-materno.jpg",
+    "foto_credito": "Governo do Estado do Rio Grande do Sul"
   },
   {
     "id": "caps-alegrete",
@@ -1149,7 +1247,9 @@
     "tags": [
       "saúde mental"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/caps-alegrete.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "esf-promorar",
@@ -1203,7 +1303,9 @@
       "atenção primária",
       "esf"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/esf-cidade-alta.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "esf-honorio-lemes",
@@ -1239,7 +1341,9 @@
       "engenharias",
       "computação"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/unipampa-alegrete.jpg",
+    "foto_credito": "Unipampa, Campus Alegrete"
   },
   {
     "id": "iffar-alegrete",
@@ -1259,7 +1363,9 @@
       "técnico",
       "agropecuária"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/iffar-alegrete.jpg",
+    "foto_credito": "IFFar, Campus Alegrete"
   },
   {
     "id": "urcamp-alegrete",
@@ -1297,7 +1403,9 @@
       "startups",
       "tecnologia"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/pampatec.jpg",
+    "foto_credito": "PampaTec / Unipampa"
   },
   {
     "id": "casa-do-estudante-alegrete",
@@ -1316,7 +1424,9 @@
       "moradia",
       "universitários"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/casa-do-estudante-alegrete.jpg",
+    "foto_credito": "Unipampa"
   },
   {
     "id": "parque-lauro-dornelles",
@@ -1339,7 +1449,8 @@
     "confirmado": true,
     "categorias": [
       "natureza"
-    ]
+    ],
+    "foto": "assets/img/parque-lauro.jpg"
   },
   {
     "id": "clube-caixeiral",
@@ -1359,7 +1470,9 @@
       "bailes",
       "formaturas"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/clube-caixeiral.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "sicredi-eventos",
@@ -1515,7 +1628,9 @@
       "venda",
       "online"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/imob-rima.jpg",
+    "foto_credito": "Site da Imobiliária Rima"
   },
   {
     "id": "imob-icone",
@@ -1557,7 +1672,9 @@
       "venda",
       "centro"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/imob-evaristo.jpg",
+    "foto_credito": "Facebook de Evaristo Corretor"
   },
   {
     "id": "imob-contalii",
@@ -1756,7 +1873,9 @@
       "linguica",
       "carnes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agro-boi-bom.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "agro-campeira-alegretense",
@@ -1813,7 +1932,9 @@
       "linguica",
       "carnes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agro-santo-antonio.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "agro-casa-do-frango",
@@ -1832,7 +1953,9 @@
       "linguica",
       "carnes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agro-casa-do-frango.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "agro-emporio-dutra",
@@ -1946,7 +2069,9 @@
       "linguica",
       "carnes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agro-tambara.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "agro-uniao",
@@ -1965,7 +2090,9 @@
       "linguica",
       "carnes"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/agro-uniao.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-aconchego-dos-caranchos",
@@ -1985,7 +2112,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ctg-aconchego-dos-caranchos.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-capela-queimada",
@@ -2025,7 +2154,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ctg-farroupilha.jpg",
+    "foto_credito": "Site oficial do CTG Farroupilha"
   },
   {
     "id": "ctg-honorio-lemes",
@@ -2045,7 +2176,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ctg-honorio-lemes.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-oswaldo-aranha",
@@ -2065,7 +2198,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ctg-oswaldo-aranha.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-vaqueanos-da-fronteira",
@@ -2085,7 +2220,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/ctg-vaqueanos-da-fronteira.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "dtg-juventude",
@@ -2105,7 +2242,9 @@
       "ctg",
       "cultura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/dtg-juventude.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "gn-ibirapuita",
@@ -2183,7 +2322,8 @@
       "arquivo",
       "história"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/museu-gaucho.jpg"
   },
   {
     "id": "biblioteca-mario-quintana",
@@ -2202,7 +2342,8 @@
       "biblioteca",
       "literatura"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/centro-cultural.jpg"
   },
   {
     "id": "museu-historia-natural",
@@ -2240,7 +2381,9 @@
       "museu",
       "militar"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/museu-eneas-galvao.jpg",
+    "foto_credito": "Blog oficial do Museu Marechal Enéas Galvão"
   },
   {
     "id": "museu-vasco-alves",
@@ -2294,7 +2437,9 @@
       "ctg",
       "rural"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/ctg-sentinela-ibicui.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-tradicao-rio-grande",
@@ -2313,7 +2458,9 @@
       "ctg",
       "rural"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/ctg-tradicao-rio-grande.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-nico-dornelles",
@@ -2333,7 +2480,9 @@
       "ctg",
       "rural"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/ctg-nico-dornelles.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "ctg-dona-luiza",
@@ -2384,7 +2533,9 @@
       "ctg",
       "rural"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/ctg-querencia-charrua.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "dtg-emilio-zuneda",
@@ -2451,7 +2602,9 @@
       "tradicao",
       "piquete"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/piquete-afuncaal.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "piquete-presilha-amizade",
@@ -2466,7 +2619,9 @@
       "tradicao",
       "piquete"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/piquete-presilha-amizade.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "piquete-filhos-do-cerro",
@@ -2538,7 +2693,9 @@
       "arreios",
       "pilchas"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/bolichao-do-gaucho.jpg",
+    "foto_credito": "Blog oficial do Bolichão do Gaúcho"
   },
   {
     "id": "loja-baita-chao",
@@ -2619,7 +2776,9 @@
       "bolacha do nero",
       "tradicao"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/padaria-do-nero.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "padaria-rosariense",
@@ -2681,7 +2840,9 @@
       "confeitaria",
       "bolos"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/padaria-canto-doce.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "padaria-delicia-do-pao",
@@ -2738,7 +2899,9 @@
     "tags": [
       "café"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/quiero-cafe.jpg",
+    "foto_credito": "Tripadvisor"
   },
   {
     "id": "padaria-rosariense",
@@ -2777,7 +2940,9 @@
       "parrilla",
       "churrasco"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/braseiro-parrilla.jpg",
+    "foto_credito": "Instagram @braseiroparrillaoficial"
   },
   {
     "id": "villa-gastronomia",
@@ -2795,7 +2960,9 @@
     "tags": [
       "gastrobar"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/villa-gastronomia.jpg",
+    "foto_credito": "Instagram @villagastronomia_alegrete"
   },
   {
     "id": "midas88",
@@ -2813,7 +2980,9 @@
       "gastrobar",
       "drinks"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/midas88.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "uk-pizza-burger",
@@ -2832,7 +3001,9 @@
       "pizza",
       "hambúrguer"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/uk-pizza-burger.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "sushi-house",
@@ -2851,7 +3022,9 @@
       "japonesa",
       "sushi"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/sushi-house.jpg",
+    "foto_credito": "Instagram @sushihousealegrete"
   },
   {
     "id": "haru-sushi",
@@ -2870,7 +3043,9 @@
       "japonesa",
       "sushi"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/haru-sushi.jpg",
+    "foto_credito": "Instagram @harusushibar_alegrete"
   },
   {
     "id": "yamato-sushi",
@@ -2889,7 +3064,9 @@
       "japonesa",
       "sushi"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/yamato-sushi.jpg",
+    "foto_credito": "Instagram @yamatosushialegrete"
   },
   {
     "id": "tio-bola",
@@ -2908,7 +3085,9 @@
       "cervejaria",
       "cerveja artesanal"
     ],
-    "confirmado": false
+    "confirmado": false,
+    "foto": "assets/img/cards/tio-bola.jpg",
+    "foto_credito": "Google Maps"
   },
   {
     "id": "portal-das-aguas",
@@ -2948,7 +3127,9 @@
       "corrida",
       "evento"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/circuito-mw.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "torneio-padel",
@@ -2967,7 +3148,9 @@
       "padel",
       "torneio"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/torneio-padel.jpg",
+    "foto_credito": "Alegrete Tudo"
   },
   {
     "id": "gruta-fatima-nova-esperanca",
@@ -2985,7 +3168,9 @@
       "gruta",
       "fé"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/gruta-fatima-nova-esperanca.jpg",
+    "foto_credito": "Prefeitura Municipal de Nova Esperança do Sul"
   },
   {
     "id": "praia-areias-brancas",
@@ -3003,7 +3188,9 @@
       "praia",
       "rio"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/praia-areias-brancas.jpg",
+    "foto_credito": "Prefeitura de Rosário do Sul"
   },
   {
     "id": "praia-jacaqua",
@@ -3021,7 +3208,9 @@
       "praia",
       "rio"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/praia-jacaqua.jpg",
+    "foto_credito": "Blog Nossa Gente Assisense"
   },
   {
     "id": "praia-rainha-do-sol",
@@ -3040,7 +3229,9 @@
       "camping",
       "rio"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/praia-rainha-do-sol.jpg",
+    "foto_credito": "Prefeitura Municipal de Manoel Viana"
   },
   {
     "id": "clube-tiro-parceria",
@@ -3061,6 +3252,8 @@
       "tiro esportivo",
       "clube"
     ],
-    "confirmado": true
+    "confirmado": true,
+    "foto": "assets/img/cards/clube-tiro-parceria.jpg",
+    "foto_credito": "Site do Clube de Tiro Parceria"
   }
 ]
