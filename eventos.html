@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="stylesheet" href="css/styles.css?v=20261202a" />
+  <link rel="stylesheet" href="css/styles.css?v=20261217a" />
   <script src="https://unpkg.com/lucide@latest"></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" defer></script>
   <script src="js/app.js?v=20261202a" defer></script>
@@ -29,30 +29,23 @@
 
   <section class="section">
     <div class="wrap" style="max-width:880px;">
-      <a class="agenda-source reveal" href="https://agenda.alegrete.org" target="_blank" rel="noopener">
+      <a class="agenda-source agenda-source--destaque reveal" href="https://agenda.alegrete.org" target="_blank" rel="noopener">
         <span class="agenda-source-ic"><i data-lucide="calendar-range"></i></span>
         <span class="agenda-source-txt">
+          <span class="agenda-source-tag" data-i18n="agenda_alg_tag">Novo</span>
           <strong data-i18n="agenda_alg_h">Agenda Alegrete</strong>
           <span data-i18n="agenda_alg_p">Calendário de eventos da cidade: cultura, música, tradicionalismo, esporte, feiras e educação. Veja o que fazer hoje, no fim de semana e no mês.</span>
+          <span class="agenda-source-cta"><span data-i18n="agenda_alg_cta">Abrir a Agenda Alegrete</span><i data-lucide="arrow-up-right"></i></span>
         </span>
-        <span class="agenda-source-go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
-      </a>
-      <a class="agenda-source reveal" style="margin-top:14px;" href="https://eventos-alegrete.glide.page/dl/programacao" target="_blank" rel="noopener">
-        <span class="agenda-source-ic"><i data-lucide="calendar-days"></i></span>
-        <span class="agenda-source-txt">
-          <strong data-i18n="agenda_src_h">Agenda oficial da cidade</strong>
-          <span data-i18n="agenda_src_p">Veja a programação completa e atualizada de eventos em Alegrete, mantida pela SEDETUR.</span>
-        </span>
-        <span class="agenda-source-go" aria-hidden="true"><i data-lucide="arrow-up-right"></i></span>
       </a>
 
       <div class="section-head reveal" style="margin-top:36px;">
         <span class="eyebrow" data-i18n="agenda_pre">Próximos eventos</span>
         <h2 data-i18n="agenda_h">O que vem por aí</h2>
-        <p data-i18n="agenda_p">Os próximos eventos confirmados na agenda da cidade, conforme a programação oficial.</p>
+        <p data-i18n="agenda_p">Os próximos eventos da Agenda Alegrete, atualizados automaticamente. Eventos que já passaram saem da lista.</p>
       </div>
       <div class="agenda-list" id="agendaList"></div>
-      <p class="muted reveal" style="margin:16px 0 0;font-size:0.86rem;"><i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i> <span data-i18n="agenda_note">Lista parcial. A programação completa e sempre atualizada está na</span> <a href="https://eventos-alegrete.glide.page/dl/programacao" target="_blank" rel="noopener" data-i18n="agenda_note_link">agenda oficial</a>.</p>
+      <p class="muted reveal" style="margin:16px 0 0;font-size:0.86rem;"><i data-lucide="info" style="width:15px;height:15px;vertical-align:-2px"></i> <span data-i18n="agenda_note">Lista parcial. A programação completa e sempre atualizada está na</span> <a href="https://agenda.alegrete.org" target="_blank" rel="noopener" data-i18n="agenda_note_link">Agenda Alegrete</a>.</p>
 
       <div class="section-head reveal" style="margin-top:64px;">
         <span class="eyebrow" data-i18n="events_pre">Agenda</span>
@@ -100,41 +93,81 @@
         if (window.__reobserveReveal) window.__reobserveReveal(el);
       });
     }
-    function renderAgenda() {
-      const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
-      const pick = (o) => (o == null) ? '' : (typeof o === 'string' ? o : (o[lang] || o.pt || ''));
-      const months = {
+    // Próximos eventos: lidos da Agenda Alegrete, com reserva local em data/agenda.json.
+    (function () {
+      const AGENDA_API = 'https://agenda.alegrete.org/api/eventos.json';
+      const AGENDA_SITE = 'https://agenda.alegrete.org';
+      const AGENDA_MAX = 8;
+      const MESES = {
         pt: ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'],
         es: ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],
         en: ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
       };
-      const mlist = months[lang] || months.pt;
-      const parse = (d) => { const [dd, mm] = d.split('/'); return { d: dd, m: mlist[parseInt(mm, 10) - 1] }; };
-      fetch('data/agenda.json').then(r => r.json()).then(list => {
+      const ENT = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
+      const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ENT[c]);
+      const hojeISO = () => {
+        const d = new Date();
+        return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+      };
+      const chave = (e) => e.data_inicio + (e.hora_inicio || '');
+      const ISO = /^\d{4}-\d{2}-\d{2}$/;
+      const datasValidas = (e) => ISO.test(e.data_inicio) && (!e.data_fim || ISO.test(e.data_fim));
+
+      // Só eventos futuros ou em andamento (data final, ou inicial, a partir de hoje), em ordem de data.
+      const eventosFuturos = (lista) => {
+        const hoje = hojeISO();
+        return (lista || [])
+          .filter((e) => e && datasValidas(e) && e.situacao !== 'cancelado' && (e.data_fim || e.data_inicio) >= hoje)
+          .sort((x, y) => chave(x).localeCompare(chave(y)))
+          .slice(0, AGENDA_MAX);
+      };
+      const leJSON = (url, opcoes) => fetch(url, opcoes).then((r) => {
+        if (!r.ok) throw new Error(url + ': HTTP ' + r.status);
+        return r.json();
+      });
+      const carregaAgenda = () => leJSON(AGENDA_API, { cache: 'no-cache' })
+        .catch(() => leJSON('data/agenda.json'))
+        .then((d) => eventosFuturos(d.eventos))
+        .catch(() => []);
+
+      const meta = (icone, texto) => (texto ? `<span class="ag-meta"><i data-lucide="${icone}"></i>${esc(texto)}</span>` : '');
+      const linkSeguro = (url) => (/^https:\/\/agenda\.alegrete\.org\//.test(url || '') ? url : AGENDA_SITE);
+      const titulo = (e, lang) => (e.traducoes && e.traducoes[lang] && e.traducoes[lang].titulo) || e.titulo;
+      const blocoData = (e, mlist) => {
+        const dm = (iso) => { const p = iso.split('-'); return { d: p[2], m: mlist[parseInt(p[1], 10) - 1] }; };
+        const s = dm(e.data_inicio);
+        const f = e.data_fim && e.data_fim !== e.data_inicio ? dm(e.data_fim) : null;
+        const range = f ? `<span class="ag-range">${esc(window.t('agenda_until', 'até'))} ${esc(f.d)}/${esc(f.m)}</span>` : '';
+        return `<div class="ag-date"><span class="ag-day">${esc(s.d)}</span><span class="ag-mon">${esc(s.m)}</span>${range}</div>`;
+      };
+      const itemAgenda = (e, i, lang, mlist) => `
+          <a class="ag-item reveal" data-delay="${(i % 4) * 50}" href="${esc(linkSeguro(e.url))}" target="_blank" rel="noopener">
+            ${blocoData(e, mlist)}
+            <div class="ag-body">
+              <h3>${esc(titulo(e, lang))}</h3>
+              <div class="ag-metas">${meta('clock', e.hora_inicio)}${meta('map-pin', e.local && e.local.nome)}</div>
+            </div>
+          </a>`;
+
+      const renderAgenda = () => {
         const el = document.getElementById('agendaList');
         if (!el) return;
-        el.innerHTML = list.map((e, i) => {
-          const s = parse(e.dia);
-          const range = e.fim ? `<span class="ag-range">${window.t('agenda_until','até')} ${parse(e.fim).d}/${parse(e.fim).m}</span>` : '';
-          const time = e.hora ? `<span class="ag-meta"><i data-lucide="clock"></i>${e.hora}</span>` : '';
-          const local = pick(e.local) ? `<span class="ag-meta"><i data-lucide="map-pin"></i>${pick(e.local)}</span>` : '';
-          return `
-          <div class="ag-item reveal" data-delay="${(i % 4) * 50}">
-            <div class="ag-date"><span class="ag-day">${s.d}</span><span class="ag-mon">${s.m}</span>${range}</div>
-            <div class="ag-body">
-              <h3>${e.titulo}</h3>
-              <div class="ag-metas">${time}${local}</div>
-            </div>
-          </div>`;
-        }).join('');
-        if (window.lucide) lucide.createIcons();
-        if (window.__reobserveReveal) window.__reobserveReveal(el);
-      });
-    }
+        const lang = (window.ALEGRETE && window.ALEGRETE.lang) || 'pt';
+        const mlist = MESES[lang] || MESES.pt;
+        carregaAgenda().then((lista) => {
+          el.innerHTML = lista.length
+            ? lista.map((e, i) => itemAgenda(e, i, lang, mlist)).join('')
+            : `<p class="ag-empty">${esc(window.t('agenda_empty', 'Nenhum evento futuro na lista no momento. Confira a Agenda Alegrete.'))}</p>`;
+          if (window.lucide) window.lucide.createIcons();
+          if (window.__reobserveReveal) window.__reobserveReveal(el);
+        });
+      };
+      document.addEventListener('core-ready', renderAgenda);
+      document.addEventListener('langchange', renderAgenda);
+    })();
+
     document.addEventListener('core-ready', renderTimeline);
-    document.addEventListener('core-ready', renderAgenda);
     document.addEventListener('langchange', renderTimeline);
-    document.addEventListener('langchange', renderAgenda);
     document.addEventListener('core-ready', function () {
       if (window.AlegreteContent) {
         AlegreteContent.render({ listId: 'venuesList', mapId: 'map', categories: ['evento_local'] });

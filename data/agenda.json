@@ -1,57 +1,146 @@
-[
-  {
-    "dia": "27/06/2026",
-    "hora": "19:30",
-    "titulo": "14ª Festa Italiana – Lions Clube A. Ibirapuitã",
-    "local": "Lions Clube Alegrete Ibirapuitã"
-  },
-  {
-    "dia": "08/08/2026",
-    "hora": "14:00",
-    "titulo": "Feira de Empreendedorismo Feminino – especial Dia dos Pais",
-    "local": "Centro Cultural"
-  },
-  {
-    "dia": "18/09/2026",
-    "fim": "25/09/2026",
-    "hora": "08:00",
-    "titulo": "Semana Nacional do Trânsito",
-    "local": {
-      "pt": "Blitze educativas, palestras, atividades comunitárias e mobilizações",
-      "es": "Operativos educativos, charlas, actividades comunitarias y movilizaciones",
-      "en": "Educational checkpoints, talks, community activities and mobilizations"
+{
+  "fonte": "https://agenda.alegrete.org/api/eventos.json",
+  "copiado_em": "2026-12-17",
+  "eventos": [
+    {
+      "id": "casa-do-papai-noel-2026-12-09",
+      "titulo": "Casa do Papai Noel",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-09",
+      "hora_inicio": "19:00",
+      "data_fim": "2026-12-22",
+      "local": {
+        "nome": "Centro de Atendimento ao Turista (CAT)"
+      },
+      "url": "https://agenda.alegrete.org/eventos/casa-do-papai-noel-2026-12-09/",
+      "traducoes": {
+        "es": {
+          "titulo": "Casa de Papá Noel"
+        },
+        "en": {
+          "titulo": "Santa's House (Casa do Papai Noel)"
+        }
+      }
+    },
+    {
+      "id": "1-festival-canto-regional-da-fronteira-oeste-2026-12-18",
+      "titulo": "1º Festival Canto Regional da Fronteira-Oeste",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-18",
+      "hora_inicio": "20:00",
+      "data_fim": "2026-12-19",
+      "local": {
+        "nome": "CTG Farroupilha"
+      },
+      "url": "https://agenda.alegrete.org/eventos/1-festival-canto-regional-da-fronteira-oeste-2026-12-18/",
+      "traducoes": {
+        "es": {
+          "titulo": "1º Festival Canto Regional da Fronteira-Oeste"
+        },
+        "en": {
+          "titulo": "1st Canto Regional da Fronteira-Oeste Festival"
+        }
+      }
+    },
+    {
+      "id": "2-encontro-de-caiaqueiros-de-manoel-viana-2026-12-18",
+      "titulo": "2º Encontro de Caiaqueiros de Manoel Viana",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-18",
+      "hora_inicio": null,
+      "data_fim": "2026-12-19",
+      "local": {
+        "nome": "Praia e Camping Rainha do Sol"
+      },
+      "url": "https://agenda.alegrete.org/eventos/2-encontro-de-caiaqueiros-de-manoel-viana-2026-12-18/",
+      "traducoes": {
+        "es": {
+          "titulo": "2º Encuentro de Kayakistas de Manoel Viana"
+        },
+        "en": {
+          "titulo": "2nd Manoel Viana Kayakers Meetup"
+        }
+      }
+    },
+    {
+      "id": "i-rodeio-de-vaca-mecanica-2026-12-19",
+      "titulo": "I Rodeio de Vaca Mecânica",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-19",
+      "hora_inicio": null,
+      "data_fim": "2026-12-20",
+      "local": {
+        "nome": "CT Santa Maria"
+      },
+      "url": "https://agenda.alegrete.org/eventos/i-rodeio-de-vaca-mecanica-2026-12-19/",
+      "traducoes": {
+        "es": {
+          "titulo": "I Rodeo de Vaca Mecánica"
+        },
+        "en": {
+          "titulo": "1st Mechanical Cow Rodeo (I Rodeio de Vaca Mecânica)"
+        }
+      }
+    },
+    {
+      "id": "mateada-gauderia-2026-12-20",
+      "titulo": "Mateada Gaudéria",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-20",
+      "hora_inicio": "14:00",
+      "data_fim": null,
+      "local": {
+        "nome": "Parque Porto dos Aguateiros"
+      },
+      "url": "https://agenda.alegrete.org/eventos/mateada-gauderia-2026-12-20/",
+      "traducoes": {
+        "es": {
+          "titulo": "Mateada Gaucha (Mateada Gaudéria)"
+        },
+        "en": {
+          "titulo": "Gaucho Mate Gathering (Mateada Gaudéria)"
+        }
+      }
+    },
+    {
+      "id": "noite-da-superlua-na-luz-do-pampa-2026-12-23",
+      "titulo": "Noite da Superlua na Luz do Pampa",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-23",
+      "hora_inicio": "18:00",
+      "data_fim": null,
+      "local": {
+        "nome": "Luz do Pampa Ecogranja"
+      },
+      "url": "https://agenda.alegrete.org/eventos/noite-da-superlua-na-luz-do-pampa-2026-12-23/",
+      "traducoes": {
+        "es": {
+          "titulo": "Noche de la Superluna en Luz do Pampa"
+        },
+        "en": {
+          "titulo": "Supermoon Night at Luz do Pampa"
+        }
+      }
+    },
+    {
+      "id": "i-love-alegrete-edicao-natal-2026-12-24",
+      "titulo": "I Love Alegrete Edição Natal",
+      "situacao": "confirmado",
+      "data_inicio": "2026-12-24",
+      "hora_inicio": "23:30",
+      "data_fim": "2026-12-25",
+      "local": {
+        "nome": "Salão de Festas Rancho Novo"
+      },
+      "url": "https://agenda.alegrete.org/eventos/i-love-alegrete-edicao-natal-2026-12-24/",
+      "traducoes": {
+        "es": {
+          "titulo": "I Love Alegrete Edición Navidad"
+        },
+        "en": {
+          "titulo": "I Love Alegrete Christmas Edition"
+        }
+      }
     }
-  },
-  {
-    "dia": "20/09/2026",
-    "hora": "07:00",
-    "titulo": "Semana Farroupilha",
-    "local": "Alegrete - RS"
-  },
-  {
-    "dia": "02/11/2026",
-    "fim": "30/11/2026",
-    "hora": "08:00",
-    "titulo": "Mês do Empreendedorismo",
-    "local": "Alegrete - RS"
-  },
-  {
-    "dia": "05/11/2026",
-    "hora": "19:30",
-    "titulo": "Palestra sobre Empreendedorismo – Mês do Empreendedorismo",
-    "local": "Alegrete - RS"
-  },
-  {
-    "dia": "13/11/2026",
-    "fim": "15/11/2026",
-    "hora": "12:00",
-    "titulo": "Festival Alegretense da Canção",
-    "local": "Centro Cultural Adão Ortiz Houayek"
-  },
-  {
-    "dia": "05/12/2026",
-    "fim": "06/12/2026",
-    "titulo": "3º Encontro de Veículos Antigos",
-    "local": "Parque Dr. Lauro Dornelles"
-  }
-]
+  ]
+}
