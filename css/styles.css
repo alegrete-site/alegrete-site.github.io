@@ -243,6 +243,20 @@ a { color: inherit; text-decoration: none; }
 }
 .nav-drop a:hover, .nav-drop a:focus-visible { background: var(--paper-2); color: var(--navy); }
 .nav-drop a.active { color: var(--navy); font-weight: 700; background: var(--paper-2); }
+/* Agenda Alegrete em destaque no menu Eventos: item com ícone, selo "Nova" e seta de link externo */
+.nav-drop a.nav-drop-destaque {
+  display: flex; align-items: center; gap: 8px; margin-bottom: 4px;
+  color: var(--navy); font-weight: 700; background: rgba(237,155,26,0.14);
+}
+.nav-drop a.nav-drop-destaque:hover, .nav-drop a.nav-drop-destaque:focus-visible { background: rgba(237,155,26,0.26); }
+.nav-drop-destaque svg { width: 16px; height: 16px; flex: none; }
+.nav-drop-destaque .nav-ext { margin-left: auto; opacity: 0.7; }
+.nav-badge {
+  padding: 2px 7px; border-radius: 999px; background: var(--red); color: #fff;
+  font-size: 0.66rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; line-height: 1.4;
+}
+/* ponto que chama atenção para a novidade dentro do menu Eventos */
+.nav-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--red); margin-left: 1px; flex: none; }
 @media (hover: hover) and (min-width: 1181px) {
   .nav-group:hover > .nav-drop { display: block; }
 }
@@ -274,7 +288,7 @@ a { color: inherit; text-decoration: none; }
     cursor: default; padding: 10px 12px 2px; font-size: 0.72rem; font-weight: 700;
     letter-spacing: 0.08em; text-transform: uppercase; background: transparent !important;
   }
-  .nav-top svg, .nav-top.active::after { display: none; }
+  .nav-top svg, .nav-top.active::after, .nav-dot { display: none; }
   .nav-drop, .nav-drop::before { position: static; display: block; min-width: 0; margin: 0; padding: 0; border: 0; box-shadow: none; background: transparent; }
   .nav-drop::before { content: none; }
   .nav-drop a { padding: 10px 12px; }
